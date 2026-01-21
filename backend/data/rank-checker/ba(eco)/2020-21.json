@@ -1,0 +1,414 @@
+[
+  {
+    "year": 2020,
+    "institute": "Delhi Technical Campus",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1691,
+        "closing_rank": 1691
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Technical Campus",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 488,
+        "closing_rank": 780
+      },
+      "2": {
+        "opening_rank": 697,
+        "closing_rank": 1189
+      },
+      "3": {
+        "opening_rank": 1109,
+        "closing_rank": 1724
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Technical Campus",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1704,
+        "closing_rank": 1704
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Technical Campus",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 343,
+        "closing_rank": 432
+      },
+      "2": {
+        "opening_rank": 433,
+        "closing_rank": 607
+      },
+      "3": {
+        "opening_rank": 631,
+        "closing_rank": 767
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1470,
+        "closing_rank": 1470
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 351,
+        "closing_rank": 655
+      },
+      "2": {
+        "opening_rank": 654,
+        "closing_rank": 1083
+      },
+      "3": {
+        "opening_rank": 950,
+        "closing_rank": 1687
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 255,
+        "closing_rank": 383
+      },
+      "2": {
+        "opening_rank": 505,
+        "closing_rank": 570
+      },
+      "3": {
+        "opening_rank": 652,
+        "closing_rank": 809
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 560,
+        "closing_rank": 909
+      },
+      "2": {
+        "opening_rank": 823,
+        "closing_rank": 1299
+      },
+      "3": {
+        "opening_rank": 909,
+        "closing_rank": 1913
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 436,
+        "closing_rank": 505
+      },
+      "2": {
+        "opening_rank": 571,
+        "closing_rank": 641
+      },
+      "3": {
+        "opening_rank": 821,
+        "closing_rank": 979
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1568,
+        "closing_rank": 1568
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 100,
+        "closing_rank": 481
+      },
+      "2": {
+        "opening_rank": 545,
+        "closing_rank": 868
+      },
+      "3": {
+        "opening_rank": 722,
+        "closing_rank": 1366
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 288,
+        "closing_rank": 318
+      },
+      "2": {
+        "opening_rank": 402,
+        "closing_rank": 491
+      },
+      "3": {
+        "opening_rank": 566,
+        "closing_rank": 629
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1211,
+        "closing_rank": 1480
+      },
+      "2": {
+        "opening_rank": 1211,
+        "closing_rank": 1211
+      },
+      "3": {
+        "opening_rank": 1211,
+        "closing_rank": 1211
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 23,
+        "closing_rank": 384
+      },
+      "2": {
+        "opening_rank": 94,
+        "closing_rank": 679
+      },
+      "3": {
+        "opening_rank": 94,
+        "closing_rank": 1082
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 954,
+        "closing_rank": 1888
+      },
+      "2": {
+        "opening_rank": 954,
+        "closing_rank": 1222
+      },
+      "3": {
+        "opening_rank": 1222,
+        "closing_rank": 1222
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 43,
+        "closing_rank": 253
+      },
+      "2": {
+        "opening_rank": 318,
+        "closing_rank": 360
+      },
+      "3": {
+        "opening_rank": 343,
+        "closing_rank": 532
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Outside Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1538,
+        "closing_rank": 1538
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 814,
+        "closing_rank": 971
+      },
+      "2": {
+        "opening_rank": 1568,
+        "closing_rank": 971
+      },
+      "3": {
+        "opening_rank": 1568,
+        "closing_rank": 971
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 1933,
+        "closing_rank": 1933
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 7,
+        "closing_rank": 328
+      },
+      "2": {
+        "opening_rank": 66,
+        "closing_rank": 557
+      },
+      "3": {
+        "opening_rank": 96,
+        "closing_rank": 860
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 779,
+        "closing_rank": 1571
+      },
+      "2": {
+        "opening_rank": 1571,
+        "closing_rank": 1571
+      },
+      "3": {
+        "opening_rank": 1571,
+        "closing_rank": 1571
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 549,
+        "closing_rank": 549
+      },
+      "2": {
+        "opening_rank": 549,
+        "closing_rank": 549
+      },
+      "3": {
+        "opening_rank": 549,
+        "closing_rank": 549
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 78,
+        "closing_rank": 254
+      },
+      "2": {
+        "opening_rank": 78,
+        "closing_rank": 316
+      },
+      "3": {
+        "opening_rank": 78,
+        "closing_rank": 489
+      }
+    }
+  }
+]

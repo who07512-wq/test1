@@ -1,0 +1,938 @@
+[
+  {
+    "year": 2019,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1274,
+        "closing_rank": 4124
+      },
+      "2": {
+        "opening_rank": 2457,
+        "closing_rank": 8775
+      },
+      "3": {
+        "opening_rank": 1932,
+        "closing_rank": 5438
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1863,
+        "closing_rank": 1915
+      },
+      "2": {
+        "opening_rank": 3494,
+        "closing_rank": 3660
+      },
+      "3": {
+        "opening_rank": 2402,
+        "closing_rank": 2569
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7897,
+        "closing_rank": 7897
+      },
+      "2": {
+        "opening_rank": 7897,
+        "closing_rank": 7897
+      },
+      "3": {
+        "opening_rank": 7897,
+        "closing_rank": 7897
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1059,
+        "closing_rank": 3717
+      },
+      "2": {
+        "opening_rank": 2101,
+        "closing_rank": 8156
+      },
+      "3": {
+        "opening_rank": 2101,
+        "closing_rank": 4713
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 698,
+        "closing_rank": 1038
+      },
+      "2": {
+        "opening_rank": 2579,
+        "closing_rank": 3194
+      },
+      "3": {
+        "opening_rank": 1038,
+        "closing_rank": 1914
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5786,
+        "closing_rank": 9511
+      },
+      "3": {
+        "opening_rank": 5786,
+        "closing_rank": 5786
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 859,
+        "closing_rank": 2718
+      },
+      "2": {
+        "opening_rank": 1667,
+        "closing_rank": 5610
+      },
+      "3": {
+        "opening_rank": 859,
+        "closing_rank": 3737
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 8800,
+        "closing_rank": 10715
+      },
+      "2": {
+        "opening_rank": 10488,
+        "closing_rank": 10488
+      },
+      "3": {
+        "opening_rank": 8800,
+        "closing_rank": 10488
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 545,
+        "closing_rank": 1402
+      },
+      "2": {
+        "opening_rank": 1402,
+        "closing_rank": 2998
+      },
+      "3": {
+        "opening_rank": 1402,
+        "closing_rank": 1779
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 6365,
+        "closing_rank": 6365
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1836,
+        "closing_rank": 4361
+      },
+      "2": {
+        "opening_rank": 3750,
+        "closing_rank": 9060
+      },
+      "3": {
+        "opening_rank": 2728,
+        "closing_rank": 5760
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 9237,
+        "closing_rank": 9237
+      },
+      "2": {
+        "opening_rank": 6882,
+        "closing_rank": 6882
+      },
+      "3": {
+        "opening_rank": 2628,
+        "closing_rank": 2628
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1306,
+        "closing_rank": 1627
+      },
+      "2": {
+        "opening_rank": 3140,
+        "closing_rank": 3690
+      },
+      "3": {
+        "opening_rank": 1366,
+        "closing_rank": 2443
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 960,
+        "closing_rank": 3616
+      },
+      "2": {
+        "opening_rank": 4292,
+        "closing_rank": 7098
+      },
+      "3": {
+        "opening_rank": 3374,
+        "closing_rank": 4701
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 723,
+        "closing_rank": 1848
+      },
+      "2": {
+        "opening_rank": 1648,
+        "closing_rank": 3219
+      },
+      "3": {
+        "opening_rank": 1648,
+        "closing_rank": 1894
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3483,
+        "closing_rank": 10395
+      },
+      "3": {
+        "opening_rank": 10395,
+        "closing_rank": 10395
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 953,
+        "closing_rank": 2482
+      },
+      "2": {
+        "opening_rank": 953,
+        "closing_rank": 5717
+      },
+      "3": {
+        "opening_rank": 953,
+        "closing_rank": 3386
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 623,
+        "closing_rank": 999
+      },
+      "2": {
+        "opening_rank": 1277,
+        "closing_rank": 2489
+      },
+      "3": {
+        "opening_rank": 997,
+        "closing_rank": 1529
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 6486,
+        "closing_rank": 6486
+      },
+      "3": {
+        "opening_rank": 6486,
+        "closing_rank": 6486
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 940,
+        "closing_rank": 4108
+      },
+      "2": {
+        "opening_rank": 1543,
+        "closing_rank": 6988
+      },
+      "3": {
+        "opening_rank": 1543,
+        "closing_rank": 5266
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2997,
+        "closing_rank": 2997
+      },
+      "2": {
+        "opening_rank": 7682,
+        "closing_rank": 7682
+      },
+      "3": {
+        "opening_rank": 7682,
+        "closing_rank": 7682
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1478,
+        "closing_rank": 1882
+      },
+      "2": {
+        "opening_rank": 1963,
+        "closing_rank": 3243
+      },
+      "3": {
+        "opening_rank": 1891,
+        "closing_rank": 2130
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 9710,
+        "closing_rank": 9710
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7731,
+        "closing_rank": 7731
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2673,
+        "closing_rank": 5226
+      },
+      "2": {
+        "opening_rank": 3187,
+        "closing_rank": 9053
+      },
+      "3": {
+        "opening_rank": 3187,
+        "closing_rank": 6437
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1914,
+        "closing_rank": 2259
+      },
+      "2": {
+        "opening_rank": 2351,
+        "closing_rank": 3812
+      },
+      "3": {
+        "opening_rank": 2351,
+        "closing_rank": 2748
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Guru Nanak Institute of Management",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3841,
+        "closing_rank": 3841
+      },
+      "2": {
+        "opening_rank": 9402,
+        "closing_rank": 10479
+      },
+      "3": {
+        "opening_rank": 10182,
+        "closing_rank": 10182
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Guru Nanak Institute of Management",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 495,
+        "closing_rank": 1205
+      },
+      "2": {
+        "opening_rank": 5919,
+        "closing_rank": 5919
+      },
+      "3": {
+        "opening_rank": 1319,
+        "closing_rank": 2369
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Guru Nanak Institute of Management",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "2": {
+        "opening_rank": 1271,
+        "closing_rank": 3528
+      },
+      "3": {
+        "opening_rank": 3791,
+        "closing_rank": 9844
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Guru Nanak Institute of Management",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "2": {
+        "opening_rank": 3791,
+        "closing_rank": 10220
+      },
+      "3": {
+        "opening_rank": 9402,
+        "closing_rank": 10479
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Institute of Information Technology & Management",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7047,
+        "closing_rank": 7350
+      },
+      "2": {
+        "opening_rank": 10395,
+        "closing_rank": 10395
+      },
+      "3": {
+        "opening_rank": 5093,
+        "closing_rank": 10507
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Institute of Information Technology & Management",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 485,
+        "closing_rank": 1719
+      },
+      "2": {
+        "opening_rank": 818,
+        "closing_rank": 3192
+      },
+      "3": {
+        "opening_rank": 818,
+        "closing_rank": 2280
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Institute of Information Technology & Management",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 10853,
+        "closing_rank": 10853
+      },
+      "2": {
+        "opening_rank": 10853,
+        "closing_rank": 10853
+      },
+      "3": {
+        "opening_rank": 10853,
+        "closing_rank": 10853
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Institute of Information Technology & Management",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 6502,
+        "closing_rank": 6502
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Institute of Information Technology & Management",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 508,
+        "closing_rank": 798
+      },
+      "2": {
+        "opening_rank": 898,
+        "closing_rank": 1709
+      },
+      "3": {
+        "opening_rank": 508,
+        "closing_rank": 1161
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Jagannath International Management School",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3841,
+        "closing_rank": 3841
+      },
+      "3": {
+        "opening_rank": 3841,
+        "closing_rank": 3841
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Jagannath International Management School",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 495,
+        "closing_rank": 1205
+      },
+      "2": {
+        "opening_rank": 495,
+        "closing_rank": 2254
+      },
+      "3": {
+        "opening_rank": 495,
+        "closing_rank": 1498
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Jagannath International Management School",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 4627,
+        "closing_rank": 9317
+      },
+      "2": {
+        "opening_rank": 8242,
+        "closing_rank": 8242
+      },
+      "3": {
+        "opening_rank": 8242,
+        "closing_rank": 8242
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Jagannath International Management School",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 113,
+        "closing_rank": 444
+      },
+      "2": {
+        "opening_rank": 113,
+        "closing_rank": 1070
+      },
+      "3": {
+        "opening_rank": 113,
+        "closing_rank": 741
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 8746,
+        "closing_rank": 8746
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1455,
+        "closing_rank": 3779
+      },
+      "2": {
+        "opening_rank": 2900,
+        "closing_rank": 7986
+      },
+      "3": {
+        "opening_rank": 1431,
+        "closing_rank": 4855
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7682,
+        "closing_rank": 7682
+      },
+      "2": {
+        "opening_rank": 9670,
+        "closing_rank": 9670
+      },
+      "3": {
+        "opening_rank": 3120,
+        "closing_rank": 3120
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 638,
+        "closing_rank": 1427
+      },
+      "2": {
+        "opening_rank": 1544,
+        "closing_rank": 2759
+      },
+      "3": {
+        "opening_rank": 976,
+        "closing_rank": 1945
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3273,
+        "closing_rank": 4101
+      },
+      "2": {
+        "opening_rank": 6423,
+        "closing_rank": 7203
+      },
+      "3": {
+        "opening_rank": 4457,
+        "closing_rank": 6423
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 45,
+        "closing_rank": 607
+      },
+      "2": {
+        "opening_rank": 29,
+        "closing_rank": 916
+      },
+      "3": {
+        "opening_rank": 45,
+        "closing_rank": 826
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BCOM(H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 4063,
+        "closing_rank": 5364
+      },
+      "2": {
+        "opening_rank": 4063,
+        "closing_rank": 10255
+      },
+      "3": {
+        "opening_rank": 4063,
+        "closing_rank": 9795
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 53,
+        "closing_rank": 194
+      },
+      "2": {
+        "opening_rank": 80,
+        "closing_rank": 273
+      },
+      "3": {
+        "opening_rank": 80,
+        "closing_rank": 273
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 53,
+        "closing_rank": 194
+      },
+      "2": {
+        "opening_rank": 9062,
+        "closing_rank": 9062
+      },
+      "3": {
+        "opening_rank": 80,
+        "closing_rank": 273
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 6613,
+        "closing_rank": 6613
+      },
+      "2": {
+        "opening_rank": 9062,
+        "closing_rank": 9062
+      },
+      "3": {
+        "opening_rank": 3407,
+        "closing_rank": 3407
+      }
+    }
+  },
+  {
+    "year": 2019,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BCOM(H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5892,
+        "closing_rank": 5892
+      },
+      "2": {
+        "opening_rank": 5892,
+        "closing_rank": 5892
+      },
+      "3": {
+        "opening_rank": 5892,
+        "closing_rank": 5892
+      }
+    }
+  }
+]

@@ -1,0 +1,246 @@
+[
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1962,
+        "closing_rank": 1962
+      },
+      "2": {
+        "opening_rank": 1962,
+        "closing_rank": 1962
+      },
+      "3": {
+        "opening_rank": 1962,
+        "closing_rank": 1962
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 17,
+        "closing_rank": 282
+      },
+      "2": {
+        "opening_rank": 186,
+        "closing_rank": 425
+      },
+      "3": {
+        "opening_rank": 186,
+        "closing_rank": 554
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1528,
+        "closing_rank": 1733
+      },
+      "2": {
+        "opening_rank": 451,
+        "closing_rank": 1990
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 60,
+        "closing_rank": 119
+      },
+      "2": {
+        "opening_rank": 197,
+        "closing_rank": 217
+      },
+      "3": {
+        "opening_rank": 246,
+        "closing_rank": 248
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 679,
+        "closing_rank": 679
+      },
+      "2": {
+        "opening_rank": 1776,
+        "closing_rank": 1776
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 472,
+        "closing_rank": 432
+      },
+      "2": {
+        "opening_rank": 472,
+        "closing_rank": 1879
+      },
+      "3": {
+        "opening_rank": 927,
+        "closing_rank": 1989
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 1227,
+        "closing_rank": 1227
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1,
+        "closing_rank": 221
+      },
+      "2": {
+        "opening_rank": 1,
+        "closing_rank": 380
+      },
+      "3": {
+        "opening_rank": 1,
+        "closing_rank": 508
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 236,
+        "closing_rank": 1518
+      },
+      "2": {
+        "opening_rank": 917,
+        "closing_rank": 2061
+      },
+      "3": {
+        "opening_rank": 917,
+        "closing_rank": 2061
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 401,
+        "closing_rank": 401
+      },
+      "2": {
+        "opening_rank": 552,
+        "closing_rank": 552
+      },
+      "3": {
+        "opening_rank": 1687,
+        "closing_rank": 2043
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1832,
+        "closing_rank": 1832
+      },
+      "2": {
+        "opening_rank": 1832,
+        "closing_rank": 1832
+      },
+      "3": {
+        "opening_rank": 1832,
+        "closing_rank": 1832
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3,
+        "closing_rank": 107
+      },
+      "2": {
+        "opening_rank": 44,
+        "closing_rank": 165
+      },
+      "3": {
+        "opening_rank": 44,
+        "closing_rank": 218
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 605,
+        "closing_rank": 1427
+      },
+      "2": {
+        "opening_rank": 605,
+        "closing_rank": 1514
+      },
+      "3": {
+        "opening_rank": 605,
+        "closing_rank": 1863
+      }
+    }
+  }
+]

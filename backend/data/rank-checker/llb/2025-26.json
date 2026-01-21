@@ -1,0 +1,226 @@
+[
+  {
+    "year": 2025,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "LL.M. (Alternative Dispute Resolution) - LLM (ADR)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 8788,
+        "closing_rank": 8788
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "LL.M. (Alternative Dispute Resolution) - LLM (ADR)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3487,
+        "closing_rank": 8396
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Delhi Metropolitan Education",
+    "program": "LL.M. (Alternative Dispute Resolution) - LLM (ADR)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1874,
+        "closing_rank": 12691
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Delhi Metropolitan Education",
+    "program": "LL.M. (Alternative Dispute Resolution) - LLM (ADR)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5422,
+        "closing_rank": 5422
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Delhi Metropolitan Education",
+    "program": "LL.M. (Alternative Dispute Resolution) - LLM (ADR)",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 13350,
+        "closing_rank": 13350
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Law & Legal Studies",
+    "program": "LL.M. (Alternative Dispute Resolution) - LLM (ADR)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 187,
+        "closing_rank": 4189
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Law & Legal Studies",
+    "program": "LL.M. (Alternative Dispute Resolution) - LLM (ADR)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 556,
+        "closing_rank": 2070
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Law & Legal Studies",
+    "program": "LL.M. (Alternative Dispute Resolution) - LLM (ADR)",
+    "category": "DELHI EWS",
+    "rounds": {
+      "1": {
+        "opening_rank": 10602,
+        "closing_rank": 10602
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Law & Legal Studies",
+    "program": "INTEGRATED B.A.-L.L.B. (HONS.)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "2": {
+        "opening_rank": 1109,
+        "closing_rank": 3368
+      },
+      "3": {
+        "opening_rank": 1224,
+        "closing_rank": 4031
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Law & Legal Studies",
+    "program": "INTEGRATED B.A.-L.L.B. (HONS.)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "2": {
+        "opening_rank": 642,
+        "closing_rank": 1926
+      },
+      "3": {
+        "opening_rank": 642,
+        "closing_rank": 2229
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Law & Legal Studies",
+    "program": "INTEGRATED B.A.-L.L.B. (HONS.)",
+    "category": "ALL INDIA KASHMIRI MIGRANT",
+    "rounds": {
+      "2": {
+        "opening_rank": 11113,
+        "closing_rank": 11113
+      },
+      "3": {
+        "opening_rank": 11113,
+        "closing_rank": 11113
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Law & Legal Studies",
+    "program": "INTEGRATED B.A.-L.L.B. (HONS.)",
+    "category": "DELHI OBC",
+    "rounds": {
+      "2": {
+        "opening_rank": 3970,
+        "closing_rank": 12824
+      },
+      "3": {
+        "opening_rank": 4608,
+        "closing_rank": 16575
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "INTEGRATED B.A.-L.L.B. (HONS.)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "2": {
+        "opening_rank": 25624,
+        "closing_rank": 55020
+      },
+      "3": {
+        "opening_rank": 19563,
+        "closing_rank": 59889
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "INTEGRATED B.A.-L.L.B. (HONS.)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "2": {
+        "opening_rank": 5746,
+        "closing_rank": 9311
+      },
+      "3": {
+        "opening_rank": 9228,
+        "closing_rank": 13717
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "INTEGRATED B.A.-L.L.B. (HONS.)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "2": {
+        "opening_rank": 5249,
+        "closing_rank": 23696
+      },
+      "3": {
+        "opening_rank": 4358,
+        "closing_rank": 36399
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "INTEGRATED B.A.-L.L.B. (HONS.)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "2": {
+        "opening_rank": 4363,
+        "closing_rank": 5074
+      },
+      "3": {
+        "opening_rank": 4363,
+        "closing_rank": 5666
+      }
+    }
+  }
+]

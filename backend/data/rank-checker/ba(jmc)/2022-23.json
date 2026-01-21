@@ -1,0 +1,1766 @@
+[
+  {
+    "year": 2022,
+    "institute": "Bharti Vidyapeeth’s Institute of Computer Applications & Management, A-4, Pachim Vihar, New Delhi-110063.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Kashmiri Migrant",
+    "rounds": {
+      "1": {
+        "opening_rank": 1046,
+        "closing_rank": 1046
+      },
+      "2": {
+        "opening_rank": 1798,
+        "closing_rank": 1798
+      },
+      "3": {
+        "opening_rank": 2357,
+        "closing_rank": 2357
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Bharti Vidyapeeth’s Institute of Computer Applications & Management, A-4, Pachim Vihar, New Delhi-110063.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2334,
+        "closing_rank": 2334
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Bharti Vidyapeeth’s Institute of Computer Applications & Management, A-4, Pachim Vihar, New Delhi-110063.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 420,
+        "closing_rank": 1001
+      },
+      "2": {
+        "opening_rank": 384,
+        "closing_rank": 1434
+      },
+      "3": {
+        "opening_rank": 484,
+        "closing_rank": 1931
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Bharti Vidyapeeth’s Institute of Computer Applications & Management, A-4, Pachim Vihar, New Delhi-110063.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 1760,
+        "closing_rank": 3061
+      },
+      "2": {
+        "opening_rank": 1760,
+        "closing_rank": 2772
+      },
+      "3": {
+        "opening_rank": 2411,
+        "closing_rank": 2411
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Bharti Vidyapeeth’s Institute of Computer Applications & Management, A-4, Pachim Vihar, New Delhi-110063.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2115,
+        "closing_rank": 2115
+      },
+      "2": {
+        "opening_rank": 2115,
+        "closing_rank": 2115
+      },
+      "3": {
+        "opening_rank": 2115,
+        "closing_rank": 2115
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Bharti Vidyapeeth’s Institute of Computer Applications & Management, A-4, Pachim Vihar, New Delhi-110063.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 76,
+        "closing_rank": 434
+      },
+      "2": {
+        "opening_rank": 198,
+        "closing_rank": 607
+      },
+      "3": {
+        "opening_rank": 198,
+        "closing_rank": 888
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Delhi Metropolitan Education (Sunshine Education & Development Society), B-12, Sector 62, Noida, U.P.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 551,
+        "closing_rank": 1838
+      },
+      "2": {
+        "opening_rank": 875,
+        "closing_rank": 2474
+      },
+      "3": {
+        "opening_rank": 825,
+        "closing_rank": 3036
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Delhi Metropolitan Education (Sunshine Education & Development Society), B-12, Sector 62, Noida, U.P.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 3022,
+        "closing_rank": 3022
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Delhi Metropolitan Education (Sunshine Education & Development Society), B-12, Sector 62, Noida, U.P.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 139,
+        "closing_rank": 609
+      },
+      "2": {
+        "opening_rank": 144,
+        "closing_rank": 833
+      },
+      "3": {
+        "opening_rank": 538,
+        "closing_rank": 2455
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Delhi Metropolitan Education (Sunshine Education & Development Society), B-12, Sector 62, Noida, U.P.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 1345,
+        "closing_rank": 1345
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Delhi Metropolitan Education (Sunshine Education & Development Society), B-12, Sector 62, Noida, U.P.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 770,
+        "closing_rank": 2215
+      },
+      "2": {
+        "opening_rank": 1486,
+        "closing_rank": 2808
+      },
+      "3": {
+        "opening_rank": 1486,
+        "closing_rank": 2962
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Delhi Metropolitan Education (Sunshine Education & Development Society), B-12, Sector 62, Noida, U.P.",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 645,
+        "closing_rank": 837
+      },
+      "2": {
+        "opening_rank": 768,
+        "closing_rank": 997
+      },
+      "3": {
+        "opening_rank": 768,
+        "closing_rank": 3074
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 669,
+        "closing_rank": 1684
+      },
+      "2": {
+        "opening_rank": 1006,
+        "closing_rank": 2414
+      },
+      "3": {
+        "opening_rank": 1069,
+        "closing_rank": 3073
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 895,
+        "closing_rank": 895
+      },
+      "2": {
+        "opening_rank": 2731,
+        "closing_rank": 2731
+      },
+      "3": {
+        "opening_rank": 2731,
+        "closing_rank": 2731
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 209,
+        "closing_rank": 588
+      },
+      "2": {
+        "opening_rank": 209,
+        "closing_rank": 647
+      },
+      "3": {
+        "opening_rank": 647,
+        "closing_rank": 2668
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 786,
+        "closing_rank": 2360
+      },
+      "2": {
+        "opening_rank": 1508,
+        "closing_rank": 2999
+      },
+      "3": {
+        "opening_rank": 1508,
+        "closing_rank": 2935
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Fairfield Institute of Management & Technology , Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 596,
+        "closing_rank": 756
+      },
+      "2": {
+        "opening_rank": 689,
+        "closing_rank": 934
+      },
+      "3": {
+        "opening_rank": 691,
+        "closing_rank": 2773
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Kashmiri Migrant",
+    "rounds": {
+      "1": {
+        "opening_rank": 1613,
+        "closing_rank": 1613
+      },
+      "2": {
+        "opening_rank": 1613,
+        "closing_rank": 1613
+      },
+      "3": {
+        "opening_rank": 1613,
+        "closing_rank": 1613
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 10,
+        "closing_rank": 464
+      },
+      "2": {
+        "opening_rank": 10,
+        "closing_rank": 658
+      },
+      "3": {
+        "opening_rank": 10,
+        "closing_rank": 922
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 1736,
+        "closing_rank": 2986
+      },
+      "2": {
+        "opening_rank": 1705,
+        "closing_rank": 2786
+      },
+      "3": {
+        "opening_rank": 1736,
+        "closing_rank": 2786
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi ST",
+    "rounds": {
+      "1": {
+        "opening_rank": 2301,
+        "closing_rank": 2301
+      },
+      "2": {
+        "opening_rank": 2301,
+        "closing_rank": 2301
+      },
+      "3": {
+        "opening_rank": 2301,
+        "closing_rank": 2301
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 32,
+        "closing_rank": 148
+      },
+      "2": {
+        "opening_rank": 32,
+        "closing_rank": 180
+      },
+      "3": {
+        "opening_rank": 32,
+        "closing_rank": 260
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 1087,
+        "closing_rank": 1087
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi ST",
+    "rounds": {
+      "1": {
+        "opening_rank": 2104,
+        "closing_rank": 2104
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 379,
+        "closing_rank": 703
+      },
+      "2": {
+        "opening_rank": 608,
+        "closing_rank": 973
+      },
+      "3": {
+        "opening_rank": 694,
+        "closing_rank": 1174
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1261,
+        "closing_rank": 1261
+      },
+      "2": {
+        "opening_rank": 1261,
+        "closing_rank": 1261
+      },
+      "3": {
+        "opening_rank": 1261,
+        "closing_rank": 1261
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Jagannath International Management School, OCF, Pkt.9, Sec B, Vasant Kunj, New Delhi-110070",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 158,
+        "closing_rank": 216
+      },
+      "2": {
+        "opening_rank": 217,
+        "closing_rank": 309
+      },
+      "3": {
+        "opening_rank": 252,
+        "closing_rank": 367
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "JIMS Engineering Management Technical Campus, 48/4, Knowledge Park - III Greater Noida",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Kashmiri Migrant",
+    "rounds": {
+      "2": {
+        "opening_rank": 2357,
+        "closing_rank": 2357
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "JIMS Engineering Management Technical Campus, 48/4, Knowledge Park - III Greater Noida",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 497,
+        "closing_rank": 1469
+      },
+      "2": {
+        "opening_rank": 599,
+        "closing_rank": 2058
+      },
+      "3": {
+        "opening_rank": 657,
+        "closing_rank": 3021
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "JIMS Engineering Management Technical Campus, 48/4, Knowledge Park - III Greater Noida",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 308,
+        "closing_rank": 374
+      },
+      "2": {
+        "opening_rank": 374,
+        "closing_rank": 945
+      },
+      "3": {
+        "opening_rank": 374,
+        "closing_rank": 2642
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kamal Institute of Higher Education and Advance Technology, K 1 (Block) Mohan Garden, New Delhi 110059",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Kashmiri Migrant",
+    "rounds": {
+      "1": {
+        "opening_rank": 2321,
+        "closing_rank": 2321
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kamal Institute of Higher Education and Advance Technology, K 1 (Block) Mohan Garden, New Delhi 110059",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1360,
+        "closing_rank": 2143
+      },
+      "2": {
+        "opening_rank": 1692,
+        "closing_rank": 2807
+      },
+      "3": {
+        "opening_rank": 1848,
+        "closing_rank": 2813
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kamal Institute of Higher Education and Advance Technology, K 1 (Block) Mohan Garden, New Delhi 110059",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 716,
+        "closing_rank": 854
+      },
+      "2": {
+        "opening_rank": 1191,
+        "closing_rank": 1318
+      },
+      "3": {
+        "opening_rank": 2812,
+        "closing_rank": 2877
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kasturi Ram College of Higher Education, Vill. Kureni (Khasra No.17/2/3 and 33/3) Narela, Delhi-110040",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Kashmiri Migrant",
+    "rounds": {
+      "1": {
+        "opening_rank": 2062,
+        "closing_rank": 2062
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kasturi Ram College of Higher Education, Vill. Kureni (Khasra No.17/2/3 and 33/3) Narela, Delhi-110040",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 729,
+        "closing_rank": 2446
+      },
+      "2": {
+        "opening_rank": 777,
+        "closing_rank": 2872
+      },
+      "3": {
+        "opening_rank": 777,
+        "closing_rank": 3056
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kasturi Ram College of Higher Education, Vill. Kureni (Khasra No.17/2/3 and 33/3) Narela, Delhi-110040",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2968,
+        "closing_rank": 2968
+      },
+      "2": {
+        "opening_rank": 2931,
+        "closing_rank": 2968
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kasturi Ram College of Higher Education, Vill. Kureni (Khasra No.17/2/3 and 33/3) Narela, Delhi-110040",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 161,
+        "closing_rank": 705
+      },
+      "2": {
+        "opening_rank": 819,
+        "closing_rank": 1145
+      },
+      "3": {
+        "opening_rank": 819,
+        "closing_rank": 3072
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kasturi Ram College of Higher Education, Vill. Kureni (Khasra No.17/2/3 and 33/3) Narela, Delhi-110040",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2939,
+        "closing_rank": 2939
+      },
+      "2": {
+        "opening_rank": 2939,
+        "closing_rank": 2939
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kasturi Ram College of Higher Education, Vill. Kureni (Khasra No.17/2/3 and 33/3) Narela, Delhi-110040",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1493,
+        "closing_rank": 2548
+      },
+      "2": {
+        "opening_rank": 1629,
+        "closing_rank": 3052
+      },
+      "3": {
+        "opening_rank": 1629,
+        "closing_rank": 3030
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Kasturi Ram College of Higher Education, Vill. Kureni (Khasra No.17/2/3 and 33/3) Narela, Delhi-110040",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 707,
+        "closing_rank": 785
+      },
+      "2": {
+        "opening_rank": 1260,
+        "closing_rank": 1346
+      },
+      "3": {
+        "opening_rank": 1260,
+        "closing_rank": 2099
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "KCC Institute of Legal & Higher Education 2B-2C, Knowledge Park III, Greater Noida, Gautam Budh, UP",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 726,
+        "closing_rank": 2652
+      },
+      "2": {
+        "opening_rank": 1920,
+        "closing_rank": 3069
+      },
+      "3": {
+        "opening_rank": 2516,
+        "closing_rank": 3050
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "KCC Institute of Legal & Higher Education 2B-2C, Knowledge Park III, Greater Noida, Gautam Budh, UP",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 871,
+        "closing_rank": 1109
+      },
+      "2": {
+        "opening_rank": 902,
+        "closing_rank": 1322
+      },
+      "3": {
+        "opening_rank": 902,
+        "closing_rank": 2865
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Lingaya's Lalita Devi Institute of Management Science 847-848, Mandi Road, Village-Mandi, New Delhi-110047",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Kashmiri Migrant",
+    "rounds": {
+      "2": {
+        "opening_rank": 1853,
+        "closing_rank": 1853
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Lingaya's Lalita Devi Institute of Management Science 847-848, Mandi Road, Village-Mandi, New Delhi-110047",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 656,
+        "closing_rank": 2679
+      },
+      "2": {
+        "opening_rank": 879,
+        "closing_rank": 3073
+      },
+      "3": {
+        "opening_rank": 879,
+        "closing_rank": 2614
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Lingaya's Lalita Devi Institute of Management Science 847-848, Mandi Road, Village-Mandi, New Delhi-110047",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1712,
+        "closing_rank": 1712
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Lingaya's Lalita Devi Institute of Management Science 847-848, Mandi Road, Village-Mandi, New Delhi-110047",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 166,
+        "closing_rank": 998
+      },
+      "2": {
+        "opening_rank": 166,
+        "closing_rank": 1255
+      },
+      "3": {
+        "opening_rank": 889,
+        "closing_rank": 1447
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Lingaya's Lalita Devi Institute of Management Science 847-848, Mandi Road, Village-Mandi, New Delhi-110047",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 3020,
+        "closing_rank": 3020
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "3": {
+        "opening_rank": 789,
+        "closing_rank": 789
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 141,
+        "closing_rank": 375
+      },
+      "2": {
+        "opening_rank": 33,
+        "closing_rank": 510
+      },
+      "3": {
+        "opening_rank": 222,
+        "closing_rank": 739
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 387,
+        "closing_rank": 2716
+      },
+      "2": {
+        "opening_rank": 2178,
+        "closing_rank": 2494
+      },
+      "3": {
+        "opening_rank": 2494,
+        "closing_rank": 2494
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 84,
+        "closing_rank": 154
+      },
+      "2": {
+        "opening_rank": 154,
+        "closing_rank": 199
+      },
+      "3": {
+        "opening_rank": 161,
+        "closing_rank": 234
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2195,
+        "closing_rank": 2195
+      },
+      "2": {
+        "opening_rank": 2195,
+        "closing_rank": 2195
+      },
+      "3": {
+        "opening_rank": 2195,
+        "closing_rank": 2195
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 405,
+        "closing_rank": 561
+      },
+      "2": {
+        "opening_rank": 463,
+        "closing_rank": 748
+      },
+      "3": {
+        "opening_rank": 463,
+        "closing_rank": 988
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2764,
+        "closing_rank": 2764
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 159,
+        "closing_rank": 199
+      },
+      "2": {
+        "opening_rank": 211,
+        "closing_rank": 275
+      },
+      "3": {
+        "opening_rank": 240,
+        "closing_rank": 350
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2687,
+        "closing_rank": 2687
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Management Education & Research Institute, 53-54, Institutional Area, Janak Puri, New Delhi - 110058",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 715,
+        "closing_rank": 1799
+      },
+      "2": {
+        "opening_rank": 798,
+        "closing_rank": 2322
+      },
+      "3": {
+        "opening_rank": 868,
+        "closing_rank": 3069
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Management Education & Research Institute, 53-54, Institutional Area, Janak Puri, New Delhi - 110058",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2723,
+        "closing_rank": 2723
+      },
+      "2": {
+        "opening_rank": 2723,
+        "closing_rank": 2723
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Management Education & Research Institute, 53-54, Institutional Area, Janak Puri, New Delhi - 110058",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 536,
+        "closing_rank": 1077
+      },
+      "2": {
+        "opening_rank": 503,
+        "closing_rank": 1136
+      },
+      "3": {
+        "opening_rank": 1049,
+        "closing_rank": 2998
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Management Education & Research Institute, 53-54, Institutional Area, Janak Puri, New Delhi - 110058",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1242,
+        "closing_rank": 2474
+      },
+      "2": {
+        "opening_rank": 1533,
+        "closing_rank": 2823
+      },
+      "3": {
+        "opening_rank": 1914,
+        "closing_rank": 2995
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Management Education & Research Institute, 53-54, Institutional Area, Janak Puri, New Delhi - 110058",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 960,
+        "closing_rank": 1235
+      },
+      "2": {
+        "opening_rank": 1204,
+        "closing_rank": 1401
+      },
+      "3": {
+        "opening_rank": 1204,
+        "closing_rank": 2274
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Tecnia Institute of Advanced Studies, Madhuban Chowk, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 465,
+        "closing_rank": 1100
+      },
+      "2": {
+        "opening_rank": 572,
+        "closing_rank": 1512
+      },
+      "3": {
+        "opening_rank": 572,
+        "closing_rank": 2143
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Tecnia Institute of Advanced Studies, Madhuban Chowk, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2824,
+        "closing_rank": 2931
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Tecnia Institute of Advanced Studies, Madhuban Chowk, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1957,
+        "closing_rank": 1957
+      },
+      "2": {
+        "opening_rank": 1957,
+        "closing_rank": 1957
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Tecnia Institute of Advanced Studies, Madhuban Chowk, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 194,
+        "closing_rank": 371
+      },
+      "2": {
+        "opening_rank": 233,
+        "closing_rank": 473
+      },
+      "3": {
+        "opening_rank": 371,
+        "closing_rank": 616
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Tecnia Institute of Advanced Studies, Madhuban Chowk, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 187,
+        "closing_rank": 1439
+      },
+      "2": {
+        "opening_rank": 187,
+        "closing_rank": 1913
+      },
+      "3": {
+        "opening_rank": 187,
+        "closing_rank": 3005
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Tecnia Institute of Advanced Studies, Madhuban Chowk, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "2": {
+        "opening_rank": 2840,
+        "closing_rank": 2840
+      },
+      "3": {
+        "opening_rank": 2840,
+        "closing_rank": 2840
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Tecnia Institute of Advanced Studies, Madhuban Chowk, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 252,
+        "closing_rank": 522
+      },
+      "2": {
+        "opening_rank": 499,
+        "closing_rank": 641
+      },
+      "3": {
+        "opening_rank": 499,
+        "closing_rank": 962
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Innovations in Professional Studies, Plot no 2B/1, Knowledge Park - III, Greater Noida, Uttar Pradesh - 2011308",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 541,
+        "closing_rank": 1894
+      },
+      "2": {
+        "opening_rank": 881,
+        "closing_rank": 2744
+      },
+      "3": {
+        "opening_rank": 1126,
+        "closing_rank": 3028
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Innovations in Professional Studies, Plot no 2B/1, Knowledge Park - III, Greater Noida, Uttar Pradesh - 2011308",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi SC",
+    "rounds": {
+      "2": {
+        "opening_rank": 3050,
+        "closing_rank": 3050
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Innovations in Professional Studies, Plot no 2B/1, Knowledge Park - III, Greater Noida, Uttar Pradesh - 2011308",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 306,
+        "closing_rank": 461
+      },
+      "2": {
+        "opening_rank": 311,
+        "closing_rank": 958
+      },
+      "3": {
+        "opening_rank": 644,
+        "closing_rank": 3077
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Professional Studies, Sector-9, Dwarka (Adj. Pillar No. 1160), New Delhi-110075",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 14,
+        "closing_rank": 682
+      },
+      "2": {
+        "opening_rank": 185,
+        "closing_rank": 984
+      },
+      "3": {
+        "opening_rank": 185,
+        "closing_rank": 1381
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Professional Studies, Sector-9, Dwarka (Adj. Pillar No. 1160), New Delhi-110075",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi SC",
+    "rounds": {
+      "2": {
+        "opening_rank": 2119,
+        "closing_rank": 2119
+      },
+      "3": {
+        "opening_rank": 2119,
+        "closing_rank": 2119
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Professional Studies, Sector-9, Dwarka (Adj. Pillar No. 1160), New Delhi-110075",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 39,
+        "closing_rank": 269
+      },
+      "2": {
+        "opening_rank": 39,
+        "closing_rank": 345
+      },
+      "3": {
+        "opening_rank": 39,
+        "closing_rank": 382
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Professional Studies, Sector-9, Dwarka (Adj. Pillar No. 1160), New Delhi-110075",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "2": {
+        "opening_rank": 892,
+        "closing_rank": 892
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Professional Studies, Sector-9, Dwarka (Adj. Pillar No. 1160), New Delhi-110075",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 721,
+        "closing_rank": 1040
+      },
+      "2": {
+        "opening_rank": 806,
+        "closing_rank": 1244
+      },
+      "3": {
+        "opening_rank": 814,
+        "closing_rank": 1981
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Professional Studies, Sector-9, Dwarka (Adj. Pillar No. 1160), New Delhi-110075",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "2": {
+        "opening_rank": 939,
+        "closing_rank": 939
+      },
+      "3": {
+        "opening_rank": 939,
+        "closing_rank": 939
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Professional Studies, Sector-9, Dwarka (Adj. Pillar No. 1160), New Delhi-110075",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 275,
+        "closing_rank": 299
+      },
+      "2": {
+        "opening_rank": 290,
+        "closing_rank": 367
+      },
+      "3": {
+        "opening_rank": 390,
+        "closing_rank": 489
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Trinity Institute of Professional Studies, Sector-9, Dwarka (Adj. Pillar No. 1160), New Delhi-110075",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2987,
+        "closing_rank": 2987
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "United College of Education, Plot No. 50, Knowledge Park 3, Greater Noida, G B Nagar, UP",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1168,
+        "closing_rank": 2739
+      },
+      "2": {
+        "opening_rank": 1168,
+        "closing_rank": 3071
+      },
+      "3": {
+        "opening_rank": 1168,
+        "closing_rank": 2854
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "United College of Education, Plot No. 50, Knowledge Park 3, Greater Noida, G B Nagar, UP",
+    "program": "Bachelor of Arts [Journalism and Mass Communications]",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 603,
+        "closing_rank": 1009
+      },
+      "2": {
+        "opening_rank": 709,
+        "closing_rank": 1289
+      },
+      "3": {
+        "opening_rank": 710,
+        "closing_rank": 3023
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 255,
+        "closing_rank": 2380
+      },
+      "2": {
+        "opening_rank": 415,
+        "closing_rank": 2919
+      },
+      "3": {
+        "opening_rank": 415,
+        "closing_rank": 2919
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General PWD",
+    "rounds": {
+      "1": {
+        "opening_rank": 972,
+        "closing_rank": 2316
+      },
+      "2": {
+        "opening_rank": 972,
+        "closing_rank": 2316
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1,
+        "closing_rank": 196
+      },
+      "2": {
+        "opening_rank": 1,
+        "closing_rank": 270
+      },
+      "3": {
+        "opening_rank": 1,
+        "closing_rank": 302
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 292,
+        "closing_rank": 2745
+      },
+      "2": {
+        "opening_rank": 292,
+        "closing_rank": 3061
+      },
+      "3": {
+        "opening_rank": 387,
+        "closing_rank": 3061
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Delhi ST",
+    "rounds": {
+      "1": {
+        "opening_rank": 1743,
+        "closing_rank": 1743
+      },
+      "2": {
+        "opening_rank": 1743,
+        "closing_rank": 1743
+      },
+      "3": {
+        "opening_rank": 1743,
+        "closing_rank": 1743
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2191,
+        "closing_rank": 2191
+      },
+      "2": {
+        "opening_rank": 2191,
+        "closing_rank": 2191
+      },
+      "3": {
+        "opening_rank": 2191,
+        "closing_rank": 2191
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General PWD",
+    "rounds": {
+      "1": {
+        "opening_rank": 432,
+        "closing_rank": 432
+      },
+      "2": {
+        "opening_rank": 432,
+        "closing_rank": 432
+      },
+      "3": {
+        "opening_rank": 432,
+        "closing_rank": 432
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3,
+        "closing_rank": 70
+      },
+      "2": {
+        "opening_rank": 5,
+        "closing_rank": 130
+      },
+      "3": {
+        "opening_rank": 5,
+        "closing_rank": 130
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 395,
+        "closing_rank": 1875
+      },
+      "2": {
+        "opening_rank": 395,
+        "closing_rank": 1875
+      },
+      "3": {
+        "opening_rank": 395,
+        "closing_rank": 1875
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift I)",
+    "category": "Outside Delhi ST",
+    "rounds": {
+      "1": {
+        "opening_rank": 2488,
+        "closing_rank": 2488
+      },
+      "2": {
+        "opening_rank": 2104,
+        "closing_rank": 2488
+      },
+      "3": {
+        "opening_rank": 2104,
+        "closing_rank": 2488
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2767,
+        "closing_rank": 1436
+      },
+      "2": {
+        "opening_rank": 2970,
+        "closing_rank": 1946
+      },
+      "3": {
+        "opening_rank": 730,
+        "closing_rank": 1946
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 4,
+        "closing_rank": 429
+      },
+      "2": {
+        "opening_rank": 175,
+        "closing_rank": 587
+      },
+      "3": {
+        "opening_rank": 175,
+        "closing_rank": 654
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 2233,
+        "closing_rank": 3050
+      },
+      "2": {
+        "opening_rank": 2233,
+        "closing_rank": 2988
+      },
+      "3": {
+        "opening_rank": 741,
+        "closing_rank": 2988
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1956,
+        "closing_rank": 1956
+      },
+      "2": {
+        "opening_rank": 1956,
+        "closing_rank": 1956
+      },
+      "3": {
+        "opening_rank": 1956,
+        "closing_rank": 1956
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 82,
+        "closing_rank": 140
+      },
+      "2": {
+        "opening_rank": 96,
+        "closing_rank": 176
+      },
+      "3": {
+        "opening_rank": 96,
+        "closing_rank": 197
+      }
+    }
+  },
+  {
+    "year": 2022,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Arts [Journalism and Mass Communications] (Shift II)",
+    "category": "Outside Delhi SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 906,
+        "closing_rank": 1374
+      },
+      "2": {
+        "opening_rank": 1374,
+        "closing_rank": 2687
+      },
+      "3": {
+        "opening_rank": 1374,
+        "closing_rank": 2687
+      }
+    }
+  }
+]

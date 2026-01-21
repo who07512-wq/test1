@@ -1,0 +1,458 @@
+[
+  {
+    "year": 2024,
+    "institute": "Bharatiya Vidya Bhavan, Kasturba Gandhi Marg, New Delhi 110001",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 635,
+        "closing_rank": 635
+      },
+      "2": {
+        "opening_rank": 635,
+        "closing_rank": 635
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Bharatiya Vidya Bhavan, Kasturba Gandhi Marg, New Delhi 110001",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 15,
+        "closing_rank": 366
+      },
+      "2": {
+        "opening_rank": 100,
+        "closing_rank": 621
+      },
+      "3": {
+        "opening_rank": 100,
+        "closing_rank": 1017
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Bharatiya Vidya Bhavan, Kasturba Gandhi Marg, New Delhi 110001",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 910,
+        "closing_rank": 910
+      },
+      "2": {
+        "opening_rank": 910,
+        "closing_rank": 910
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Bharatiya Vidya Bhavan, Kasturba Gandhi Marg, New Delhi 110001",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 206,
+        "closing_rank": 370
+      },
+      "2": {
+        "opening_rank": 391,
+        "closing_rank": 730
+      },
+      "3": {
+        "opening_rank": 290,
+        "closing_rank": 1177
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)( Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 118,
+        "closing_rank": 361
+      },
+      "2": {
+        "opening_rank": 497,
+        "closing_rank": 673
+      },
+      "3": {
+        "opening_rank": 723,
+        "closing_rank": 1007
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)( Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1142,
+        "closing_rank": 1142
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)( Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 221,
+        "closing_rank": 288
+      },
+      "2": {
+        "opening_rank": 515,
+        "closing_rank": 566
+      },
+      "3": {
+        "opening_rank": 1103,
+        "closing_rank": 1103
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)( Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 369,
+        "closing_rank": 497
+      },
+      "2": {
+        "opening_rank": 655,
+        "closing_rank": 738
+      },
+      "3": {
+        "opening_rank": 1060,
+        "closing_rank": 1195
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (English)(Honours)( Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 409,
+        "closing_rank": 504
+      },
+      "2": {
+        "opening_rank": 681,
+        "closing_rank": 993
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sirifort Institute of Management Studies, Plot No. 8, Sector - 25, Rohini, New Delhi",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 265,
+        "closing_rank": 413
+      },
+      "2": {
+        "opening_rank": 447,
+        "closing_rank": 640
+      },
+      "3": {
+        "opening_rank": 702,
+        "closing_rank": 985
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sirifort Institute of Management Studies, Plot No. 8, Sector - 25, Rohini, New Delhi",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 724,
+        "closing_rank": 724
+      },
+      "2": {
+        "opening_rank": 724,
+        "closing_rank": 724
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sirifort Institute of Management Studies, Plot No. 8, Sector - 25, Rohini, New Delhi",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 243,
+        "closing_rank": 375
+      },
+      "2": {
+        "opening_rank": 674,
+        "closing_rank": 952
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Delhi Other Backward Class",
+    "rounds": {
+      "1": {
+        "opening_rank": 434,
+        "closing_rank": 1257
+      },
+      "2": {
+        "opening_rank": 393,
+        "closing_rank": 992
+      },
+      "3": {
+        "opening_rank": 992,
+        "closing_rank": 1155
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Delhi Economic Weaker Section",
+    "rounds": {
+      "1": {
+        "opening_rank": 372,
+        "closing_rank": 1083
+      },
+      "2": {
+        "opening_rank": 744,
+        "closing_rank": 744
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 556,
+        "closing_rank": 556
+      },
+      "2": {
+        "opening_rank": 556,
+        "closing_rank": 601
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3,
+        "closing_rank": 192
+      },
+      "2": {
+        "opening_rank": 23,
+        "closing_rank": 364
+      },
+      "3": {
+        "opening_rank": 4,
+        "closing_rank": 813
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 1094,
+        "closing_rank": 1094
+      },
+      "2": {
+        "opening_rank": 1094,
+        "closing_rank": 1094
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 464,
+        "closing_rank": 1290
+      },
+      "2": {
+        "opening_rank": 982,
+        "closing_rank": 1717
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 426,
+        "closing_rank": 426
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 9,
+        "closing_rank": 166
+      },
+      "2": {
+        "opening_rank": 9,
+        "closing_rank": 505
+      },
+      "3": {
+        "opening_rank": 9,
+        "closing_rank": 1205
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "University School of Humanities and Social Sciences, GGS Indraprastha University Campus, Sector 16 C, Dwarka, Delhi",
+    "program": "4- year B.A. (English) Programme under 5 year UG-PG programme scheme",
+    "category": "Outside Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 424,
+        "closing_rank": 572
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 5,
+        "closing_rank": 233
+      },
+      "2": {
+        "opening_rank": 24,
+        "closing_rank": 456
+      },
+      "3": {
+        "opening_rank": 29,
+        "closing_rank": 684
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 242,
+        "closing_rank": 1104
+      },
+      "2": {
+        "opening_rank": 486,
+        "closing_rank": 1189
+      },
+      "3": {
+        "opening_rank": 862,
+        "closing_rank": 1189
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 273,
+        "closing_rank": 273
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "2": {
+        "opening_rank": 712,
+        "closing_rank": 712
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 8,
+        "closing_rank": 200
+      },
+      "2": {
+        "opening_rank": 53,
+        "closing_rank": 407
+      },
+      "3": {
+        "opening_rank": 1,
+        "closing_rank": 1163
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekanand Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (English)(Honours)",
+    "category": "Outside Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 761,
+        "closing_rank": 914
+      }
+    }
+  }
+]

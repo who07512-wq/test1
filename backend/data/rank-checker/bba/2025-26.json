@@ -1,0 +1,302 @@
+[
+  {
+    "year": 2025,
+    "institute": "Army Institute of Management & Technology, Plot No. M-1, Block No. P-5, Sector-Pocket-5, Greater NOIDA-201306",
+    "program": "Bachelor of Business Administration",
+    "category": "ARMY",
+    "rounds": {
+      "1": {
+        "opening_rank": 3348,
+        "closing_rank": 14389
+      },
+      "2": {
+        "opening_rank": 4790,
+        "closing_rank": 14303
+      },
+      "3": {
+        "opening_rank": 4790,
+        "closing_rank": 14303
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Banarsidas Chandiwala Institute of Professional Studies, Plot No. 9 Sec 11, Phase I Dwarka, New Delhi 110075",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1260,
+        "closing_rank": 4573
+      },
+      "2": {
+        "opening_rank": 2520,
+        "closing_rank": 6655
+      },
+      "3": {
+        "opening_rank": 3495,
+        "closing_rank": 11065
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Banarsidas Chandiwala Institute of Professional Studies, Plot No. 9 Sec 11, Phase I Dwarka, New Delhi 110075",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 900,
+        "closing_rank": 2172
+      },
+      "2": {
+        "opening_rank": 973,
+        "closing_rank": 3244
+      },
+      "3": {
+        "opening_rank": 973,
+        "closing_rank": 5638
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 29,
+        "closing_rank": 894
+      },
+      "2": {
+        "opening_rank": 32,
+        "closing_rank": 1412
+      },
+      "3": {
+        "opening_rank": 69,
+        "closing_rank": 1919
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector 22, Rohini, Delhi-110085",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 226,
+        "closing_rank": 568
+      },
+      "2": {
+        "opening_rank": 233,
+        "closing_rank": 782
+      },
+      "3": {
+        "opening_rank": 233,
+        "closing_rank": 1041
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Surajmal Institute, C 4 Janak Puri, New Delhi 110058",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5,
+        "closing_rank": 462
+      },
+      "2": {
+        "opening_rank": 21,
+        "closing_rank": 669
+      },
+      "3": {
+        "opening_rank": 49,
+        "closing_rank": 961
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Surajmal Institute, C 4 Janak Puri, New Delhi 110058",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 8,
+        "closing_rank": 191
+      },
+      "2": {
+        "opening_rank": 91,
+        "closing_rank": 320
+      },
+      "3": {
+        "opening_rank": 91,
+        "closing_rank": 397
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1,
+        "closing_rank": 302
+      },
+      "2": {
+        "opening_rank": 1,
+        "closing_rank": 471
+      },
+      "3": {
+        "opening_rank": 1,
+        "closing_rank": 571
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi 110034",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 27,
+        "closing_rank": 345
+      },
+      "2": {
+        "opening_rank": 27,
+        "closing_rank": 417
+      },
+      "3": {
+        "opening_rank": 229,
+        "closing_rank": 558
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Management Studies Sec 16 C Dwarka GGSIP Univeristy",
+    "program": "Bachelor of Business Administration",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2,
+        "closing_rank": 84
+      },
+      "2": {
+        "opening_rank": 2,
+        "closing_rank": 98
+      },
+      "3": {
+        "opening_rank": 2,
+        "closing_rank": 178
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Management Studies Sec 16 C Dwarka GGSIP Univeristy",
+    "program": "Bachelor of Business Administration",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 22,
+        "closing_rank": 164
+      },
+      "2": {
+        "opening_rank": 20,
+        "closing_rank": 271
+      },
+      "3": {
+        "opening_rank": 22,
+        "closing_rank": 274
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 471,
+        "closing_rank": 1239
+      },
+      "2": {
+        "opening_rank": 1092,
+        "closing_rank": 1849
+      },
+      "3": {
+        "opening_rank": 1117,
+        "closing_rank": 2534
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 572,
+        "closing_rank": 854
+      },
+      "2": {
+        "opening_rank": 842,
+        "closing_rank": 972
+      },
+      "3": {
+        "opening_rank": 908,
+        "closing_rank": 1256
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Jagannath International Management School, MOR Pocket 105, Kalkaji (Opp Kalkaji Police Station), Delhi-110019",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 334,
+        "closing_rank": 1776
+      },
+      "2": {
+        "opening_rank": 819,
+        "closing_rank": 2358
+      },
+      "3": {
+        "opening_rank": 819,
+        "closing_rank": 3489
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Jagannath International Management School, MOR Pocket 105, Kalkaji (Opp Kalkaji Police Station), Delhi-110019",
+    "program": "Bachelor of Business Administration (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 698,
+        "closing_rank": 968
+      },
+      "2": {
+        "opening_rank": 897,
+        "closing_rank": 1105
+      },
+      "3": {
+        "opening_rank": 1040,
+        "closing_rank": 1529
+      }
+    }
+  }
+]

@@ -1,0 +1,3218 @@
+[
+  {
+    "year": 2024,
+    "institute": "Banarsidas Chandiwala Institute of Information Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 3623,
+        "closing_rank": 3623
+      },
+      "2": {
+        "opening_rank": 3623,
+        "closing_rank": 3623
+      },
+      "3": {
+        "opening_rank": 3623,
+        "closing_rank": 3623
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Banarsidas Chandiwala Institute of Information Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 336,
+        "closing_rank": 2058
+      },
+      "2": {
+        "opening_rank": 595,
+        "closing_rank": 2424
+      },
+      "3": {
+        "opening_rank": 879,
+        "closing_rank": 3003
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Banarsidas Chandiwala Institute of Information Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3737,
+        "closing_rank": 6261
+      },
+      "2": {
+        "opening_rank": 3884,
+        "closing_rank": 6261
+      },
+      "3": {
+        "opening_rank": 3884,
+        "closing_rank": 6261
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Banarsidas Chandiwala Institute of Information Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 3749,
+        "closing_rank": 3749
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Banarsidas Chandiwala Institute of Information Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 756,
+        "closing_rank": 1561
+      },
+      "2": {
+        "opening_rank": 971,
+        "closing_rank": 2340
+      },
+      "3": {
+        "opening_rank": 971,
+        "closing_rank": 3150
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Banarsidas Chandiwala Institute of Information Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 2843,
+        "closing_rank": 2843
+      },
+      "2": {
+        "opening_rank": 2843,
+        "closing_rank": 2843
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Bharatiya Vidya Bhavan",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 245,
+        "closing_rank": 2603
+      },
+      "2": {
+        "opening_rank": 972,
+        "closing_rank": 3272
+      },
+      "3": {
+        "opening_rank": 972,
+        "closing_rank": 4416
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Bharatiya Vidya Bhavan",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 5297,
+        "closing_rank": 6126
+      },
+      "2": {
+        "opening_rank": 4705,
+        "closing_rank": 4705
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Bharatiya Vidya Bhavan",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1829,
+        "closing_rank": 2858
+      },
+      "2": {
+        "opening_rank": 1829,
+        "closing_rank": 5093
+      },
+      "3": {
+        "opening_rank": 2706,
+        "closing_rank": 5645
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1216,
+        "closing_rank": 3403
+      },
+      "2": {
+        "opening_rank": 1556,
+        "closing_rank": 4731
+      },
+      "3": {
+        "opening_rank": 2075,
+        "closing_rank": 6465
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 5681,
+        "closing_rank": 5978
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2162,
+        "closing_rank": 3048
+      },
+      "2": {
+        "opening_rank": 3471,
+        "closing_rank": 5291
+      },
+      "3": {
+        "opening_rank": 3727,
+        "closing_rank": 6109
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3399,
+        "closing_rank": 3399
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2679,
+        "closing_rank": 3796
+      },
+      "2": {
+        "opening_rank": 2587,
+        "closing_rank": 5246
+      },
+      "3": {
+        "opening_rank": 4457,
+        "closing_rank": 5903
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3060,
+        "closing_rank": 3553
+      },
+      "2": {
+        "opening_rank": 5536,
+        "closing_rank": 6300
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "COMM-IT, Career Academy(Minority Educational Institution)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 4700,
+        "closing_rank": 5850
+      },
+      "2": {
+        "opening_rank": 5850,
+        "closing_rank": 5850
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "COMM-IT, Career Academy(Minority Educational Institution)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2202,
+        "closing_rank": 3968
+      },
+      "2": {
+        "opening_rank": 2651,
+        "closing_rank": 5458
+      },
+      "3": {
+        "opening_rank": 2651,
+        "closing_rank": 6380
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "COMM-IT, Career Academy(Minority Educational Institution)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 5732,
+        "closing_rank": 5732
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "COMM-IT, Career Academy(Minority Educational Institution)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2872,
+        "closing_rank": 3820
+      },
+      "2": {
+        "opening_rank": 5039,
+        "closing_rank": 5039
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1434,
+        "closing_rank": 2573
+      },
+      "2": {
+        "opening_rank": 1434,
+        "closing_rank": 3915
+      },
+      "3": {
+        "opening_rank": 1434,
+        "closing_rank": 5276
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 2621,
+        "closing_rank": 4631
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2862,
+        "closing_rank": 3589
+      },
+      "2": {
+        "opening_rank": 4377,
+        "closing_rank": 6208
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Delhi Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 25,
+        "closing_rank": 3543
+      },
+      "2": {
+        "opening_rank": 1031,
+        "closing_rank": 4863
+      },
+      "3": {
+        "opening_rank": 1543,
+        "closing_rank": 6397
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Delhi Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 806,
+        "closing_rank": 1547
+      },
+      "2": {
+        "opening_rank": 1547,
+        "closing_rank": 5570
+      },
+      "3": {
+        "opening_rank": 1421,
+        "closing_rank": 5713
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Don Bosco Institute of Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 3404,
+        "closing_rank": 3404
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Don Bosco Institute of Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 515,
+        "closing_rank": 3283
+      },
+      "2": {
+        "opening_rank": 515,
+        "closing_rank": 4222
+      },
+      "3": {
+        "opening_rank": 515,
+        "closing_rank": 5427
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Don Bosco Institute of Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3996,
+        "closing_rank": 4821
+      },
+      "2": {
+        "opening_rank": 4600,
+        "closing_rank": 5968
+      },
+      "3": {
+        "opening_rank": 5968,
+        "closing_rank": 5968
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Don Bosco Institute of Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 4069,
+        "closing_rank": 4069
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Don Bosco Institute of Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1166,
+        "closing_rank": 2745
+      },
+      "2": {
+        "opening_rank": 1536,
+        "closing_rank": 5074
+      },
+      "3": {
+        "opening_rank": 1536,
+        "closing_rank": 6378
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1617,
+        "closing_rank": 3225
+      },
+      "2": {
+        "opening_rank": 1746,
+        "closing_rank": 4102
+      },
+      "3": {
+        "opening_rank": 1825,
+        "closing_rank": 6297
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 5704,
+        "closing_rank": 5704
+      },
+      "2": {
+        "opening_rank": 5704,
+        "closing_rank": 5704
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2081,
+        "closing_rank": 3326
+      },
+      "2": {
+        "opening_rank": 2839,
+        "closing_rank": 5190
+      },
+      "3": {
+        "opening_rank": 2839,
+        "closing_rank": 5190
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3987,
+        "closing_rank": 3987
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3081,
+        "closing_rank": 3509
+      },
+      "2": {
+        "opening_rank": 2057,
+        "closing_rank": 4451
+      },
+      "3": {
+        "opening_rank": 3111,
+        "closing_rank": 6396
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3365,
+        "closing_rank": 3875
+      },
+      "2": {
+        "opening_rank": 4894,
+        "closing_rank": 6467
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Ideal Institute of Management and Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 767,
+        "closing_rank": 2938
+      },
+      "2": {
+        "opening_rank": 1016,
+        "closing_rank": 3928
+      },
+      "3": {
+        "opening_rank": 1449,
+        "closing_rank": 5266
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Ideal Institute of Management and Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3170,
+        "closing_rank": 5968
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Ideal Institute of Management and Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 855,
+        "closing_rank": 2673
+      },
+      "2": {
+        "opening_rank": 855,
+        "closing_rank": 5696
+      },
+      "3": {
+        "opening_rank": 3294,
+        "closing_rank": 3294
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2314,
+        "closing_rank": 4862
+      },
+      "2": {
+        "opening_rank": 3843,
+        "closing_rank": 4862
+      },
+      "3": {
+        "opening_rank": 2629,
+        "closing_rank": 4862
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 178,
+        "closing_rank": 987
+      },
+      "2": {
+        "opening_rank": 178,
+        "closing_rank": 1282
+      },
+      "3": {
+        "opening_rank": 178,
+        "closing_rank": 1404
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 2148,
+        "closing_rank": 4701
+      },
+      "2": {
+        "opening_rank": 3270,
+        "closing_rank": 5681
+      },
+      "3": {
+        "opening_rank": 3270,
+        "closing_rank": 6408
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 1793,
+        "closing_rank": 1793
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 4060,
+        "closing_rank": 4060
+      },
+      "2": {
+        "opening_rank": 928,
+        "closing_rank": 928
+      },
+      "3": {
+        "opening_rank": 2470,
+        "closing_rank": 2470
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 493,
+        "closing_rank": 793
+      },
+      "2": {
+        "opening_rank": 493,
+        "closing_rank": 865
+      },
+      "3": {
+        "opening_rank": 493,
+        "closing_rank": 1343
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 2902,
+        "closing_rank": 3237
+      },
+      "2": {
+        "opening_rank": 2295,
+        "closing_rank": 4670
+      },
+      "3": {
+        "opening_rank": 4670,
+        "closing_rank": 4670
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 832,
+        "closing_rank": 1309
+      },
+      "2": {
+        "opening_rank": 888,
+        "closing_rank": 1617
+      },
+      "3": {
+        "opening_rank": 888,
+        "closing_rank": 1801
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3769,
+        "closing_rank": 6408
+      },
+      "2": {
+        "opening_rank": 4253,
+        "closing_rank": 6408
+      },
+      "3": {
+        "opening_rank": 4253,
+        "closing_rank": 5914
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 3997,
+        "closing_rank": 3997
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 5148,
+        "closing_rank": 5148
+      },
+      "2": {
+        "opening_rank": 5148,
+        "closing_rank": 5148
+      },
+      "3": {
+        "opening_rank": 5148,
+        "closing_rank": 5148
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 859,
+        "closing_rank": 995
+      },
+      "2": {
+        "opening_rank": 867,
+        "closing_rank": 1285
+      },
+      "3": {
+        "opening_rank": 938,
+        "closing_rank": 2715
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3390,
+        "closing_rank": 3390
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 3662,
+        "closing_rank": 3662
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 5597,
+        "closing_rank": 5597
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 497,
+        "closing_rank": 1376
+      },
+      "2": {
+        "opening_rank": 497,
+        "closing_rank": 1719
+      },
+      "3": {
+        "opening_rank": 497,
+        "closing_rank": 2025
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 3229,
+        "closing_rank": 3229
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3309,
+        "closing_rank": 5332
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 6381,
+        "closing_rank": 6381
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2117,
+        "closing_rank": 2117
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 928,
+        "closing_rank": 1180
+      },
+      "2": {
+        "opening_rank": 1150,
+        "closing_rank": 1621
+      },
+      "3": {
+        "opening_rank": 1150,
+        "closing_rank": 3041
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4101,
+        "closing_rank": 4670
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 932,
+        "closing_rank": 1592
+      },
+      "2": {
+        "opening_rank": 734,
+        "closing_rank": 1960
+      },
+      "3": {
+        "opening_rank": 734,
+        "closing_rank": 2471
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2199,
+        "closing_rank": 2199
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1015,
+        "closing_rank": 1414
+      },
+      "2": {
+        "opening_rank": 1015,
+        "closing_rank": 1958
+      },
+      "3": {
+        "opening_rank": 1015,
+        "closing_rank": 3812
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Institute of Innovation in Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 6137,
+        "closing_rank": 6137
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "KM",
+    "rounds": {
+      "1": {
+        "opening_rank": 1619,
+        "closing_rank": 1619
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 3307,
+        "closing_rank": 1754
+      },
+      "2": {
+        "opening_rank": 3307,
+        "closing_rank": 3666
+      },
+      "3": {
+        "opening_rank": 3307,
+        "closing_rank": 3923
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 242,
+        "closing_rank": 752
+      },
+      "2": {
+        "opening_rank": 456,
+        "closing_rank": 1002
+      },
+      "3": {
+        "opening_rank": 456,
+        "closing_rank": 1123
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 4891,
+        "closing_rank": 4891
+      },
+      "2": {
+        "opening_rank": 4891,
+        "closing_rank": 4891
+      },
+      "3": {
+        "opening_rank": 4891,
+        "closing_rank": 4891
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 2898,
+        "closing_rank": 3468
+      },
+      "2": {
+        "opening_rank": 3125,
+        "closing_rank": 4590
+      },
+      "3": {
+        "opening_rank": 3125,
+        "closing_rank": 5548
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 3989,
+        "closing_rank": 3989
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 49,
+        "closing_rank": 629
+      },
+      "2": {
+        "opening_rank": 49,
+        "closing_rank": 739
+      },
+      "3": {
+        "opening_rank": 49,
+        "closing_rank": 1223
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 2216,
+        "closing_rank": 2216
+      },
+      "2": {
+        "opening_rank": 2216,
+        "closing_rank": 2216
+      },
+      "3": {
+        "opening_rank": 2216,
+        "closing_rank": 2216
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 3666,
+        "closing_rank": 3923
+      },
+      "2": {
+        "opening_rank": 3923,
+        "closing_rank": 3923
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 680,
+        "closing_rank": 957
+      },
+      "2": {
+        "opening_rank": 755,
+        "closing_rank": 1233
+      },
+      "3": {
+        "opening_rank": 755,
+        "closing_rank": 1359
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3760,
+        "closing_rank": 4434
+      },
+      "2": {
+        "opening_rank": 3887,
+        "closing_rank": 5186
+      },
+      "3": {
+        "opening_rank": 3924,
+        "closing_rank": 6317
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 3205,
+        "closing_rank": 3205
+      },
+      "2": {
+        "opening_rank": 2117,
+        "closing_rank": 2117
+      },
+      "3": {
+        "opening_rank": 2117,
+        "closing_rank": 2117
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 659,
+        "closing_rank": 739
+      },
+      "2": {
+        "opening_rank": 900,
+        "closing_rank": 1152
+      },
+      "3": {
+        "opening_rank": 900,
+        "closing_rank": 1266
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagan Institute Of Management Studies (Rohini)",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3107,
+        "closing_rank": 3107
+      },
+      "2": {
+        "opening_rank": 4101,
+        "closing_rank": 4101
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2957,
+        "closing_rank": 4243
+      },
+      "2": {
+        "opening_rank": 4243,
+        "closing_rank": 4698
+      },
+      "3": {
+        "opening_rank": 4243,
+        "closing_rank": 4698
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 200,
+        "closing_rank": 902
+      },
+      "2": {
+        "opening_rank": 200,
+        "closing_rank": 1290
+      },
+      "3": {
+        "opening_rank": 200,
+        "closing_rank": 1485
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 2548,
+        "closing_rank": 4186
+      },
+      "2": {
+        "opening_rank": 2548,
+        "closing_rank": 6158
+      },
+      "3": {
+        "opening_rank": 2548,
+        "closing_rank": 4972
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "3": {
+        "opening_rank": 3989,
+        "closing_rank": 3989
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 510,
+        "closing_rank": 813
+      },
+      "2": {
+        "opening_rank": 626,
+        "closing_rank": 1112
+      },
+      "3": {
+        "opening_rank": 700,
+        "closing_rank": 1443
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 5117,
+        "closing_rank": 5117
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 4698,
+        "closing_rank": 4698
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 891,
+        "closing_rank": 1222
+      },
+      "2": {
+        "opening_rank": 1079,
+        "closing_rank": 1597
+      },
+      "3": {
+        "opening_rank": 1079,
+        "closing_rank": 1852
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4323,
+        "closing_rank": 6308
+      },
+      "2": {
+        "opening_rank": 5322,
+        "closing_rank": 6308
+      },
+      "3": {
+        "opening_rank": 4800,
+        "closing_rank": 5322
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 3659,
+        "closing_rank": 3659
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Jagannath International Management School",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 695,
+        "closing_rank": 923
+      },
+      "2": {
+        "opening_rank": 695,
+        "closing_rank": 1374
+      },
+      "3": {
+        "opening_rank": 1374,
+        "closing_rank": 2478
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 4556,
+        "closing_rank": 5610
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 521,
+        "closing_rank": 2710
+      },
+      "2": {
+        "opening_rank": 1121,
+        "closing_rank": 4173
+      },
+      "3": {
+        "opening_rank": 1190,
+        "closing_rank": 6233
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3408,
+        "closing_rank": 6317
+      },
+      "2": {
+        "opening_rank": 6317,
+        "closing_rank": 6317
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 2470,
+        "closing_rank": 2470
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1331,
+        "closing_rank": 2029
+      },
+      "2": {
+        "opening_rank": 164,
+        "closing_rank": 3820
+      },
+      "3": {
+        "opening_rank": 164,
+        "closing_rank": 6167
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kalka Institute for Research and Advanced Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 374,
+        "closing_rank": 3570
+      },
+      "2": {
+        "opening_rank": 2354,
+        "closing_rank": 4687
+      },
+      "3": {
+        "opening_rank": 2354,
+        "closing_rank": 6400
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kalka Institute for Research and Advanced Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2226,
+        "closing_rank": 3650
+      },
+      "2": {
+        "opening_rank": 3150,
+        "closing_rank": 6402
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kamal Institute of Higher Education and Advance Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1581,
+        "closing_rank": 3878
+      },
+      "2": {
+        "opening_rank": 1581,
+        "closing_rank": 4903
+      },
+      "3": {
+        "opening_rank": 1581,
+        "closing_rank": 6445
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kamal Institute of Higher Education and Advance Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4104,
+        "closing_rank": 5128
+      },
+      "2": {
+        "opening_rank": 5128,
+        "closing_rank": 5128
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kamal Institute of Higher Education and Advance Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3204,
+        "closing_rank": 3984
+      },
+      "2": {
+        "opening_rank": 3220,
+        "closing_rank": 5810
+      },
+      "3": {
+        "opening_rank": 3868,
+        "closing_rank": 3868
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kamal Institute of Higher Education and Advance Technology",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3076,
+        "closing_rank": 4106
+      },
+      "2": {
+        "opening_rank": 4710,
+        "closing_rank": 5200
+      },
+      "3": {
+        "opening_rank": 3428,
+        "closing_rank": 6028
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kamal Institute of Higher Education and Advance Technology",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1515,
+        "closing_rank": 3859
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kasturi Ram College of Higher Education",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2525,
+        "closing_rank": 3948
+      },
+      "2": {
+        "opening_rank": 2525,
+        "closing_rank": 4738
+      },
+      "3": {
+        "opening_rank": 1394,
+        "closing_rank": 6401
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kasturi Ram College of Higher Education",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2213,
+        "closing_rank": 4063
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "KCC Institute of Legal & Higher Education",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1085,
+        "closing_rank": 4442
+      },
+      "2": {
+        "opening_rank": 1670,
+        "closing_rank": 5504
+      },
+      "3": {
+        "opening_rank": 1670,
+        "closing_rank": 6202
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "KCC Institute of Legal & Higher Education",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 4261,
+        "closing_rank": 4261
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "KCC Institute of Legal & Higher Education",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 679,
+        "closing_rank": 3580
+      },
+      "2": {
+        "opening_rank": 679,
+        "closing_rank": 5525
+      },
+      "3": {
+        "opening_rank": 679,
+        "closing_rank": 5580
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "KCC Institute of Legal & Higher Education",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4660,
+        "closing_rank": 4660
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "KCC Institute of Legal & Higher Education",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 4788,
+        "closing_rank": 4788
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Lingayas Lalita Devi Institute of Management Science",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2510,
+        "closing_rank": 4470
+      },
+      "2": {
+        "opening_rank": 3056,
+        "closing_rank": 5352
+      },
+      "3": {
+        "opening_rank": 4008,
+        "closing_rank": 6304
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Lingayas Lalita Devi Institute of Management Science",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3494,
+        "closing_rank": 4185
+      },
+      "2": {
+        "opening_rank": 3792,
+        "closing_rank": 6378
+      },
+      "3": {
+        "opening_rank": 3792,
+        "closing_rank": 3792
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 4513,
+        "closing_rank": 4760
+      },
+      "2": {
+        "opening_rank": 4513,
+        "closing_rank": 4760
+      },
+      "3": {
+        "opening_rank": 4513,
+        "closing_rank": 4760
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 4,
+        "closing_rank": 570
+      },
+      "2": {
+        "opening_rank": 5,
+        "closing_rank": 832
+      },
+      "3": {
+        "opening_rank": 5,
+        "closing_rank": 924
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1140,
+        "closing_rank": 2895
+      },
+      "2": {
+        "opening_rank": 1860,
+        "closing_rank": 3840
+      },
+      "3": {
+        "opening_rank": 1860,
+        "closing_rank": 3840
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 51,
+        "closing_rank": 612
+      },
+      "2": {
+        "opening_rank": 579,
+        "closing_rank": 831
+      },
+      "3": {
+        "opening_rank": 579,
+        "closing_rank": 976
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 2154,
+        "closing_rank": 2154
+      },
+      "2": {
+        "opening_rank": 3237,
+        "closing_rank": 3237
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 838,
+        "closing_rank": 977
+      },
+      "2": {
+        "opening_rank": 977,
+        "closing_rank": 956
+      },
+      "3": {
+        "opening_rank": 977,
+        "closing_rank": 956
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 12,
+        "closing_rank": 238
+      },
+      "2": {
+        "opening_rank": 12,
+        "closing_rank": 333
+      },
+      "3": {
+        "opening_rank": 12,
+        "closing_rank": 333
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 5079,
+        "closing_rank": 5445
+      },
+      "2": {
+        "opening_rank": 3229,
+        "closing_rank": 5445
+      },
+      "3": {
+        "opening_rank": 3229,
+        "closing_rank": 5445
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 371,
+        "closing_rank": 1076
+      },
+      "2": {
+        "opening_rank": 450,
+        "closing_rank": 1457
+      },
+      "3": {
+        "opening_rank": 450,
+        "closing_rank": 1542
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 248,
+        "closing_rank": 248
+      },
+      "2": {
+        "opening_rank": 248,
+        "closing_rank": 248
+      },
+      "3": {
+        "opening_rank": 928,
+        "closing_rank": 928
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1,
+        "closing_rank": 126
+      },
+      "2": {
+        "opening_rank": 21,
+        "closing_rank": 239
+      },
+      "3": {
+        "opening_rank": 21,
+        "closing_rank": 272
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 391,
+        "closing_rank": 1194
+      },
+      "2": {
+        "opening_rank": 391,
+        "closing_rank": 1194
+      },
+      "3": {
+        "opening_rank": 391,
+        "closing_rank": 1194
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 1089,
+        "closing_rank": 1089
+      },
+      "2": {
+        "opening_rank": 1089,
+        "closing_rank": 1089
+      },
+      "3": {
+        "opening_rank": 1089,
+        "closing_rank": 1089
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 4079,
+        "closing_rank": 5973
+      },
+      "2": {
+        "opening_rank": 4079,
+        "closing_rank": 1754
+      },
+      "3": {
+        "opening_rank": 4079,
+        "closing_rank": 1754
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 43,
+        "closing_rank": 527
+      },
+      "2": {
+        "opening_rank": 191,
+        "closing_rank": 676
+      },
+      "3": {
+        "opening_rank": 191,
+        "closing_rank": 717
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "2": {
+        "opening_rank": 4281,
+        "closing_rank": 4281
+      },
+      "3": {
+        "opening_rank": 4281,
+        "closing_rank": 4281
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1026,
+        "closing_rank": 1873
+      },
+      "2": {
+        "opening_rank": 1026,
+        "closing_rank": 3703
+      },
+      "3": {
+        "opening_rank": 1026,
+        "closing_rank": 4502
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 638,
+        "closing_rank": 638
+      },
+      "2": {
+        "opening_rank": 4069,
+        "closing_rank": 4069
+      },
+      "3": {
+        "opening_rank": 4069,
+        "closing_rank": 4069
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 828,
+        "closing_rank": 828
+      },
+      "2": {
+        "opening_rank": 828,
+        "closing_rank": 828
+      },
+      "3": {
+        "opening_rank": 828,
+        "closing_rank": 828
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 164,
+        "closing_rank": 360
+      },
+      "2": {
+        "opening_rank": 210,
+        "closing_rank": 532
+      },
+      "3": {
+        "opening_rank": 210,
+        "closing_rank": 625
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1616,
+        "closing_rank": 1655
+      },
+      "2": {
+        "opening_rank": 1616,
+        "closing_rank": 1655
+      },
+      "3": {
+        "opening_rank": 1616,
+        "closing_rank": 2295
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Management Education & Research Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 461,
+        "closing_rank": 1758
+      },
+      "2": {
+        "opening_rank": 656,
+        "closing_rank": 2255
+      },
+      "3": {
+        "opening_rank": 656,
+        "closing_rank": 3114
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Management Education & Research Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4500,
+        "closing_rank": 5322
+      },
+      "2": {
+        "opening_rank": 4500,
+        "closing_rank": 4500
+      },
+      "3": {
+        "opening_rank": 4500,
+        "closing_rank": 4500
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Management Education & Research Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1205,
+        "closing_rank": 1846
+      },
+      "2": {
+        "opening_rank": 1633,
+        "closing_rank": 2790
+      },
+      "3": {
+        "opening_rank": 3471,
+        "closing_rank": 5182
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Management Education & Research Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1682,
+        "closing_rank": 2047
+      },
+      "2": {
+        "opening_rank": 1461,
+        "closing_rank": 2754
+      },
+      "3": {
+        "opening_rank": 1772,
+        "closing_rank": 3795
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Management Education & Research Institute",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1968,
+        "closing_rank": 2357
+      },
+      "2": {
+        "opening_rank": 2280,
+        "closing_rank": 3665
+      },
+      "3": {
+        "opening_rank": 2280,
+        "closing_rank": 2280
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "New Delhi Institute of Management",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 696,
+        "closing_rank": 3412
+      },
+      "2": {
+        "opening_rank": 2374,
+        "closing_rank": 4555
+      },
+      "3": {
+        "opening_rank": 2374,
+        "closing_rank": 6286
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "New Delhi Institute of Management",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4553,
+        "closing_rank": 4553
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "New Delhi Institute of Management",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1862,
+        "closing_rank": 2127
+      },
+      "2": {
+        "opening_rank": 1862,
+        "closing_rank": 2662
+      },
+      "3": {
+        "opening_rank": 1862,
+        "closing_rank": 4964
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Shri Balwant Institute of Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2616,
+        "closing_rank": 4082
+      },
+      "2": {
+        "opening_rank": 3775,
+        "closing_rank": 5240
+      },
+      "3": {
+        "opening_rank": 3775,
+        "closing_rank": 6067
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Shri Balwant Institute of Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3533,
+        "closing_rank": 3562
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sirifort Institute of Management Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 943,
+        "closing_rank": 2956
+      },
+      "2": {
+        "opening_rank": 1465,
+        "closing_rank": 3918
+      },
+      "3": {
+        "opening_rank": 1361,
+        "closing_rank": 5452
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sirifort Institute of Management Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4283,
+        "closing_rank": 5501
+      },
+      "2": {
+        "opening_rank": 4283,
+        "closing_rank": 4402
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sirifort Institute of Management Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2050,
+        "closing_rank": 3215
+      },
+      "2": {
+        "opening_rank": 4575,
+        "closing_rank": 5420
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sri Guru Tegh Bahadur Institute of Management and Information Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 267,
+        "closing_rank": 2387
+      },
+      "2": {
+        "opening_rank": 1415,
+        "closing_rank": 3477
+      },
+      "3": {
+        "opening_rank": 1282,
+        "closing_rank": 4797
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sri Guru Tegh Bahadur Institute of Management and Information Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3435,
+        "closing_rank": 6313
+      },
+      "2": {
+        "opening_rank": 5380,
+        "closing_rank": 6256
+      },
+      "3": {
+        "opening_rank": 5380,
+        "closing_rank": 5380
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sri Guru Tegh Bahadur Institute of Management and Information Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 2295,
+        "closing_rank": 2295
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sri Guru Tegh Bahadur Institute of Management and Information Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 6000,
+        "closing_rank": 6000
+      },
+      "3": {
+        "opening_rank": 6000,
+        "closing_rank": 6000
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sri Guru Tegh Bahadur Institute of Management and Information Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 688,
+        "closing_rank": 2644
+      },
+      "2": {
+        "opening_rank": 3113,
+        "closing_rank": 5580
+      },
+      "3": {
+        "opening_rank": 2833,
+        "closing_rank": 5526
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sri Guru Tegh Bahadur Institute of Management and Information Technology",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3113,
+        "closing_rank": 3113
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sri Guru Tegh Bahadur Institute of Management and Information Technology",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1272,
+        "closing_rank": 3042
+      },
+      "2": {
+        "opening_rank": 1272,
+        "closing_rank": 4141
+      },
+      "3": {
+        "opening_rank": 1272,
+        "closing_rank": 5811
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Sri Guru Tegh Bahadur Institute of Management and Information Technology",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2706,
+        "closing_rank": 3426
+      },
+      "2": {
+        "opening_rank": 3154,
+        "closing_rank": 6393
+      },
+      "3": {
+        "opening_rank": 3154,
+        "closing_rank": 6393
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Tecnia Institute of Advanced Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 797,
+        "closing_rank": 2129
+      },
+      "2": {
+        "opening_rank": 1269,
+        "closing_rank": 2691
+      },
+      "3": {
+        "opening_rank": 1323,
+        "closing_rank": 3571
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Tecnia Institute of Advanced Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4655,
+        "closing_rank": 4823
+      },
+      "2": {
+        "opening_rank": 4823,
+        "closing_rank": 4823
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Tecnia Institute of Advanced Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1162,
+        "closing_rank": 2000
+      },
+      "2": {
+        "opening_rank": 1445,
+        "closing_rank": 3243
+      },
+      "3": {
+        "opening_rank": 1445,
+        "closing_rank": 6468
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Tecnia Institute of Advanced Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 6262,
+        "closing_rank": 6468
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Tecnia Institute of Advanced Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1211,
+        "closing_rank": 2556
+      },
+      "2": {
+        "opening_rank": 1211,
+        "closing_rank": 3500
+      },
+      "3": {
+        "opening_rank": 1211,
+        "closing_rank": 4537
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Tecnia Institute of Advanced Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2051,
+        "closing_rank": 2676
+      },
+      "2": {
+        "opening_rank": 2381,
+        "closing_rank": 3984
+      },
+      "3": {
+        "opening_rank": 3304,
+        "closing_rank": 3744
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Trinity Institute of Innovations in Professional Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 263,
+        "closing_rank": 2930
+      },
+      "2": {
+        "opening_rank": 2153,
+        "closing_rank": 4450
+      },
+      "3": {
+        "opening_rank": 3109,
+        "closing_rank": 6353
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Trinity Institute of Innovations in Professional Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1127,
+        "closing_rank": 2802
+      },
+      "2": {
+        "opening_rank": 3282,
+        "closing_rank": 4359
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 114,
+        "closing_rank": 1636
+      },
+      "2": {
+        "opening_rank": 939,
+        "closing_rank": 2054
+      },
+      "3": {
+        "opening_rank": 939,
+        "closing_rank": 2583
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1838,
+        "closing_rank": 5682
+      },
+      "2": {
+        "opening_rank": 4623,
+        "closing_rank": 5682
+      },
+      "3": {
+        "opening_rank": 4623,
+        "closing_rank": 5682
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 940,
+        "closing_rank": 1653
+      },
+      "2": {
+        "opening_rank": 1281,
+        "closing_rank": 2000
+      },
+      "3": {
+        "opening_rank": 1281,
+        "closing_rank": 3326
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 814,
+        "closing_rank": 1907
+      },
+      "2": {
+        "opening_rank": 1622,
+        "closing_rank": 2506
+      },
+      "3": {
+        "opening_rank": 2302,
+        "closing_rank": 2967
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4723,
+        "closing_rank": 4723
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1638,
+        "closing_rank": 1972
+      },
+      "2": {
+        "opening_rank": 1424,
+        "closing_rank": 2512
+      },
+      "3": {
+        "opening_rank": 1424,
+        "closing_rank": 6456
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 575,
+        "closing_rank": 2704
+      },
+      "2": {
+        "opening_rank": 575,
+        "closing_rank": 2704
+      },
+      "3": {
+        "opening_rank": 575,
+        "closing_rank": 2704
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2,
+        "closing_rank": 440
+      },
+      "2": {
+        "opening_rank": 2,
+        "closing_rank": 525
+      },
+      "3": {
+        "opening_rank": 2,
+        "closing_rank": 541
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 1153,
+        "closing_rank": 3754
+      },
+      "2": {
+        "opening_rank": 1153,
+        "closing_rank": 3754
+      },
+      "3": {
+        "opening_rank": 1153,
+        "closing_rank": 3754
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 999,
+        "closing_rank": 2749
+      },
+      "2": {
+        "opening_rank": 829,
+        "closing_rank": 2764
+      },
+      "3": {
+        "opening_rank": 829,
+        "closing_rank": 3166
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 1878,
+        "closing_rank": 1878
+      },
+      "2": {
+        "opening_rank": 1878,
+        "closing_rank": 1878
+      },
+      "3": {
+        "opening_rank": 1878,
+        "closing_rank": 1878
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 428,
+        "closing_rank": 428
+      },
+      "2": {
+        "opening_rank": 6000,
+        "closing_rank": 6000
+      },
+      "3": {
+        "opening_rank": 6000,
+        "closing_rank": 6000
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 44,
+        "closing_rank": 379
+      },
+      "2": {
+        "opening_rank": 44,
+        "closing_rank": 428
+      },
+      "3": {
+        "opening_rank": 44,
+        "closing_rank": 453
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1024,
+        "closing_rank": 2846
+      },
+      "2": {
+        "opening_rank": 1024,
+        "closing_rank": 2846
+      },
+      "3": {
+        "opening_rank": 1024,
+        "closing_rank": 4101
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 921,
+        "closing_rank": 1611
+      },
+      "2": {
+        "opening_rank": 1151,
+        "closing_rank": 2314
+      },
+      "3": {
+        "opening_rank": 1151,
+        "closing_rank": 2314
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 137,
+        "closing_rank": 649
+      },
+      "2": {
+        "opening_rank": 137,
+        "closing_rank": 847
+      },
+      "3": {
+        "opening_rank": 137,
+        "closing_rank": 905
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1114,
+        "closing_rank": 3174
+      },
+      "2": {
+        "opening_rank": 1114,
+        "closing_rank": 3760
+      },
+      "3": {
+        "opening_rank": 1114,
+        "closing_rank": 4520
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1668,
+        "closing_rank": 1668
+      },
+      "2": {
+        "opening_rank": 1668,
+        "closing_rank": 1668
+      },
+      "3": {
+        "opening_rank": 1668,
+        "closing_rank": 1668
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 9,
+        "closing_rank": 544
+      },
+      "2": {
+        "opening_rank": 449,
+        "closing_rank": 625
+      },
+      "3": {
+        "opening_rank": 449,
+        "closing_rank": 761
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1920,
+        "closing_rank": 3040
+      },
+      "2": {
+        "opening_rank": 2619,
+        "closing_rank": 2902
+      },
+      "3": {
+        "opening_rank": 2902,
+        "closing_rank": 2902
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "institute": "Kalka Institute for Research and Advanced Studies",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "2": {
+        "opening_rank": 3150,
+        "closing_rank": 6402
+      },
+      "3": {
+        "opening_rank": 164,
+        "closing_rank": 6167
+      }
+    }
+  }
+]

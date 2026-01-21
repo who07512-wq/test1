@@ -21,6 +21,9 @@ const { checkApiKey } = require("./api/auth");
 const { validateQuery } = require("./api/validate");
 const { rateLimit } = require("./api/rateLimit");
 
+// ================= RANK CHECKER =================
+const rankChecker = require("./api/rankChecker");
+
 // ================= CONFIG =================
 const PORT = process.env.PORT || 3000;
 const FRONTEND_DIR = path.join(__dirname, "../frontend");
@@ -200,6 +203,42 @@ app.get("/api/search", (req, res) => {
     return res.status(200).json(results);
   } catch (err) {
     console.error("SEARCH API ERROR:", err);
+    return res.status(500).json({ error: "Internal server error" });
+  }
+});
+
+// ================= RANK CHECKER API =================
+app.get("/api/rank-checker/courses", (req, res) => {
+  try {
+    const courses = rankChecker.getAvailableCourses();
+    return res.status(200).json(courses);
+  } catch (err) {
+    console.error("RANK CHECKER COURSES ERROR:", err);
+    return res.status(500).json({ error: "Internal server error" });
+  }
+});
+
+app.get("/api/rank-checker/details", (req, res) => {
+  const { course } = req.query;
+  try {
+    const details = rankChecker.getDetails(course);
+    return res.status(200).json(details);
+  } catch (err) {
+    console.error("RANK CHECKER DETAILS ERROR:", err);
+    return res.status(500).json({ error: "Internal server error" });
+  }
+});
+
+app.get("/api/rank-checker/search", (req, res) => {
+  const { rank, category, course } = req.query;
+  try {
+    const userRank = parseInt(rank);
+    if (isNaN(userRank)) return res.status(400).json({ error: "Invalid rank" });
+
+    const results = rankChecker.performSearch(userRank, category, course);
+    return res.status(200).json(results);
+  } catch (err) {
+    console.error("RANK CHECKER SEARCH ERROR:", err);
     return res.status(500).json({ error: "Internal server error" });
   }
 });

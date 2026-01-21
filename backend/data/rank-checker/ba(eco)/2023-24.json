@@ -1,0 +1,546 @@
+[
+  {
+    "year": 2023,
+    "institute": "Bharatiya Vidya Bhavan, Kasturba Gandhi Marg, New Delhi 110001",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 232,
+        "closing_rank": 603
+      },
+      "2": {
+        "opening_rank": 387,
+        "closing_rank": 773
+      },
+      "3": {
+        "opening_rank": 779,
+        "closing_rank": 1184
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Bharatiya Vidya Bhavan, Kasturba Gandhi Marg, New Delhi 110001",
+    "program": "Bachelor of Arts (Economics) (Honours)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 243,
+        "closing_rank": 530
+      },
+      "2": {
+        "opening_rank": 243,
+        "closing_rank": 748
+      },
+      "3": {
+        "opening_rank": 854,
+        "closing_rank": 1224
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 186,
+        "closing_rank": 186
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 373,
+        "closing_rank": 522
+      },
+      "2": {
+        "opening_rank": 555,
+        "closing_rank": 702
+      },
+      "3": {
+        "opening_rank": 825,
+        "closing_rank": 1168
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 314,
+        "closing_rank": 479
+      },
+      "2": {
+        "opening_rank": 582,
+        "closing_rank": 607
+      },
+      "3": {
+        "opening_rank": 749,
+        "closing_rank": 1087
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 538,
+        "closing_rank": 605
+      },
+      "2": {
+        "opening_rank": 605,
+        "closing_rank": 772
+      },
+      "3": {
+        "opening_rank": 1172,
+        "closing_rank": 1217
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology, Plot No.1037/1, Kapashera, New Delhi-110037",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 482,
+        "closing_rank": 482
+      },
+      "2": {
+        "opening_rank": 760,
+        "closing_rank": 760
+      },
+      "3": {
+        "opening_rank": 1111,
+        "closing_rank": 1218
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1773,
+        "closing_rank": 1773
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 173,
+        "closing_rank": 391
+      },
+      "2": {
+        "opening_rank": 368,
+        "closing_rank": 556
+      },
+      "3": {
+        "opening_rank": 663,
+        "closing_rank": 976
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 264,
+        "closing_rank": 418
+      },
+      "2": {
+        "opening_rank": 358,
+        "closing_rank": 557
+      },
+      "3": {
+        "opening_rank": 774,
+        "closing_rank": 1003
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 392,
+        "closing_rank": 509
+      },
+      "2": {
+        "opening_rank": 559,
+        "closing_rank": 674
+      },
+      "3": {
+        "opening_rank": 904,
+        "closing_rank": 1109
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Jagan Institute Of Management Studies (Rohini), 3, Institutional Area, Sector-5, Rohini, (Near Rajiv Gandhi Cancer Research Institute), Delhi-85",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 426,
+        "closing_rank": 472
+      },
+      "2": {
+        "opening_rank": 627,
+        "closing_rank": 730
+      },
+      "3": {
+        "opening_rank": 1004,
+        "closing_rank": 1074
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 306,
+        "closing_rank": 306
+      },
+      "2": {
+        "opening_rank": 306,
+        "closing_rank": 306
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 1643,
+        "closing_rank": 1643
+      },
+      "2": {
+        "opening_rank": 1643,
+        "closing_rank": 1643
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3,
+        "closing_rank": 108
+      },
+      "2": {
+        "opening_rank": 20,
+        "closing_rank": 300
+      },
+      "3": {
+        "opening_rank": 37,
+        "closing_rank": 675
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1592,
+        "closing_rank": 1775
+      },
+      "2": {
+        "opening_rank": 694,
+        "closing_rank": 1730
+      },
+      "3": {
+        "opening_rank": 1730,
+        "closing_rank": 1730
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 48,
+        "closing_rank": 205
+      },
+      "2": {
+        "opening_rank": 137,
+        "closing_rank": 314
+      },
+      "3": {
+        "opening_rank": 314,
+        "closing_rank": 598
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Outside Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1016,
+        "closing_rank": 1016
+      },
+      "2": {
+        "opening_rank": 1599,
+        "closing_rank": 1599
+      },
+      "3": {
+        "opening_rank": 1599,
+        "closing_rank": 1599
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1041,
+        "closing_rank": 1041
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 109,
+        "closing_rank": 357
+      },
+      "2": {
+        "opening_rank": 197,
+        "closing_rank": 501
+      },
+      "3": {
+        "opening_rank": 362,
+        "closing_rank": 896
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies, Sector-22, Rohini, Delhi-110085",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 244,
+        "closing_rank": 394
+      },
+      "2": {
+        "opening_rank": 473,
+        "closing_rank": 635
+      },
+      "3": {
+        "opening_rank": 827,
+        "closing_rank": 936
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1434,
+        "closing_rank": 1434
+      },
+      "2": {
+        "opening_rank": 700,
+        "closing_rank": 1334
+      },
+      "3": {
+        "opening_rank": 700,
+        "closing_rank": 1334
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 5,
+        "closing_rank": 194
+      },
+      "2": {
+        "opening_rank": 13,
+        "closing_rank": 342
+      },
+      "3": {
+        "opening_rank": 57,
+        "closing_rank": 639
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 619,
+        "closing_rank": 1788
+      },
+      "2": {
+        "opening_rank": 1374,
+        "closing_rank": 1633
+      },
+      "3": {
+        "opening_rank": 1374,
+        "closing_rank": 1374
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Delhi General Physical Handicapped",
+    "rounds": {
+      "1": {
+        "opening_rank": 1239,
+        "closing_rank": 1239
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 24,
+        "closing_rank": 251
+      },
+      "2": {
+        "opening_rank": 129,
+        "closing_rank": 407
+      },
+      "3": {
+        "opening_rank": 165,
+        "closing_rank": 748
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 8,
+        "closing_rank": 347
+      },
+      "2": {
+        "opening_rank": 8,
+        "closing_rank": 486
+      },
+      "3": {
+        "opening_rank": 274,
+        "closing_rank": 863
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1318,
+        "closing_rank": 1318
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift II",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 305,
+        "closing_rank": 407
+      },
+      "2": {
+        "opening_rank": 426,
+        "closing_rank": 545
+      },
+      "3": {
+        "opening_rank": 472,
+        "closing_rank": 998
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies-Technical Campus, AU Block (Outer Ring Road), Pitampura, New Delhi-110034",
+    "program": "Bachelor of Arts (Economics) (Honours)- Shift I",
+    "category": "Outside Delhi Scheduled Caste",
+    "rounds": {
+      "2": {
+        "opening_rank": 568,
+        "closing_rank": 859
+      }
+    }
+  }
+]
