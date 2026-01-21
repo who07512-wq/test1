@@ -3,7 +3,13 @@ const path = require("path");
 
 const PYQ_BASE = path.join(__dirname, "../../pyq");
 
-function loadAllPYQs() {
+let pyqCache = null;
+
+function loadAllPYQs(forceReload = false) {
+  if (pyqCache && !forceReload) {
+    return pyqCache;
+  }
+
   let allQuestions = [];
 
   function walk(dir) {
@@ -50,7 +56,12 @@ function loadAllPYQs() {
   }
 
   walk(PYQ_BASE);
+  pyqCache = allQuestions;
   return allQuestions;
 }
 
-module.exports = { loadAllPYQs };
+function clearCache() {
+  pyqCache = null;
+}
+
+module.exports = { loadAllPYQs, clearCache };
