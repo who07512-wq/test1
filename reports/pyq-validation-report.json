@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "total_files": 9,
+    "total_items": 959,
+    "valid_questions": 956,
+    "ignored_items": 3
+  },
+  "samples_ignored": [
+    {
+      "file": "/home/hackersage/Desktop/re/website/pyq/BCA/SEM1/FIT/2008-15.json",
+      "value": "ROM."
+    },
+    {
+      "file": "/home/hackersage/Desktop/re/website/pyq/BCA/SEM1/FIT/2008-15.json",
+      "value": "BCD."
+    },
+    {
+      "file": "/home/hackersage/Desktop/re/website/pyq/BCA/SEM1/FIT/2008-15.json",
+      "value": "FTP."
+    }
+  ],
+  "schema": {
+    "array_of_strings": 9
+  }
+}

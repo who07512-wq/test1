@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<header>Admin Dashboard</header>
+
+<div class="container">
+
+<div class="card">
+  <h3>Add Course</h3>
+  <input id="course" placeholder="Course name">
+  <button onclick="addCourse()">Add</button>
+</div>
+
+<div class="card">
+  <h3>Add Subject</h3>
+  <input id="subject" placeholder="Subject name">
+  <button onclick="addSubject()">Add</button>
+</div>
+
+<div class="card">
+  <h3>Upload PYQ JSON</h3>
+  <input type="file" id="pyqFile">
+  <button onclick="uploadPYQ()">Upload</button>
+</div>
+
+<div class="card">
+  <h3>Validate PYQs</h3>
+  <button onclick="runValidation()">Run Validator</button>
+  <pre id="validationOutput"></pre>
+</div>
+
+<a href="analytics.html">📊 View Analytics</a>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+<script src="js/upload.js"></script>
+</body>
+</html>
+

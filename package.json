@@ -1,0 +1,14 @@
+{
+    "name": "bca-pyq-fullstack",
+    "version": "1.0.0",
+    "description": "BCA Prep - Fullstack Question Bank Platform",
+    "main": "backend/index.js",
+    "scripts": {
+        "start": "node backend/index.js",
+        "install-backend": "cd backend && npm install",
+        "postinstall": "npm run install-backend"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head><title>Broken Link Finder</title></head>
+<body>
+    <h1>Broken Topic Diagnostics</h1>
+    <div id="report">Scanning...</div>
+
+    <script>
+        async function scan() {
+            const report = document.getElementById('report');
+            // 1. Get all topics from your API
+            const res = await fetch('/api/topics', {headers: {'x-api-key': 'super-secret-bca-key'}});
+            const topics = await res.json();
+            
+            let html = '<table border="1"><tr><th>Topic Name</th><th>Status</th><th>The Problem</th></tr>';
+
+            for (let t of topics) {
+                // 2. Try to fetch each topic exactly how the site does
+                const testUrl = `/api/pyq?topic=${t.topic}`;
+                const testRes = await fetch(testUrl, {headers: {'x-api-key': 'super-secret-bca-key'}});
+                const data = await testRes.json();
+
+                const isBroken = data.length === 0;
+                let reason = "Works Fine";
+
+                if (isBroken) {
+                    if (t.topic.includes('&')) reason = "Contains '&' - URL will break";
+                    else if (t.topic.includes('?')) reason = "Contains '?' - URL will break";
+                    else reason = "No matching data found in JSON files";
+                }
+
+                html += `<tr style="color: ${isBroken ? 'red' : 'green'}">
+                    <td>${t.topic}</td>
+                    <td>${isBroken ? 'BROKEN' : 'OK'}</td>
+                    <td>${reason}</td>
+                </tr>`;
+            }
+            report.innerHTML = html + '</table>';
+        }
+        scan();
+    </script>
+</body>
+</html>

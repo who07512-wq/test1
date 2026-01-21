@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Your Profile | BCA Prep</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="css/style.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body class="bg-light">
+
+    <div class="container main-content mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-10 col-lg-8">
+
+                <!-- Profile Header Card -->
+                <div
+                    class="card shadow-lg border-0 profile-card-mesh mb-5 fade-in-up rounded-4 overflow-hidden border-0">
+                    <div class="card-body p-0">
+                        <div class="row g-0">
+                            <!-- Left: User Info -->
+                            <div
+                                class="col-md-5 p-5 text-center d-flex flex-column align-items-center justify-content-center border-end border-light border-opacity-50">
+                                <div class="avatar-glow mb-4">
+                                    <div class="avatar-circle mb-0"
+                                        style="width: 110px; height: 110px; border: 4px solid white;">
+                                        <i class="bi bi-person-fill" style="font-size: 3.5rem;"></i>
+                                    </div>
+                                </div>
+                                <h2 class="fw-bold mb-1 h3 text-dark text-spacing" id="userEmail">Loading...</h2>
+                                <span
+                                    class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill px-3 py-2 small fw-bold tracking-widest text-uppercase">Student
+                                    Profile</span>
+                            </div>
+                            <!-- Right: Overview Stats -->
+                            <div class="col-md-7 p-5 d-flex align-items-center">
+                                <div class="w-100">
+                                    <div class="row g-4 mb-4">
+                                        <div class="col-6">
+                                            <div class="stat-pill">
+                                                <div class="stat-icon icon-blue mb-2">
+                                                    <i class="bi bi-journal-text"></i>
+                                                </div>
+                                                <div class="h2 mb-0 fw-bold text-dark" id="totalSubjects">0</div>
+                                                <div class="x-small text-muted fw-bold text-uppercase tracking-widest">
+                                                    Total Subjects</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="stat-pill">
+                                                <div class="stat-icon icon-pink mb-2">
+                                                    <i class="bi bi-lightning-charge-fill"></i>
+                                                </div>
+                                                <div class="h2 mb-0 fw-bold text-dark" id="avgAccuracy">0%</div>
+                                                <div class="x-small text-muted fw-bold text-uppercase tracking-widest">
+                                                    Accuracy</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="mt-4">
+                                        <label
+                                            class="form-label x-small text-muted fw-bold text-uppercase tracking-widest mb-2">Current
+                                            Academic Semester</label>
+                                        <div class="position-relative">
+                                            <select id="profileSemester"
+                                                class="form-select form-select-lg border-0 bg-white shadow-sm rounded-4 fw-bold py-3">
+                                                <option value="1">Semester 1 Dashboard</option>
+                                                <option value="2">Semester 2 Dashboard</option>
+                                                <option value="3">Semester 3 Dashboard</option>
+                                                <option value="4">Semester 4 Dashboard</option>
+                                                <option value="5">Semester 5 Dashboard</option>
+                                                <option value="6">Semester 6 Dashboard</option>
+                                            </select>
+                                            <div class="position-absolute end-0 top-50 translate-middle-y pe-3">
+                                                <i class="bi bi-chevron-down text-muted"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div> <!-- End Profile Card -->
+
+            <!-- Semester Completion Summary -->
+            <div id="semesterSummary"
+                class="card shadow-lg border-0 bg-primary text-white mb-5 fade-in-up d-none rounded-4">
+                <div class="card-body p-4 p-md-5">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                            <h4 class="fw-bold mb-1" id="semProgressTitle">Semester 1 Progress</h4>
+                            <p class="small mb-0 opacity-75 fw-medium" id="semProgressText">You've practiced 0 out
+                                of 4 subjects.</p>
+                        </div>
+                        <div class="text-end">
+                            <span class="display-6 fw-bold" id="semPercent">0%</span>
+                        </div>
+                    </div>
+                    <div class="progress mb-0 overflow-visible"
+                        style="height: 12px; background: rgba(255,255,255,0.15);">
+                        <div id="semProgressBar" class="progress-bar bg-white rounded-pill shadow-white"
+                            style="width: 0%; transition: width 0.8s ease;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Navigation -->
+            <ul class="nav nav-pills nav-fill bg-white p-2 rounded-4 shadow-sm mb-5 border" id="profileTabs"
+                role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-bold rounded-pill" id="progress-tab" data-bs-toggle="tab"
+                        data-bs-target="#progressContent" type="button" role="tab" aria-controls="progressContent"
+                        aria-selected="true">PROGRESS</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-bold rounded-pill" id="analytics-tab" data-bs-toggle="tab"
+                        data-bs-target="#analyticsContent" type="button" role="tab" aria-controls="analyticsContent"
+                        aria-selected="false">ANALYTICS</button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="profileTabContent">
+                <!-- Progress Tab Content -->
+                <div class="tab-pane fade show active" id="progressContent" role="tabpanel"
+                    aria-labelledby="progress-tab">
+
+                    <!-- Performance Overview -->
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm rounded-4 h-100 p-4">
+                                <h6 class="fw-bold text-success text-uppercase small tracking-widest mb-3">Strong Topics
+                                    🚀</h6>
+                                <div id="strongAreas" class="d-flex flex-wrap gap-2">
+                                    <span class="text-muted small">Keep practicing!</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm rounded-4 h-100 p-4">
+                                <h6 class="fw-bold text-danger text-uppercase small tracking-widest mb-3">Needs Revision
+                                    ⚠️</h6>
+                                <div id="weakAreas" class="d-flex flex-wrap gap-2">
+                                    <span class="text-muted small">No weak areas yet.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="fw-bold mb-0">Learning Progress</h4>
+                        <span class="badge bg-white text-dark border px-3 py-2 rounded-pill small fw-bold shadow-sm"
+                            id="countBadge">All Subjects</span>
+                    </div>
+
+                    <div id="statsContainer" class="row g-4 mb-5">
+                        <!-- Stats cards will be injected here -->
+                        <div class="col-12 text-center py-5">
+                            <div class="spinner-border text-primary" role="status"></div>
+                            <p class="mt-2 text-muted">Fetching your progress...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics Tab Content -->
+                <div class="tab-pane fade" id="analyticsContent" role="tabpanel" aria-labelledby="analytics-tab">
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-12">
+                            <div class="card border-0 shadow-sm rounded-4 p-4 border-start border-primary border-4">
+                                <h5 class="fw-bold mb-4">Subject-wise Trends</h5>
+                                <canvas id="marksChart" style="max-height: 350px;"></canvas>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                                <h5 class="fw-bold mb-4">Top Asked Topics</h5>
+                                <div id="topTopicsList" class="list-group list-group-flush">
+                                    <p class="text-muted small">Aggregate data loading...</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                                <h5 class="fw-bold mb-4">Marks Distribution</h5>
+                                <div class="d-flex justify-content-center">
+                                    <canvas id="distChart" style="max-height: 250px;"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Empty State (Hidden) -->
+            <div id="emptyStats" class="text-center py-5 d-none">
+                <div class="card glass border-0 p-5 rounded-4 shadow-sm">
+                    <i class="bi bi-journal-x mb-3 text-muted" style="font-size: 4rem;"></i>
+                    <h3 class="fw-bold">No stats yet</h3>
+                    <p class="text-muted">Start practicing to track your progress and master your course!</p>
+                    <div class="pt-3">
+                        <a href="practice.html" class="btn btn-primary btn-lg px-5 rounded-pill shadow">Go to
+                            Practice</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/header.js"></script>
+    <script type="module" src="js/profile.js"></script>
+
+</body>
+
+</html>

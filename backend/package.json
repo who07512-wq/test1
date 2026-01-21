@@ -1,0 +1,15 @@
+{
+  "name": "bca-pyq-engine",
+  "version": "1.0.0",
+  "description": "Backend engine for BCA PYQ practice",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1"
+  }
+}

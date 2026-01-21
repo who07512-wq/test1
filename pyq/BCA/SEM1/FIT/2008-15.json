@@ -1,0 +1,1694 @@
+[
+{
+"question": "What is the need for software on a computer? Explain.",
+"topic": "Computer Software",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is the need for operating system?",
+"topic": "Operating Systems",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is internet service provider?",
+"topic": "Basics of Internet",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What is primary memory?",
+"topic": "Primary Memory",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What is the processor used in Pentium computers?",
+"topic": "Micro computers",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What is a DAT drive?",
+"topic": "Secondary Storage Devices",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "One KB has how many bits?",
+"topic": "Computer Memory",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "How internet connection is set up?",
+"topic": "Basics of Internet",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What is the difference between single click and double click?",
+"topic": "Input-output devices",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What is an IP address?",
+"topic": "IP address",
+"marks": 2.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What are the various types of computers? Compare in terms of their capabilities.",
+"topic": "Classifications of Computers",
+"marks": 12.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "What are the various input/output devices attached with a computer? Explain with the help of example.",
+"topic": "Input-output devices",
+"marks": 12.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "Write short notes on Machine language.",
+"topic": "Computer Programming and Languages",
+"marks": 3,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Write short notes on Assembly language.",
+"topic": "Assemblers",
+"marks": 3,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Write short notes on High level language.",
+"topic": "Computer Programming and Languages",
+"marks": 3,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Write short notes on 4GL.",
+"topic": "Computer Programming and Languages",
+"marks": 3.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "How computers can be classified based on the generation of the computers? Explain the technology used in each of the generation.",
+"topic": "Computer Generation",
+"marks": 12.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "What are the various features of Vi editor? Explain with example.",
+"topic": "DOS commands",
+"marks": 6.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the following commands of UNIX: pwd, ls, cp, mv",
+"topic": "Operating Systems",
+"marks": 6,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "What is an operating system? What are the different types of operating systems?",
+"topic": "Operating Systems",
+"marks": 12.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "long"
+},
+{
+"question": "What is an internet? What are the services provided by internet?",
+"topic": "Basics of Internet",
+"marks": 12.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "long"
+},
+{
+"question": "What is a network of computers? What are the different topologies used in the setup of a network?",
+"topic": "Network Types",
+"marks": 12.5,
+"year": "2008",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "long"
+},
+{
+"question": "What are advantages of floating point representation of numbers?",
+"topic": "Floating point number representation",
+"marks": 3,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between application softwares and systems softwares.",
+"topic": "Computer Software",
+"marks": 3,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is Net Surfing?",
+"topic": "Basics of Internet",
+"marks": 3,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Internet and Intranet.",
+"topic": "Basics of Internet",
+"marks": 3,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain Moore's Law.",
+"topic": "Fundamentals of Computers",
+"marks": 3,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Convert (101010111.011)2 to Decimal and Octal.",
+"topic": "Number Systems inter-conversion",
+"marks": 3,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "What is RISC?",
+"topic": "CPU",
+"marks": 3,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "List various input and output devices. Explain two input and two output devices in detail with neat diagrams.",
+"topic": "Input-output devices",
+"marks": 12,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "Describe the Generation of Programming Languages.",
+"topic": "Computer Programming and Languages",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Describe Error-detecting codes.",
+"topic": "Binary Coded Decimal (BCD)",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Describe Uses of two's compliment representation of numbers.",
+"topic": "2’s complement",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between DOS, Linux and Windows operating systems in detail with their relative merits and demerits.",
+"topic": "Different types of Operating Systems",
+"marks": 12,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–II",
+"short_or_long": "long"
+},
+{
+"question": "Differentiate between Client and Servers.",
+"topic": "Introduction to Client-Server Model",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Distributed computer system and parallel computers.",
+"topic": "Different types of Operating Systems",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between CDs and DVDs.",
+"topic": "Secondary Storage Devices",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Explain Internet Services briefly.",
+"topic": "Basics of Internet",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain Binary Division briefly.",
+"topic": "Binary Arithmetic",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Explain Memory Organisation briefly.",
+"topic": "Memory Hierarchy",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Write short notes on TCP/IP.",
+"topic": "Protocol",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Write short notes on Virtual Memory.",
+"topic": "Computer Memory",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Write short notes on Uniform Resource Locator (URL).",
+"topic": "URL",
+"marks": 4,
+"year": "2007",
+"paper_code": "BCA-107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What is the difference between data and information?",
+"topic": "Fundamentals of Computers",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "How a compiler differs from an Interpreter?",
+"topic": "Compilers and Interpreters",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Describe the difference between serial and Random access.",
+"topic": "Secondary Memory",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Distinguish between Disk Operating System and Windows Operating System.",
+"topic": "Different types of Operating Systems",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Explain the TCP/IP model.",
+"topic": "Protocol",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What is the purpose of spooling software?",
+"topic": "System software",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What are the advantages of programming in machine language?",
+"topic": "Low level languages",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Why have companies started using intranets?",
+"topic": "Basics of Internet",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Describe web pages and web browser.",
+"topic": "World Wide Web",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Why is the world wide web called a hypermedia system?",
+"topic": "World Wide Web",
+"marks": 2.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Draw a block diagram of the structure of a digital computer and the inter-connection of various units. Explain the functions of various units briefly.",
+"topic": "Block Diagram of a computer",
+"marks": 12.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "Describe any three input and three output devices.",
+"topic": "Input-output devices",
+"marks": 12.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "Draw a program flowchart for the following application. Ten numbers are kept in random order in a list. They are to be arranged in ascending and descending order. The output should be finally printed in the following format: List of numbers in ascending order; List of numbers in descending order.",
+"topic": "flow chart",
+"marks": 12.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "long"
+},
+{
+"question": "Compare the distinction between third and fourth generation computers.",
+"topic": "Computer Generation",
+"marks": 12.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "Describe file management system (FMS) and DBMS. What are the advantages of DBMS over FMS?",
+"topic": "Application Software",
+"marks": 12.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "long"
+},
+{
+"question": "Briefly discuss various operating systems for microcomputers.",
+"topic": "Different types of Operating Systems",
+"marks": 12.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "long"
+},
+{
+"question": "Describe various network topologies. Also, mention their advantages and disadvantages.",
+"topic": "Network Types",
+"marks": 12.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "long"
+},
+{
+"question": "The common uses of the internet can be classified into three primary types. Discuss each type briefly.",
+"topic": "Basics of Internet",
+"marks": 12.5,
+"year": "2009",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "long"
+},
+{
+"question": "What are the characteristics of computer?",
+"topic": "Characteristics of Computer System",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What are the different types of portable computer?",
+"topic": "Classifications of Computers",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What are the major functions of a computer?",
+"topic": "Block Diagram of a computer",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Explain binary number system?",
+"topic": "Binary Number Systems",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "What is instruction set?",
+"topic": "Computer Programming and Languages",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is the significance of 2's compliment in binary arithmetic?",
+"topic": "2’s complement",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "What are the basic types of RAM?",
+"topic": "RAM and its types",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What is an auxiliary storage device?",
+"topic": "Secondary Storage Devices",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What are the different types of software?",
+"topic": "Computer Software",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "How does an operating system work?",
+"topic": "Elementary Operating System concepts",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is the advantage of a GUI?",
+"topic": "Elementary Operating System concepts",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is a URL?",
+"topic": "URL",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What is difference between data and information?",
+"topic": "Fundamentals of Computers",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Explain Protocols.",
+"topic": "Protocol",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain IP address.",
+"topic": "IP address",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain World Wide Web.",
+"topic": "World Wide Web",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain Web browser.",
+"topic": "Basics of Internet",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain E-mail.",
+"topic": "Basics of Internet",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Describe Data transmission mode.",
+"topic": "Data transmission modes",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Describe Unguided transmission media.",
+"topic": "Data transmission media",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Describe Network topologies.",
+"topic": "Network Types",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Describe Advantages and Disadvantages of TREE topology.",
+"topic": "Network Types",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Describe Basic elements of a communication system.",
+"topic": "Basic elements of a communication system",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Convert the following: (12.34)10 = ( )2",
+"topic": "Number Systems inter-conversion",
+"marks": 1.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Convert the following: (E16)16 = ( )10",
+"topic": "Number Systems inter-conversion",
+"marks": 1.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Convert the following: (11001)2 = ( )8",
+"topic": "Number Systems inter-conversion",
+"marks": 1.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Perform the following and check the result by converting the binary numbers to decimal number: (11101)2 + (01010)2 = ( )10",
+"topic": "Binary Arithmetic",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Perform the following and check the result by converting the binary numbers to decimal number: (11001)2 - (01101)2 = ( )10",
+"topic": "Binary Arithmetic",
+"marks": 2.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Show the octal, binary and hexadecimal equivalent of the decimal number 675.",
+"topic": "Number Systems inter-conversion",
+"marks": 4.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Write short note on 1's complement of binary number.",
+"topic": "1’s complement",
+"marks": 2,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Write short note on ASCII coding scheme.",
+"topic": "ASCII Codes",
+"marks": 2,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Write short note on Grey code.",
+"topic": "Binary Coded Decimal (BCD)",
+"marks": 2,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Write short note on Floating point number representation.",
+"topic": "Floating point number representation",
+"marks": 2,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Selection and Iteration.",
+"topic": "Algorithms",
+"marks": 3,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Low-level and High-level language.",
+"topic": "Computer Programming and Languages",
+"marks": 3.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Compiler and Interpreter.",
+"topic": "Compilers and Interpreters",
+"marks": 3,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Linker and Loader.",
+"topic": "linkers and loaders",
+"marks": 3,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Classify the OS into different types based on their processing capability. List the main function of the OS and describe in detail.",
+"topic": "Different types of Operating Systems",
+"marks": 6.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Write the algorithm, draw a flowchart and write pseudo code for sum of any five integers.",
+"topic": "Algorithms",
+"marks": 6,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Define peripheral devices. Discuss any three Input-Output devices of each in details.",
+"topic": "Input-output devices",
+"marks": 6,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "Describe the computer generation based on hardware, software, computing characteristics, physical appearance and application.",
+"topic": "Computer Generation",
+"marks": 6.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "Differentiate between Sequential access device and direct access device.",
+"topic": "Secondary Memory",
+"marks": 2,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Cache memory and RAM.",
+"topic": "Computer Memory",
+"marks": 2,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between ALU and CU.",
+"topic": "CPU",
+"marks": 2,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "On what basis computers are classified today? What major types of computers are there based on these classified scheme?",
+"topic": "Classifications of Computers",
+"marks": 6.5,
+"year": "2012",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "What is cache memory?",
+"topic": "Cache memory",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What is a micro program?",
+"topic": "CPU",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "What factors determine the storage capacity of disks?",
+"topic": "Secondary Storage Devices",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Why was BCD code extended to EBCDIC?",
+"topic": "Binary Coded Decimal (BCD)",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between positional and non-positional number systems.",
+"topic": "Computer Number System",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "What do you understand by the term 'Collating Sequence'?",
+"topic": "Number Systems inter-conversion",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Distinguish between throughput and turnaround time.",
+"topic": "Different types of Operating Systems",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is the main advantage of hypertext?",
+"topic": "World Wide Web",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What is an IP address? Why do we need it?",
+"topic": "IP address",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What is an Internet? Explain.",
+"topic": "Basics of Internet",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Draw a block diagram to illustrate the basic organisation of a computer system and explain the functions of the various units.",
+"topic": "Block Diagram of a computer",
+"marks": 12.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "Explain how are data read from and recorded on: (i) An optical disk, and (ii) a CDROM",
+"topic": "Secondary Memory",
+"marks": 8,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "What is the drawback of an optical disk storage?",
+"topic": "Secondary Storage Devices",
+"marks": 4.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Why is it advisable to plan the logic of a program before writing it?",
+"topic": "Computer Programming and Languages",
+"marks": 4,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Write a pseudo code for finding the largest of the given 4 (four) integers.",
+"topic": "pseudo code",
+"marks": 4,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Draw a flowchart for finding the largest of the given 4 (four) integers.",
+"topic": "flow chart",
+"marks": 4.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Distinguish between an assembler, interpreter and a compiler.",
+"topic": "System software",
+"marks": 3,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is a multiprocessing operating system?",
+"topic": "Different types of Operating Systems",
+"marks": 3,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Explain the Time Sharing Operating System. What are its advantages?",
+"topic": "Different types of Operating Systems",
+"marks": 6.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "What is meant by the base of a number system? Explain its role in positional number sytems.",
+"topic": "Computer Number System",
+"marks": 3,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Find the binary, octal and hexadecimal equivalents of the following decimal numbers: (i) 94.76 (ii) 234.334",
+"topic": "Number Systems inter-conversion",
+"marks": 6,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "Explain using an example, the additive approach of substraction.",
+"topic": "Binary Arithmetic",
+"marks": 3.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Explain briefly how multiplication and division operations are performed using additive approach. (i) Multiply 110111 by 111 (ii) Divide 110001 by 101",
+"topic": "Binary Arithmetic",
+"marks": 6,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "What is the advantage of using the complimentary system, to perform substraction in digital computers? (i) Subtract 323_10 from 136_10 using the 2's compliment form.",
+"topic": "2’s complement",
+"marks": 6.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "What is a Computer Network? Explain.",
+"topic": "Computer Network & Internet",
+"marks": 2.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Discuss the various Network topologies alongwith their advantages and disadvantages.",
+"topic": "Network Types",
+"marks": 10,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "medium"
+},
+{
+"question": "What is a MODEM? Explain.",
+"topic": "Overview of Network devices",
+"marks": 3,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain the different types of transmission media.",
+"topic": "Data transmission media",
+"marks": 9.5,
+"year": "2013",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "medium"
+},
+{
+"question": "List and explain important characteristics of a computer.",
+"topic": "Characteristics of Computer System",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Explain the 5 basic functions performed by a computer system.",
+"topic": "Block Diagram of a computer",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between static and dynamic RAM.",
+"topic": "RAM and its types",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Distinguish between a sequential access, a direct access and a random access storage device.",
+"topic": "Secondary Memory",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Draw a flowchart to print the list of all students who have above 50 marks in a class.",
+"topic": "flow chart",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is an assembler?",
+"topic": "Assemblers",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Convert (i) (5263)10 to hex, (ii) (101100011101)2 to octal.",
+"topic": "Number Systems inter-conversion",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Explain various functions performed by an operating system in a computer.",
+"topic": "Elementary Operating System concepts",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Explain the data transmission modes.",
+"topic": "Data transmission modes",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Write short note on file transfer protocol.",
+"topic": "Protocol",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Write BCD codes for (i) (45)10 (ii) (256)10.",
+"topic": "Binary Coded Decimal (BCD)",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Distinguish between LAN, MAN and WAN.",
+"topic": "Network Types",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "What is generation in computer terminology? Explain various computer generations along with key characteristics of computers of each generation.",
+"topic": "Computer Generation",
+"marks": 6.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "Write short notes on: (i) Cache memory (ii) CD-ROM.",
+"topic": "Computer Memory",
+"marks": 6,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "What is an output device? Explain some commonly used output devices.",
+"topic": "Output Units",
+"marks": 6.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "Write short notes on: (i) Optical Mark Reader (ii) Image Scanner.",
+"topic": "Input Units",
+"marks": 6,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "Differentiate between Low-level and High-level languages.",
+"topic": "Computer Programming and Languages",
+"marks": 3.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Linker and Loader.",
+"topic": "linkers and loaders",
+"marks": 3,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Compiler and Interpreter.",
+"topic": "Compilers and Interpreters",
+"marks": 3,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between System software and Application software.",
+"topic": "Computer Software",
+"marks": 3,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "What is an operating system? Explain the different types of operating system.",
+"topic": "Different types of Operating Systems",
+"marks": 6.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Write the algorithm, pseudocode and draw a flowchart to add all even numbers from 1 to 100.",
+"topic": "Algorithms",
+"marks": 6,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Convert the following: (i) (33.63)10 to binary, (ii) (45.6)10 to octal, (iii) (634)10 to hex, (iv) (111000)2 to hex, (v) (101.1011)2 to decimal, (vi) (A34)16 to binary.",
+"topic": "Number Systems inter-conversion",
+"marks": 6,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "Perform the following: (i) (11101)2+(1011)2, (ii) (11.110)2+(101.1)2, (iii) (11000)2-(101)2.",
+"topic": "Binary Arithmetic",
+"marks": 6.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "Perform the following conversions: (i) (125)10 to base 4, (ii) (ABC)16 to octal, (iii) (2B.D4)16 to binary.",
+"topic": "Number Systems inter-conversion",
+"marks": 6,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "Write short notes on: (i) BCD code (ii) Grey code (iii) Representation of negative numbers.",
+"topic": "Binary Arithmetic",
+"marks": 6.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "Write short notes on the following: (a) Network topologies (b) Telnet (c) URL (d) World Wide Web (e) Electronic mail.",
+"topic": "Computer Network & Internet",
+"marks": 12.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "long"
+},
+{
+"question": "Explain web servers, web browsers and search engines.",
+"topic": "Basics of Internet",
+"marks": 6,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the uses of internet.",
+"topic": "Basics of Internet",
+"marks": 6.5,
+"year": "2014",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "medium"
+},
+{
+"question": "Mainframe computes.",
+"topic": "Classifications of Computers",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "ROM.",
+"topic": "ROM and its types",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "short"
+},
+{
+"question": "Services of Internet.",
+"topic": "Basics of Internet",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Compiler v/s Interpreter.",
+"topic": "Compilers and Interpreters",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Data Transmission Modes.",
+"topic": "Data transmission modes",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Parallel Computers.",
+"topic": "Different types of Operating Systems",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "Flow Chart.",
+"topic": "flow chart",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "short"
+},
+{
+"question": "BCD.",
+"topic": "Binary Coded Decimal (BCD)",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "IP Address.",
+"topic": "IP address",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "FTP.",
+"topic": "Protocol",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain briefly the key hardware and software technologies used in building computer of each of the five generations.",
+"topic": "Computer Generation",
+"marks": 12.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "long"
+},
+{
+"question": "Define Memory. Explain different types of memory used in computers.",
+"topic": "Computer Memory",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "Draw and explain the block diagram of computer.",
+"topic": "Block Diagram of a computer",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–I",
+"short_or_long": "medium"
+},
+{
+"question": "Define Operating System. Discuss the various functions of Operating System.",
+"topic": "Elementary Operating System concepts",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Write an algorithm for calculating greatest number among given 'n' numbers.",
+"topic": "Algorithms",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Discuss different types of language used in computers. Differentiate between assemblers and compilers.",
+"topic": "Computer Programming and Languages",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Write steps for creating a power point presentation on topic of your choice.",
+"topic": "Introduction to MS Office",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–II",
+"short_or_long": "medium"
+},
+{
+"question": "Perform the following: (i) (100001011)2 to decimal (ii) Represent -20 using Signed 1's and 2's complement (iii) Perform subtraction for 11100011-1111 (iv) (192.625)10 to octal (v) 11101100 (Gray to Binary)",
+"topic": "Binary Arithmetic",
+"marks": 10,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "Write short notes on UniCode.",
+"topic": "Binary Coded Decimal (BCD)",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Perform the following: (i) Add 10111, 11000 and 111 (ii) Find 2's compliment of 100111100 (iii) Binary Subtraction from 1100, 1010.",
+"topic": "Binary Arithmetic",
+"marks": 7.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "medium"
+},
+{
+"question": "Write short notes on ASCII and Grey Codes.",
+"topic": "Binary Arithmetic",
+"marks": 5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–III",
+"short_or_long": "short"
+},
+{
+"question": "Explain briefly the different applications of Internet in education.",
+"topic": "Basics of Internet",
+"marks": 5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+},
+{
+"question": "Draw and explain the various Network Topologies and transmission media in computer network.",
+"topic": "Network Types",
+"marks": 7.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "medium"
+},
+{
+"question": "Explain OSI Model in detail with the help of a labeled diagram.",
+"topic": "Protocol",
+"marks": 10,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "medium"
+},
+{
+"question": "Discuss different types of networks with suitable diagrams.",
+"topic": "Network Types",
+"marks": 2.5,
+"year": "2015",
+"paper_code": "BCA107",
+"unit": "UNIT–IV",
+"short_or_long": "short"
+}
+]

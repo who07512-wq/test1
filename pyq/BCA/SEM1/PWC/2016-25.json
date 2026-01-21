@@ -1,0 +1,1001 @@
+[
+{
+"question": "What is ternary operator? Write a program to find smallest among 3 numbers using ternary operator.",
+"topic": "Conditional Operator",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "What are Bitwise operators?",
+"topic": "Bitwise Operators",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "What are the basic data types and their associated range?",
+"topic": "Data Types",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between exit control loop and entry control loop.",
+"topic": "Control Structures",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between break and continue.",
+"topic": "Control Structures",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "What do you mean by variable? What are the various rules for naming a variable in C?",
+"topic": "Variables",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Define operators. What are the different types of operators?",
+"topic": "Operators",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "What is modulus operator? What are the restrictions of modulus operator?",
+"topic": "Arithmetic Operators",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate memory allocation for structure and array?",
+"topic": "Structures and Arrays",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Why does goto statement is not preferred in C-programming.",
+"topic": "Control Structures",
+"marks": 2.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "List the different types of loop control statements and explain them with suitable examples.",
+"topic": "Control Structures",
+"marks": 6,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "Write a program to display the following pattern as the output: a, ab, abc, abcd, abcde",
+"topic": "Patterns",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "Write a program to reverse the given integer number. (Hint. Input: 1234, the reverse is 4321).",
+"topic": "Control Structures",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "What is the difference between pass by reference and pass by value? Explain with suitable example.",
+"topic": "Functions",
+"marks": 6,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the concept of static variable with the help of suitable example.",
+"topic": "Storage Classes",
+"marks": 4,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between getc(), getchar(), getche(), gets().",
+"topic": "Standard library functions",
+"marks": 2,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 4,
+"short_or_long": "short"
+},
+{
+"question": "Write a program to copy one string into another string without using inbuilt function.",
+"topic": "Strings",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Explain all storage classes in C with suitable example.",
+"topic": "Storage Classes",
+"marks": 6,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Differentiate between pointer to any array and array of pointers with suitable example.",
+"topic": "Pointers",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "What is recursion? What are various conditions associated with recursion? Write a program to calculate X^Y using recursion where values for X and Y are entered by user.",
+"topic": "Recursion",
+"marks": 6,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "What is pointer arithmetic? Explain with suitable examples.",
+"topic": "Pointer Arithmetic",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the following with suitable examples: (a) Nested Structure (b) Arrays within Structure (c) Structure as function parameter",
+"topic": "Structures",
+"marks": 12.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "long"
+},
+{
+"question": "What are header files? Give the format of any three library functions for each of these header files: ctype.h, stdio.h, math.h",
+"topic": "Standard Library Functions",
+"marks": 6,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 4,
+"short_or_long": "medium"
+},
+{
+"question": "What is preprocessor directive? Explain different preprocessor directives with examples.",
+"topic": "Preprocessor directives",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "What is file pointer? Write a program in C that write 10 integers in data.txt file and copy into the duplicate.txt file.",
+"topic": "File handling",
+"marks": 12.5,
+"year": "2016",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "long"
+},
+{
+"question": "What are the keywords in C? Give examples.",
+"topic": "Keywords",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Explain various bitwise operators available in C.",
+"topic": "Bitwise Operators",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "What is the function of break and continue statement in C?",
+"topic": "Control Structures",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Briefly explain the concept of recursion.",
+"topic": "Recursion",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "What are macros in C?",
+"topic": "Preprocessor directives",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between function declaration and function definition.",
+"topic": "Functions",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Name functions of standard library ctype.h.",
+"topic": "Standard Library Functions",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 4,
+"short_or_long": "short"
+},
+{
+"question": "What are nested control statements? Give examples.",
+"topic": "Control Structures",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "What is the need of pre-processor directives in C?",
+"topic": "Preprocessor directives",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between post increment and pre-increment operator with example.",
+"topic": "Unary Operators",
+"marks": 2.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Explain loop statements in C.",
+"topic": "Control Structures",
+"marks": 6.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "What are different types of operators in C? Briefly explain.",
+"topic": "Operators",
+"marks": 6,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "What is an array? Write a program to print average of all elements of an array.",
+"topic": "Arrays",
+"marks": 6.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Differentiate between while and do-while loop constructs with example.",
+"topic": "Control Structures",
+"marks": 6,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "With the help of a program, explain the concept of call by value and call by reference.",
+"topic": "Functions",
+"marks": 6.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Define the following terms: (i) Static Variables (ii) Pointers (iii) Dynamic Memory Allocation",
+"topic": "Storage Classes, Pointers, DMA",
+"marks": 6,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the concept of recursion by writing a program to find factorial of any given number.",
+"topic": "Recursion",
+"marks": 6.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "How array of pointer are passed as arguments in a function. Give example.",
+"topic": "Pointers",
+"marks": 6,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the concept and need of structures in C. How is union different from structure?",
+"topic": "Structures and Unions",
+"marks": 6.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "medium"
+},
+{
+"question": "What is file handling? What are various functions used in file handling? Briefly explain.",
+"topic": "File handling",
+"marks": 6,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "medium"
+},
+{
+"question": "What is file pointer? Write a program in C to create a file, write string data into it and count number of characters in that file.",
+"topic": "File handling",
+"marks": 12.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "long"
+},
+{
+"question": "What is array of strings? Describe various string manipulation functions with example.",
+"topic": "Strings",
+"marks": 6.5,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "What are standard libraries in C? Give examples of functions in stdio.h, math.h and string.h.",
+"topic": "Standard Library Functions",
+"marks": 6,
+"year": "2017",
+"paper_code": "BCA-105",
+"unit": 4,
+"short_or_long": "medium"
+},
+{
+"question": "What you mean by pre-increment and post-increment operator? Example with an example.",
+"topic": "Unary Operators",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between structure and union. Explain the use of 'extern' keyword",
+"topic": "Structures and Unions, Storage Classes",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Explain the concept of pointer? Define the dynamic memory allocation and its various functions.",
+"topic": "Pointers and DMA",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between static and register storage class in C language.",
+"topic": "Storage Classes",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "What is a string? Write program for the concatenation of two strings.",
+"topic": "Strings",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "What are preprocessor directives? From which symbol do they start?",
+"topic": "Preprocessor directives",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Explain while loop and do-while loop with an example. Elaborate Difference between them.",
+"topic": "Control Structures",
+"marks": 4.5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Write a program to find the largest number among the three numbers.",
+"topic": "Control Structures",
+"marks": 8,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the Switch statement, Break statement, and Continue statement with an example",
+"topic": "Control Structures",
+"marks": 6,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "Write a program to find the factorial of a number using recursion.",
+"topic": "Recursion",
+"marks": 6.5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "What do you mean by pointer? How pointer variables are initialized? Write a note on pointer arithmetic with a proper example in C language.",
+"topic": "Pointers",
+"marks": 6.5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Write a program to find the out maximum number in array using pointer.",
+"topic": "Pointers and Arrays",
+"marks": 6,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the array of pointers to functions with suitable example.",
+"topic": "Pointers",
+"marks": 4.5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Write the difference between call by value and call by reference with suitable example.",
+"topic": "Functions",
+"marks": 8,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the concept of structure. Write a C program to stores the information (name, roll, Branch, dept., and marks) of 10 students using structures. Find who has topped in the class.",
+"topic": "Structures",
+"marks": 12.5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "long"
+},
+{
+"question": "Write a short note on How to pass a structure to a function?",
+"topic": "Structures",
+"marks": 3.125,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Write a short note on Bit fields",
+"topic": "Bit fields",
+"marks": 3.125,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Write a short note on Automatic storage classes",
+"topic": "Storage Classes",
+"marks": 3.125,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Write a short note on File handling",
+"topic": "File handling",
+"marks": 3.125,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Write a program to compare two strings where they are identical or not.",
+"topic": "Strings",
+"marks": 4.5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Explain the following inbuilt functions: (i) Strlen() (ii) Strcat() (iii) Strlwr() (iv) Strupr()",
+"topic": "Standard Library Functions",
+"marks": 8,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 4,
+"short_or_long": "medium"
+},
+{
+"question": "Write a Program to find the largest and smallest word in a string.",
+"topic": "Strings",
+"marks": 4.5,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Explain the following header files: (i) Stdlib.h (ii) Ctype.h (iii) Math.h (iv) Process.h",
+"topic": "Standard Library Functions",
+"marks": 8,
+"year": "2018",
+"paper_code": "BCA-105",
+"unit": 4,
+"short_or_long": "medium"
+},
+{
+"question": "What is the use of #define preprocessor?",
+"topic": "Preprocessor directives",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Explain the usage of break, labelled break, continue & labelled continue statements?",
+"topic": "Control Structures",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Write example code to declare two-dimensional array.",
+"topic": "Arrays",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Local and Global variable in C.",
+"topic": "Storage Classes",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "What is the difference between ++a and a++?",
+"topic": "Unary Operators",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Explain various types of operators used in C with example?",
+"topic": "Operators",
+"marks": 12.5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 1,
+"short_or_long": "long"
+},
+{
+"question": "What is recursion? Explain with the help of a program in C.",
+"topic": "Recursion",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Explain various looping statements in C with the help of suitable example.",
+"topic": "Control Structures",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 1,
+"short_or_long": "medium"
+},
+{
+"question": "Differentiate between scanf() and gets() function with the help of an example?",
+"topic": "Standard Library Functions",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 4,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the storage classes in C with example programs?",
+"topic": "Storage Classes",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "What are the various dynamic memory allocation functions in C? Explain with an example.",
+"topic": "DMA",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "What is a pointer? Explain array of pointers to function with suitable example.",
+"topic": "Pointers",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 2,
+"short_or_long": "medium"
+},
+{
+"question": "Differentiate between formatted and unformatted input and output functions?",
+"topic": "Standard library functions",
+"marks": 3.5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 4,
+"short_or_long": "short"
+},
+{
+"question": "Write short note on: i) structure and Union ii) passing structure to functions iii) file access modes",
+"topic": "Structures and File Handling",
+"marks": 9,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 3,
+"short_or_long": "medium"
+},
+{
+"question": "What is the use of atoi() function? Explain with an example.",
+"topic": "Standard Library Functions",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 4,
+"short_or_long": "medium"
+},
+{
+"question": "Compare arrays and structures. Justify your comparison with an example.",
+"topic": "Arrays and Structures",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA103",
+"unit": 3,
+"short_or_long": "medium"
+},
+{
+"question": "Differentiate built-in functions and user-defined functions",
+"topic": "Functions",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Give an alternative of multiple if statements in C.",
+"topic": "Control Structures",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "What does conversion specification %6s means? Explain with example",
+"topic": "Standard library functions",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Write a C program to find the area of a triangle using macros",
+"topic": "Preprocessor directives",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "List any four unconditional control statements in C.",
+"topic": "Control Structures",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "What is a null character? What is its use in a string?",
+"topic": "Strings",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Distinguish between append mode and read mode.",
+"topic": "File handling",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "What is the difference between #include<abc.c> and #include ''abc.c''?",
+"topic": "Preprocessor directives",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Give differences between while and do-while statement.",
+"topic": "Control Structures",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "Write a C program to multiply m*n matrices and store the results in a third matrix.",
+"topic": "Arrays",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Write a C program to test whether a given string is a palindrome string. Explain the working of the program.",
+"topic": "Strings",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Write a program in C to count the number of lines, words, characters in a given text.",
+"topic": "File handling",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "What is a structure? How is it different from an array? How are they defined and initialized? Explain with examples",
+"topic": "Structures",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Write a C program by using structures to read the information of 100 employees (name, ID, experience, salary). Print employees with experience >= 5 years and salary < 10,000.",
+"topic": "Structures",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Write a recursive function to display the first nth terms of the Fibonacci series. Also write the main program.",
+"topic": "Recursion",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Write a function to add two integers and another function to multiply two integers",
+"topic": "Functions",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "Explain with examples the various file handling functions available in C.",
+"topic": "File handling",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "What is a preprocessor? Explain the various preprocessor directives",
+"topic": "Preprocessor directives",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 1,
+"short_or_long": "short"
+},
+{
+"question": "List any ten file processing functions in C along with the examples",
+"topic": "File handling",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Write a C program which will read a student master file and print a list of students who have failed in one or more subjects (Pass mark 40%).",
+"topic": "File handling",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Write a program in C to create a file named DEPARTMENT for storing information about employees (name, designation, basic pay, earnings).",
+"topic": "File handling",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Declare a pointer to call functions for sum and product of two integers. Using the pointer call the functions.",
+"topic": "Pointers to functions",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+},
+{
+"question": "What is a union? For what kind of applications are unions useful? Explain with an Example",
+"topic": "Unions",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 3,
+"short_or_long": "short"
+},
+{
+"question": "Write a C program calls a function reverse() which accepts a string and display its reverse.",
+"topic": "Strings and Functions",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-101T",
+"unit": 2,
+"short_or_long": "short"
+}
+]

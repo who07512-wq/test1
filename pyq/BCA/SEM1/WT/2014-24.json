@@ -1,0 +1,1442 @@
+[
+{
+"question": "Compare the terms Browser and a Search Engine.",
+"topic": "Web Browser",
+"marks": 3,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Describe the correlation between JAVA and Internet.",
+"topic": "Java",
+"marks": 3,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Compare JAVA with JAVA script.",
+"topic": "Java vs JavaScript",
+"marks": 3,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "What do you mean by term downloading?",
+"topic": "Downloading",
+"marks": 3,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Why JAVA is considered as platform independent language?",
+"topic": "Java Platform Independence",
+"marks": 3,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "What do you understand by Homepage? How would you specify the location of Homepage?",
+"topic": "Home page",
+"marks": 5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Describe the steps for creation of web page using internet explorer/netscape Navigator.",
+"topic": "Web page creation",
+"marks": 5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Define WWW. What are the various features of WWW?",
+"topic": "World Wide Web",
+"marks": 6,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Describe HTTP and URL. What are the various components that constitute a URL?",
+"topic": "HTTP and URL",
+"marks": 6.5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Define the term Frame. What are the components of frames? Explain briefly.",
+"topic": "Frames",
+"marks": 8,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Describe the role of browser.",
+"topic": "Web Browser",
+"marks": 4.5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "What are the control structures available in JAVA? Explain using suitable examples.",
+"topic": "Control Statements",
+"marks": 10,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the concept of multithreading in JAVA.",
+"topic": "Multithreading",
+"marks": 2.5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": null,
+"short_or_long": "short"
+},
+{
+"question": "Explain JavaScript and its functioning.",
+"topic": "JavaScript",
+"marks": 4.5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Write a program that will compute factorial value of given number.",
+"topic": "JavaScript Programming",
+"marks": 8,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "What do you understand by dynamic WEB pages? How does CGI help in generating dynamic WEB pages?",
+"topic": "Dynamic website",
+"marks": 12.5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "long"
+},
+{
+"question": "Explain the importance of DHTML in real life.",
+"topic": "DHTML",
+"marks": 8,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Compare DHTML and JAVA Script.",
+"topic": "DHTML vs JavaScript",
+"marks": 4.5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Mention attractive features of Mark Up Languages. Also differentiate between HTML and XML.",
+"topic": "HTML vs XML",
+"marks": 12.5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "long"
+},
+{
+"question": "Describe the role of HTML and CSS in XML.",
+"topic": "XML with HTML and CSS",
+"marks": 4.5,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "What are the major components of XML? Explain briefly.",
+"topic": "Building block of XML Document",
+"marks": 8,
+"year": "2014",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "What are the differences between HTML and XML.",
+"topic": "Difference between HTML & XML",
+"marks": 5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain different types of hyperlinks.",
+"topic": "Anchor tag",
+"marks": 5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Explain any four image formats used for the web.",
+"topic": "Adding images",
+"marks": 5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Explain any four basic data types in Javascript.",
+"topic": "JavaScript Data Types",
+"marks": 5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain the following HTML tags: (i) Pre (ii) A (iii) Img (iv) font",
+"topic": "HTML tags",
+"marks": 5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "What is a search engine? Explain its working.",
+"topic": "Search Engine",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Explain POP and IMAP.",
+"topic": "Web Client and Web Server",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "What is a list? Explain different types of lists in HTML with example.",
+"topic": "HTML Lists",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the steps to form floating frames in HTML. Write code to form a floating frame.",
+"topic": "Floating frames",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "What is Cascading Style Sheet (CSS)? What are the benefits of CSS? Write code to apply CSS to an HTML document in two different ways.",
+"topic": "Cascading Style Sheet",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – II",
+"short_or_long": "medium"
+},
+{
+"question": "Explain Text alignment, indentation, decoration, spacing and transformation using CSS giving appropriate code.",
+"topic": "CSS Styling",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – II",
+"short_or_long": "medium"
+},
+{
+"question": "What is JavaScript? Explain Client-side JavaScript and Server-side JavaScript. Write javascript code to display current date and time at the click of a button.",
+"topic": "JavaScript",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Demonstrate onChange event handler in JavaScript code when input focus exist the field after the user modifies its text.",
+"topic": "Handling Events",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "What are the advantages and disadvantages of DHTML?",
+"topic": "DHTML",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "What is the Object Model? List any four objects, HTML elements and their properties.",
+"topic": "Document Object Model",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "How do you create layers in DHTML? Explain with code.",
+"topic": "DHTML Layers",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "What are transitions in DHTML? Explain four different types of filter.",
+"topic": "DHTML Transitions and Filters",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Explain three features of Dreamweaver.",
+"topic": "Dreamweaver",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": null,
+"short_or_long": "medium"
+},
+{
+"question": "What is web publishing? What is required to publish web content? Explain two web publishing tools.",
+"topic": "Web Publishing Concepts",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "What is a mark up language? Discuss the features of mark up languages.",
+"topic": "Markup Languages",
+"marks": 6.5,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "What functions do XML parsers perform. Explain.",
+"topic": "XML Parser",
+"marks": 6,
+"year": "2015",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "What do you mean by Web hosting and Publishing? Explain with the help of an example.",
+"topic": "Web Hosting and Publishing",
+"marks": 5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Write a note on History of Internet.",
+"topic": "History of Internet",
+"marks": 5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "How HTML is different from that of XML? Explain.",
+"topic": "Difference between HTML & XML",
+"marks": 5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "How do we use XML in a web application? Explain.",
+"topic": "XML in Web Applications",
+"marks": 5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "What do you mean by WYSIWYG Design tools?",
+"topic": "WYSIWYG tools",
+"marks": 5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": null,
+"short_or_long": "short"
+},
+{
+"question": "What do you mean by DTD's using XML?",
+"topic": "DTD's Using XML",
+"marks": 5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain with the help of an example XML Parser.",
+"topic": "XML Parser",
+"marks": 5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain HTML Page. Explain all Important Tags with help of an example.",
+"topic": "HTML Document structure tags",
+"marks": 12.5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "long"
+},
+{
+"question": "What do you mean by E-mail and its Protocols?",
+"topic": "E-mail and Protocols",
+"marks": 6,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "What is Static Web Development?",
+"topic": "Static website",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "What is CSS and describe all Selectors with their use and examples? Also explain various types of CCS with the help of an example.",
+"topic": "Cascading Style Sheet",
+"marks": 12.5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – II",
+"short_or_long": "long"
+},
+{
+"question": "Create an HTML website for entering Pizza Order with customer information and validate some controls using Java Script and also sue CSS.",
+"topic": "Basic Validations",
+"marks": 12.5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "long"
+},
+{
+"question": "What is DOM? How is it beneficial to use in a web browser, give some examples.",
+"topic": "Document Object Model",
+"marks": 12.5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "long"
+},
+{
+"question": "Explain DHTML in detail. Also explain, with the help of an example, Filters and Transitions.",
+"topic": "DHTML",
+"marks": 12.5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "long"
+},
+{
+"question": "What are the important steps in Website creation and maintenance? Explain them.",
+"topic": "Website Development",
+"marks": 6,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the role of Dream weaver tool in website development with the help of an example.",
+"topic": "Dreamweaver",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": null,
+"short_or_long": "medium"
+},
+{
+"question": "What are the Building blocks of XML Document? Explain.",
+"topic": "Building block of XML Document",
+"marks": 6,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "Explain XML Naming rules in detail.",
+"topic": "XML Naming rules",
+"marks": 6.5,
+"year": "2016",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "Explain following in brief: (a) SMTP (b) XML Parser (c) Java Vs Java script (d) <marquee> (e) Class Vs ID Selector (f) HTTP (g) Get Vs Post Method (h) NaN (i) <font> (j) Hypertext (k) Container Vs Empty tags (l) MIME",
+"topic": "Web Technology Fundamentals",
+"marks": 25,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": null,
+"short_or_long": "long"
+},
+{
+"question": "Design a HTML Form for an Employee. Include following elements: (a) Name (b) Qualification (c) Designation (d) Gender (e) Address (f) Hobbies.",
+"topic": "Developing Forms",
+"marks": 12.5,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "long"
+},
+{
+"question": "What are HTML Lists? Explain its types with example.",
+"topic": "Lists types of lists",
+"marks": 8.5,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Write a code to design following Frame: [Two horizontal frames shown]",
+"topic": "Frames",
+"marks": 4,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Write program to implement the usage of onmouseover and onmouseout events.",
+"topic": "Handling Events",
+"marks": 6.5,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Write a program in Java Script to find factorial of number using functions.",
+"topic": "User Defined Functions",
+"marks": 6,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "What are Cascading Style Sheets? Explain different types of style sheets with the help of code.",
+"topic": "Types of Style Sheets",
+"marks": 8.5,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – II",
+"short_or_long": "medium"
+},
+{
+"question": "Explain following methods with example: (i) abs() (ii) replace() (iii) charAt() (iv) getDate()",
+"topic": "Objects in Java Script",
+"marks": 4,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain following filters: (i) Mask (ii) Blur (iii) Wave",
+"topic": "Filters",
+"marks": 6,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Briefly explain Document Object Model.",
+"topic": "Document Object Model",
+"marks": 6.5,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Explain all the four types of positioning in DHTML with example.",
+"topic": "DHTML Positioning",
+"marks": 12.5,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "long"
+},
+{
+"question": "What is XML? Briefly explain its various Building Blocks.",
+"topic": "Building block of XML Document",
+"marks": 8.5,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "Differentiate between HTML and XML.",
+"topic": "Difference between HTML & XML",
+"marks": 4,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain Web Publishing in detail. What is its need? Also tell about any Web Publishing Tool.",
+"topic": "Web Publishing Concepts",
+"marks": 12.5,
+"year": "2017",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "long"
+},
+{
+"question": "What do you mean by Internet and Intranet? Also explain their merits and demerits.",
+"topic": "Internet and Intranet",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "What do you mean by a web portal? Explain different types of web portals available.",
+"topic": "Web Portal",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Explain various data types used in Java Script.",
+"topic": "Data Types",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain how Java is different from Java Script.",
+"topic": "Java vs JavaScript",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain the different building blocks of XML document.",
+"topic": "Building block of XML Document",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "What do you mean by e-mail? Explain POP, IMAP and SMTP protocols in detail.",
+"topic": "E-mail Protocols",
+"marks": 8.5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the following HTML Tags with their attributes: (i) <meta> (ii) <img> (iii) <map> (iv) <link>",
+"topic": "HTML Tags",
+"marks": 4,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Explain the differences between frames and i-frame? What are the benefits of using frames in a webpage?",
+"topic": "Frames and Floating Frames",
+"marks": 6.5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Design a HTML form for a student registration with fields like name, age, Father's name, address, contact number, course applied for etc. The form should have two buttons for submission and to reset the value. Also set the background color of the form and set its font size to 14 Times New Roman.",
+"topic": "Developing Forms",
+"marks": 6,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "What is Java Script? Explain the strengths and weaknesses of Java Script.",
+"topic": "JavaScript",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "How arrays are declared in Java. Explain the methods for creating an array in Java Script. Also write any five methods of array object in detail with example.",
+"topic": "JavaScript Arrays",
+"marks": 7.5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Discuss the different Built-in objects in Java Script by giving a suitable example of each.",
+"topic": "Built in Objects",
+"marks": 7.5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Write a program to accept a phone number from a user and generate an alert message if it contains more than 12 digits.",
+"topic": "Basic Validations",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain how DHTML is different from HTML. Also explain the elements of DHTML.",
+"topic": "DHTML",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "What are filters and Transitions in DHTML? Write a program to show a transition effect on an image of your choice.",
+"topic": "Filters and Transitions",
+"marks": 7.5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the structure of Document Object model in detail.",
+"topic": "Document Object Model",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "What do you mean by event bubbling? Write a program to change the alignment of a text using dynamic HTML.",
+"topic": "Handling Events",
+"marks": 7.5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "What is web hosting? Explain different hosting types and components.",
+"topic": "Web Hosting Concepts",
+"marks": 6.5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "List the differences between HTML and XML.",
+"topic": "Difference between HTML & XML",
+"marks": 6,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the difference between external and internal DTD. Write a DTD for student information system including student name, Enrolment Number, Date of Birth, address etc.",
+"topic": "DTD's",
+"marks": 7.5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "Explain various XML Parsers in detail.",
+"topic": "XML Parser",
+"marks": 5,
+"year": "2018",
+"paper_code": "BCA-204",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between Java & JavaScript",
+"topic": "Java vs JavaScript",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain Document structure tags.",
+"topic": "HTML Document structure tags",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "What do you understand by the term container in Bootstrap?",
+"topic": "Container class",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "short"
+},
+{
+"question": "Write a note on WWW & Domain Name.",
+"topic": "WWW & Domain Name",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Differentiate between HTML & XML",
+"topic": "Difference between HTML & XML",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Differences between GET & POST method.",
+"topic": "HTTP Methods",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Explain the Document Structure Model.",
+"topic": "Document Object Model",
+"marks": 5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "What is hotspot? Explain different type of hotspot by considering and image map of your choice.",
+"topic": "Image maps",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the client-server architecture with diagram.",
+"topic": "Client Server concepts",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the following HTML tags with their attributes: <link>, <audio>, <video>, <style>, <a>, <img>",
+"topic": "HTML tags",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Create a Quiz related to any topic of your choice by using form elements.",
+"topic": "Developing Forms",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "What are Cascading Style Sheets? Explain different types of style sheets with the help of example.",
+"topic": "Types of Style Sheets",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "medium"
+},
+{
+"question": "Create the webpage containing a background image and apply all the background styling attributes",
+"topic": "CSS Styling",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "medium"
+},
+{
+"question": "What is Responsive Web Design? Explain the key components of Bootstrap?",
+"topic": "Responsive web design",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "medium"
+},
+{
+"question": "Explain Bootstrap Grid System. Explain how to link Bootstrap in html document.",
+"topic": "Grids",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "medium"
+},
+{
+"question": "Write a program in Java Script that receives a no. from the user & check whether the given no. is Armstrong or not.",
+"topic": "JavaScript Programming",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Briefly explain various built in Objects in Java Script by giving a suitable example of each.",
+"topic": "Objects in Java Script",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Write a program to show the various events in Java Script with the help of code.",
+"topic": "Handling Events",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "What is Variable? Explain different datatypes available in Java Script.",
+"topic": "Data Types",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "What is web hosting? Explain different hosting types & components.",
+"topic": "Web Hosting Concepts",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "What do you mean by WYSIWYG Design Tools. Explain the role of Dream Weaver Tool in Website development.",
+"topic": "WYSIWYG Design tools",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": null,
+"short_or_long": "medium"
+},
+{
+"question": "Explain the different building blocks of XML.",
+"topic": "Building block of XML Document",
+"marks": 6,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "Explain various XML parsers in detail.",
+"topic": "XML Parser",
+"marks": 6.5,
+"year": "2023",
+"paper_code": "BCA-107",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "Explain web browser and web server?",
+"topic": "Web Client and Web Server",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Write difference between Client side and server side Scripting Language?",
+"topic": "Scripting Languages",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "What is CSS and describe types of CSS with their examples?",
+"topic": "Types of Style Sheets",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "short"
+},
+{
+"question": "Explain the applications and advantages of Bootstrap.",
+"topic": "Introduction to Bootstrap",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "short"
+},
+{
+"question": "What is variable? Explain all data types in Java Script.",
+"topic": "Data Types",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "What is a JavaScript? Explain the strengths and weaknesses of JavaScript.",
+"topic": "JavaScript",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain the structure of Document Object Model.",
+"topic": "Document Object Model",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain XML Naming rules in detail.",
+"topic": "XML Naming rules",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Create an HTML form for employees to fill, which should include the following elements: Name, Qualification, Gender, Date of Birth, Contact No, Hobbies, Address, Email address, Submit button.",
+"topic": "Developing Forms",
+"marks": 10,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Explain the following HTML tags with their attributes and examples: <map>, <img>, <link>, <table>, <list>",
+"topic": "HTML tags",
+"marks": 10,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – I",
+"short_or_long": "medium"
+},
+{
+"question": "Explain all CSS selectors and their use with the help of Example.",
+"topic": "Style Selector",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "short"
+},
+{
+"question": "Write a detail note on Pseudo Class.",
+"topic": "Pseudo Class",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "short"
+},
+{
+"question": "Explain the classes in Bootstrap with a code: (a) Container class (b) Jumbotron (c) Glyphicons (d) Typography (e) Button Variants",
+"topic": "Bootstrap classes",
+"marks": 10,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – II",
+"short_or_long": "medium"
+},
+{
+"question": "How are arrays declared in Java? Explain the methods for creating an array in JavaScript. Also write any five methods of array object in detail with example.",
+"topic": "JavaScript Arrays",
+"marks": 10,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Write a JavaScript program to find: (a) Factorial of a number (b) Reverse of a number",
+"topic": "JavaScript Programming",
+"marks": 10,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – III",
+"short_or_long": "medium"
+},
+{
+"question": "Explain how XML schema is created using DTD.",
+"topic": "DTD's",
+"marks": 6,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "How can CSS be used in XML?",
+"topic": "Using XML with HTML and CSS",
+"marks": 4,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Write short note on: (a) Web Publishing (b) Web Hosting (c) XML Parsers",
+"topic": "Web Hosting and XML",
+"marks": 10,
+"year": "2024",
+"paper_code": "BCA-107",
+"unit": "UNIT – IV",
+"short_or_long": "medium"
+},
+{
+"question": "Define Anchor tag with an example.",
+"topic": "anchor tag",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Define Ordered list with an example.",
+"topic": "lists types of lists",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Give an example of a basic grid structure in Bootstrap.",
+"topic": "grids",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – II",
+"short_or_long": "short"
+},
+{
+"question": "What are Class loaders in Bootstrap?",
+"topic": "Introduction to Bootstrap",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – II",
+"short_or_long": "short"
+},
+{
+"question": "What is JavaScript? Write the advantages of JavaScript.",
+"topic": "IntroducFon to Java Script",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Define Event. How events are handled in JavaScript.",
+"topic": "Handling Events",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain about the purpose of DTD",
+"topic": "DTD’s",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Distinguish between DTD and XSD.",
+"topic": "XML Naming rules",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain the structure of the HTML webpage with an example.",
+"topic": "HTML Document structure tags",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Define List Tag with an example",
+"topic": "lists types of lists",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Define Frameset, Frame Tag. Divide the web page into four equal parts each individual part displays different web page.",
+"topic": "frames and floaNngframes",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Explain the difference between frames and i-frame? What are the benefits of using frame in web pages?",
+"topic": "frames and floaNngframes",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Design a HTML form for a student registration with fields like name, age, father's name, address, Contact number, course applied for etc. The form should have two buttons for submission and to reset the value. Also Set the background colour of the form and set its front size 14 Times New Roman",
+"topic": "Developing Forms",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Define Form tag. Design a Registration page by using all Form controls.",
+"topic": "Developing Forms",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Define Table tag and their attributes with an example.",
+"topic": "tables",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – I",
+"short_or_long": "short"
+},
+{
+"question": "Explain about Cascading Style Sheets with an example. List the types of Style sheets.",
+"topic": "Types of Style Sheets",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – II",
+"short_or_long": "short"
+},
+{
+"question": "How arrays are declared in java. Explain the methods for creating an array in java script. Also write any five methods of array object in detail with example",
+"topic": "Objects in Java Script",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Discuss the different Built - in objects in java Script by giving a suitable example of each.",
+"topic": "Objects in Java Script",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Create an HTML website for entering Pizza Order with customer information and validate somne controls using Java Script and alSo suit CSS.",
+"topic": "basic validaNons",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Bxplain various operators and data types available in java script with examples.",
+"topic": "Data Types",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – III",
+"short_or_long": "short"
+},
+{
+"question": "Explain the procedure for validating the XML Documents.",
+"topic": "XML Parser",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Compare HTML and XML.",
+"topic": "Difference between HTML & XML",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Define XHTML. What are the differences between XHTML and HTML with an example?",
+"topic": "IntroducNon to XML",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+},
+{
+"question": "Explain Web Publishing in details. What is its need? Also tell about any Web Publishing Tool?",
+"topic": "Web HosNng and Publishing Concepts",
+"marks": 5,
+"year": "2024",
+"paper_code": "BCA-105T",
+"unit": "UNIT – IV",
+"short_or_long": "short"
+}
+]

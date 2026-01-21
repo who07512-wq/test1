@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>BCA Topics</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <script type="module" src="js/header.js"></script>
+</head>
+
+<body class="bg-light">
+
+  <div class="container main-content">
+
+    <!-- Page Title -->
+    <div class="mb-4 fade-in">
+      <h1 class="hero-title mb-2">
+        <span class="text-gradient">Topics</span>
+      </h1>
+      <p class="text-muted" id="meta"></p>
+    </div>
+
+    <!-- Topics list (THIS IS REQUIRED by topics.js) -->
+    <div id="topicList"></div>
+
+    <!-- Back link -->
+    <div class="mt-4">
+      <a href="index.html" class="btn btn-outline-secondary btn-sm px-4 rounded-pill">← Back to Home</a>
+    </div>
+
+  </div>
+
+  <!-- Topics logic -->
+  <script type="module" src="js/topics.js?v=2"></script>
+</body>
+
+</html>

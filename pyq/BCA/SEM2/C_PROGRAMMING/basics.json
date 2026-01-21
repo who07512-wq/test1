@@ -1,0 +1,9 @@
+[
+    {
+        "question": "What is the correct syntax to output 'Hello World' in C?",
+        "marks": 5,
+        "topic": "Basics",
+        "course": "BCA",
+        "semester": 2
+    }
+]

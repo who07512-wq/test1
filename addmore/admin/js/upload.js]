@@ -1,0 +1,10 @@
+function uploadPYQ() {
+  const file = pyqFile.files[0];
+  const form = new FormData();
+  form.append("file", file);
+
+  fetch("/api/admin/upload", {
+    method: "POST",
+    body: form
+  }).then(() => alert("Uploaded"));
+}

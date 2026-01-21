@@ -1,0 +1,29 @@
+🚀 BCA Prep Platform - Future Feature Roadmap
+
+Here are high-impact suggestions to take your site from great to world-class:
+
+1. 🏆 Gamification & Engagement
+   - Global Leaderboard: Rank students based on their subject mastery percentages within each semester.
+   - Achievement Badges: Award badges for streaks (e.g., "5 Days Straight"), topic mastery, or high accuracy.
+   - Daily Objectives: Suggest 3 specific topics to practice daily to keep users returning.
+
+2. 📄 Content & Study Tools
+   - PDF Flashcards: Allow users to export a summary of questions they've marked as "Hard" into a PDF for offline study.
+   - Semester Roadmaps: A visual checklist of all subjects in a semester to give users a sense of total completion.
+   - Importance Tags: Mark subjects or topics as "High Priority" based on recurring questions in previous years.
+
+3. 💬 Social & Community
+   - Question Discussions: Add a simple comment box below each question so users can help each other understand tricky concepts.
+   - Doubt Support: A "Report/Doubt" button that sends a specific question ID to a mentor or community thread.
+
+4. 🎨 UI/UX Excellence
+   - Dark Mode: A glassmorphism-friendly dark theme for late-night study sessions.
+   - Voice Mode: Use Text-to-Speech (TTS) to read out the question for accessibility and "hands-free" study.
+   - Search Bar: A global search to find a specific topic or question keyword instantly.
+
+5. 📱 Mobile Experience
+   - PWA Support: Make the site installable as a mobile app for quicker access.
+   - Offline Mode: Cache the last 100 questions for situations with poor internet connectivity.
+
+Implementation Hint:
+Most of these can be built by extending your existing backend routes and adding new maps to your Firestore "user_stats" document!
