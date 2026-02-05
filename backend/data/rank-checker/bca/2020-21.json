@@ -1,0 +1,778 @@
+[
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "KM",
+    "rounds": {
+      "1": {
+        "opening_rank": 3050,
+        "closing_rank": 3050
+      },
+      "2": {
+        "opening_rank": 3050,
+        "closing_rank": 3050
+      },
+      "3": {
+        "opening_rank": 3050,
+        "closing_rank": 3050
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3,
+        "closing_rank": 371
+      },
+      "2": {
+        "opening_rank": 14,
+        "closing_rank": 424
+      },
+      "3": {
+        "opening_rank": 14,
+        "closing_rank": 500
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 505,
+        "closing_rank": 2090
+      },
+      "2": {
+        "opening_rank": 505,
+        "closing_rank": 3740
+      },
+      "3": {
+        "opening_rank": 505,
+        "closing_rank": 4274
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 443,
+        "closing_rank": 1276
+      },
+      "2": {
+        "opening_rank": 443,
+        "closing_rank": 1405
+      },
+      "3": {
+        "opening_rank": 756,
+        "closing_rank": 1405
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 444,
+        "closing_rank": 1477
+      },
+      "2": {
+        "opening_rank": 444,
+        "closing_rank": 3023
+      },
+      "3": {
+        "opening_rank": 1477,
+        "closing_rank": 3023
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 4486,
+        "closing_rank": 1293
+      },
+      "2": {
+        "opening_rank": 1091,
+        "closing_rank": 2127
+      },
+      "3": {
+        "opening_rank": 1091,
+        "closing_rank": 2127
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 62,
+        "closing_rank": 318
+      },
+      "2": {
+        "opening_rank": 62,
+        "closing_rank": 337
+      },
+      "3": {
+        "opening_rank": 62,
+        "closing_rank": 337
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 700,
+        "closing_rank": 700
+      },
+      "2": {
+        "opening_rank": 700,
+        "closing_rank": 700
+      },
+      "3": {
+        "opening_rank": 700,
+        "closing_rank": 700
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 4704,
+        "closing_rank": 4704
+      },
+      "2": {
+        "opening_rank": 4704,
+        "closing_rank": 4704
+      },
+      "3": {
+        "opening_rank": 4704,
+        "closing_rank": 4704
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Ambedkar Institute of Technology, Shakarpur, Opp. Madhuban, Patparganj Road, Delhi - 92 (Earlier as Ambedkar Integrated Institute of Engineering & Technology)",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 337,
+        "closing_rank": 337
+      },
+      "2": {
+        "opening_rank": 889,
+        "closing_rank": 889
+      },
+      "3": {
+        "opening_rank": 889,
+        "closing_rank": 889
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bhai Parmanand Institute Of Business Studies, Opp. Madhuban, Shakarpur (Ext.), Delhi - 110092",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 116,
+        "closing_rank": 924
+      },
+      "2": {
+        "opening_rank": 116,
+        "closing_rank": 1011
+      },
+      "3": {
+        "opening_rank": 116,
+        "closing_rank": 1537
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bhai Parmanand Institute Of Business Studies, Opp. Madhuban, Shakarpur (Ext.), Delhi - 110092",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1663,
+        "closing_rank": 3012
+      },
+      "2": {
+        "opening_rank": 2807,
+        "closing_rank": 4129
+      },
+      "3": {
+        "opening_rank": 2807,
+        "closing_rank": 3012
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bhai Parmanand Institute Of Business Studies, Opp. Madhuban, Shakarpur (Ext.), Delhi - 110092",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1332,
+        "closing_rank": 2665
+      },
+      "2": {
+        "opening_rank": 1208,
+        "closing_rank": 3151
+      },
+      "3": {
+        "opening_rank": 1713,
+        "closing_rank": 3151
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bhai Parmanand Institute Of Business Studies, Opp. Madhuban, Shakarpur (Ext.), Delhi - 110092",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1855,
+        "closing_rank": 3077
+      },
+      "2": {
+        "opening_rank": 1855,
+        "closing_rank": 1855
+      },
+      "3": {
+        "opening_rank": 1855,
+        "closing_rank": 1855
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bhai Parmanand Institute Of Business Studies, Opp. Madhuban, Shakarpur (Ext.), Delhi - 110092",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 628,
+        "closing_rank": 898
+      },
+      "2": {
+        "opening_rank": 681,
+        "closing_rank": 912
+      },
+      "3": {
+        "opening_rank": 681,
+        "closing_rank": 1436
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bhai Parmanand Institute Of Business Studies, Opp. Madhuban, Shakarpur (Ext.), Delhi - 110092",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 1472,
+        "closing_rank": 1472
+      },
+      "2": {
+        "opening_rank": 1472,
+        "closing_rank": 1472
+      },
+      "3": {
+        "opening_rank": 1472,
+        "closing_rank": 2632
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bhai Parmanand Institute Of Business Studies, Opp. Madhuban, Shakarpur (Ext.), Delhi - 110092",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1430,
+        "closing_rank": 1430
+      },
+      "2": {
+        "opening_rank": 1444,
+        "closing_rank": 1444
+      },
+      "3": {
+        "opening_rank": 1444,
+        "closing_rank": 1444
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bosco Technical Training Society, Don Bosco Technical School, Okhla Road, New Delhi",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 3194,
+        "closing_rank": 3194
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bosco Technical Training Society, Don Bosco Technical School, Okhla Road, New Delhi",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 206,
+        "closing_rank": 2497
+      },
+      "2": {
+        "opening_rank": 251,
+        "closing_rank": 3129
+      },
+      "3": {
+        "opening_rank": 251,
+        "closing_rank": 4506
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bosco Technical Training Society, Don Bosco Technical School, Okhla Road, New Delhi",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4361,
+        "closing_rank": 4400
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bosco Technical Training Society, Don Bosco Technical School, Okhla Road, New Delhi",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 518,
+        "closing_rank": 1943
+      },
+      "2": {
+        "opening_rank": 518,
+        "closing_rank": 2548
+      },
+      "3": {
+        "opening_rank": 518,
+        "closing_rank": 2699
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bosco Technical Training Society, Don Bosco Technical School, Okhla Road, New Delhi",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4559,
+        "closing_rank": 4559
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Bosco Technical Training Society, Don Bosco Technical School, Okhla Road, New Delhi",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi Scheduled Tribe",
+    "rounds": {
+      "1": {
+        "opening_rank": 3673,
+        "closing_rank": 3673
+      },
+      "2": {
+        "opening_rank": 3673,
+        "closing_rank": 3673
+      },
+      "3": {
+        "opening_rank": 3673,
+        "closing_rank": 3673
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 787,
+        "closing_rank": 2810
+      },
+      "2": {
+        "opening_rank": 787,
+        "closing_rank": 3374
+      },
+      "3": {
+        "opening_rank": 787,
+        "closing_rank": 4949
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 150,
+        "closing_rank": 2145
+      },
+      "2": {
+        "opening_rank": 2152,
+        "closing_rank": 3108
+      },
+      "3": {
+        "opening_rank": 4121,
+        "closing_rank": 4847
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 3394,
+        "closing_rank": 3394
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2299,
+        "closing_rank": 3266
+      },
+      "2": {
+        "opening_rank": 2000,
+        "closing_rank": 3947
+      },
+      "3": {
+        "opening_rank": 4350,
+        "closing_rank": 4737
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Computer Applications (Shift II)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1925,
+        "closing_rank": 3106
+      },
+      "2": {
+        "opening_rank": 3209,
+        "closing_rank": 4069
+      },
+      "3": {
+        "opening_rank": 4254,
+        "closing_rank": 4254
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "COMM-IT, Career Academy(Minority Educational Institution), FC-31, DDA's Institutional Area, (Near Pushpawati Singhania Hospital) Press Enclave Road, Sheikh Sarai, Ph-II New Delhi-17 (MUSLIM MINORITY)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 3573,
+        "closing_rank": 4210
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "COMM-IT, Career Academy(Minority Educational Institution), FC-31, DDA's Institutional Area, (Near Pushpawati Singhania Hospital) Press Enclave Road, Sheikh Sarai, Ph-II New Delhi-17 (MUSLIM MINORITY)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1407,
+        "closing_rank": 3097
+      },
+      "2": {
+        "opening_rank": 1579,
+        "closing_rank": 4023
+      },
+      "3": {
+        "opening_rank": 1579,
+        "closing_rank": 4919
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "COMM-IT, Career Academy(Minority Educational Institution), FC-31, DDA's Institutional Area, (Near Pushpawati Singhania Hospital) Press Enclave Road, Sheikh Sarai, Ph-II New Delhi-17 (MUSLIM MINORITY)",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi Scheduled Caste",
+    "rounds": {
+      "1": {
+        "opening_rank": 4919,
+        "closing_rank": 4919
+      },
+      "2": {
+        "opening_rank": 4273,
+        "closing_rank": 4919
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1013,
+        "closing_rank": 2801
+      },
+      "2": {
+        "opening_rank": 1120,
+        "closing_rank": 3838
+      },
+      "3": {
+        "opening_rank": 1760,
+        "closing_rank": 4961
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Technical Campus",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 536,
+        "closing_rank": 1361
+      },
+      "2": {
+        "opening_rank": 536,
+        "closing_rank": 2575
+      },
+      "3": {
+        "opening_rank": 536,
+        "closing_rank": 4785
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1017,
+        "closing_rank": 2826
+      },
+      "2": {
+        "opening_rank": 1127,
+        "closing_rank": 3756
+      },
+      "3": {
+        "opening_rank": 1922,
+        "closing_rank": 5027
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Computer Applications",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 911,
+        "closing_rank": 2470
+      },
+      "2": {
+        "opening_rank": 1756,
+        "closing_rank": 3046
+      },
+      "3": {
+        "opening_rank": 1756,
+        "closing_rank": 4388
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General Defence",
+    "rounds": {
+      "1": {
+        "opening_rank": 1431,
+        "closing_rank": 3134
+      },
+      "2": {
+        "opening_rank": 1431,
+        "closing_rank": 3134
+      },
+      "3": {
+        "opening_rank": 3640,
+        "closing_rank": 3134
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Institute of Information Technology & Management",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 2,
+        "closing_rank": 1048
+      },
+      "2": {
+        "opening_rank": 60,
+        "closing_rank": 1355
+      },
+      "3": {
+        "opening_rank": 60,
+        "closing_rank": 1772
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 1,
+        "closing_rank": 265
+      },
+      "2": {
+        "opening_rank": 1,
+        "closing_rank": 303
+      },
+      "3": {
+        "opening_rank": 1,
+        "closing_rank": 310
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 8,
+        "closing_rank": 138
+      },
+      "2": {
+        "opening_rank": 8,
+        "closing_rank": 191
+      },
+      "3": {
+        "opening_rank": 8,
+        "closing_rank": 191
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 4,
+        "closing_rank": 540
+      },
+      "2": {
+        "opening_rank": 4,
+        "closing_rank": 716
+      },
+      "3": {
+        "opening_rank": 4,
+        "closing_rank": 790
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Computer Applications (Shift I)",
+    "category": "Outside Delhi General",
+    "rounds": {
+      "1": {
+        "opening_rank": 36,
+        "closing_rank": 502
+      },
+      "2": {
+        "opening_rank": 36,
+        "closing_rank": 529
+      },
+      "3": {
+        "opening_rank": 36,
+        "closing_rank": 531
+      }
+    }
+  }
+]

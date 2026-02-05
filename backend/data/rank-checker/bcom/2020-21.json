@@ -1,0 +1,758 @@
+[
+  {
+    "year": 2020,
+    "institute": "Accman Business School",
+    "program": "B.Com (H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1638,
+        "closing_rank": 4827
+      },
+      "2": {
+        "opening_rank": 1993,
+        "closing_rank": 6138
+      },
+      "3": {
+        "opening_rank": 4421,
+        "closing_rank": 8079
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Accman Business School",
+    "program": "B.Com (H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7055,
+        "closing_rank": 7055
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Accman Business School",
+    "program": "B.Com (H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1656,
+        "closing_rank": 2477
+      },
+      "2": {
+        "opening_rank": 1683,
+        "closing_rank": 2557
+      },
+      "3": {
+        "opening_rank": 1683,
+        "closing_rank": 3809
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1128,
+        "closing_rank": 2939
+      },
+      "2": {
+        "opening_rank": 2953,
+        "closing_rank": 4694
+      },
+      "3": {
+        "opening_rank": 3935,
+        "closing_rank": 7211
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 378,
+        "closing_rank": 1131
+      },
+      "2": {
+        "opening_rank": 1824,
+        "closing_rank": 2323
+      },
+      "3": {
+        "opening_rank": 2982,
+        "closing_rank": 3189
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7319,
+        "closing_rank": 7319
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "B.Com (H) (Shift II)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2427,
+        "closing_rank": 4089
+      },
+      "2": {
+        "opening_rank": 3520,
+        "closing_rank": 5455
+      },
+      "3": {
+        "opening_rank": 3520,
+        "closing_rank": 8002
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "B.Com (H) (Shift II)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1214,
+        "closing_rank": 1998
+      },
+      "2": {
+        "opening_rank": 2022,
+        "closing_rank": 2570
+      },
+      "3": {
+        "opening_rank": 3345,
+        "closing_rank": 3648
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 680,
+        "closing_rank": 2395
+      },
+      "2": {
+        "opening_rank": 1782,
+        "closing_rank": 3493
+      },
+      "3": {
+        "opening_rank": 1976,
+        "closing_rank": 5417
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 4901,
+        "closing_rank": 7552
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 822,
+        "closing_rank": 1484
+      },
+      "2": {
+        "opening_rank": 1240,
+        "closing_rank": 1900
+      },
+      "3": {
+        "opening_rank": 1240,
+        "closing_rank": 2614
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 6357,
+        "closing_rank": 6357
+      },
+      "2": {
+        "opening_rank": 3542,
+        "closing_rank": 3542
+      },
+      "3": {
+        "opening_rank": 3542,
+        "closing_rank": 3542
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "B.Com (H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1257,
+        "closing_rank": 2720
+      },
+      "2": {
+        "opening_rank": 2265,
+        "closing_rank": 4654
+      },
+      "3": {
+        "opening_rank": 2265,
+        "closing_rank": 7021
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "B.Com (H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 430,
+        "closing_rank": 1110
+      },
+      "2": {
+        "opening_rank": 1313,
+        "closing_rank": 2051
+      },
+      "3": {
+        "opening_rank": 1882,
+        "closing_rank": 3205
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 686,
+        "closing_rank": 2018
+      },
+      "2": {
+        "opening_rank": 836,
+        "closing_rank": 3283
+      },
+      "3": {
+        "opening_rank": 836,
+        "closing_rank": 5013
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 6171,
+        "closing_rank": 7990
+      },
+      "2": {
+        "opening_rank": 7990,
+        "closing_rank": 7990
+      },
+      "3": {
+        "opening_rank": 7990,
+        "closing_rank": 7990
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 471,
+        "closing_rank": 997
+      },
+      "2": {
+        "opening_rank": 979,
+        "closing_rank": 1437
+      },
+      "3": {
+        "opening_rank": 1756,
+        "closing_rank": 2259
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1185,
+        "closing_rank": 1185
+      },
+      "2": {
+        "opening_rank": 6218,
+        "closing_rank": 6218
+      },
+      "3": {
+        "opening_rank": 6218,
+        "closing_rank": 6218
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "B.Com (H) (Shift II)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2100,
+        "closing_rank": 3075
+      },
+      "2": {
+        "opening_rank": 2969,
+        "closing_rank": 4042
+      },
+      "3": {
+        "opening_rank": 3089,
+        "closing_rank": 6556
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi School of Professional Studies & Research",
+    "program": "B.Com (H) (Shift II)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1241,
+        "closing_rank": 1854
+      },
+      "2": {
+        "opening_rank": 1241,
+        "closing_rank": 1989
+      },
+      "3": {
+        "opening_rank": 1241,
+        "closing_rank": 2674
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Technical Campus",
+    "program": "B.Com (H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1842,
+        "closing_rank": 2741
+      },
+      "2": {
+        "opening_rank": 3338,
+        "closing_rank": 4096
+      },
+      "3": {
+        "opening_rank": 4291,
+        "closing_rank": 7264
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Delhi Technical Campus",
+    "program": "B.Com (H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1300,
+        "closing_rank": 1446
+      },
+      "2": {
+        "opening_rank": 1854,
+        "closing_rank": 2366
+      },
+      "3": {
+        "opening_rank": 2455,
+        "closing_rank": 2806
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1454,
+        "closing_rank": 3404
+      },
+      "2": {
+        "opening_rank": 2628,
+        "closing_rank": 4704
+      },
+      "3": {
+        "opening_rank": 1088,
+        "closing_rank": 7278
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7789,
+        "closing_rank": 7789
+      },
+      "2": {
+        "opening_rank": 7789,
+        "closing_rank": 7789
+      },
+      "3": {
+        "opening_rank": 7789,
+        "closing_rank": 7789
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 976,
+        "closing_rank": 1278
+      },
+      "2": {
+        "opening_rank": 976,
+        "closing_rank": 2146
+      },
+      "3": {
+        "opening_rank": 976,
+        "closing_rank": 2962
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "B.Com (H) (Shift II)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2383,
+        "closing_rank": 4360
+      },
+      "2": {
+        "opening_rank": 4084,
+        "closing_rank": 5627
+      },
+      "3": {
+        "opening_rank": 5166,
+        "closing_rank": 8043
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "B.Com (H) (Shift II)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1917,
+        "closing_rank": 2332
+      },
+      "2": {
+        "opening_rank": 2155,
+        "closing_rank": 2710
+      },
+      "3": {
+        "opening_rank": 3294,
+        "closing_rank": 3862
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Guru Nanak Institute of Management",
+    "program": "B.Com (H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 323,
+        "closing_rank": 1285
+      },
+      "2": {
+        "opening_rank": 1017,
+        "closing_rank": 2230
+      },
+      "3": {
+        "opening_rank": 1017,
+        "closing_rank": 3051
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Guru Nanak Institute of Management",
+    "program": "B.Com (H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1408,
+        "closing_rank": 5078
+      },
+      "2": {
+        "opening_rank": 2505,
+        "closing_rank": 6337
+      },
+      "3": {
+        "opening_rank": 3127,
+        "closing_rank": 7071
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Institute of Information Technology & Management",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 744,
+        "closing_rank": 1429
+      },
+      "2": {
+        "opening_rank": 744,
+        "closing_rank": 2300
+      },
+      "3": {
+        "opening_rank": 744,
+        "closing_rank": 3011
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Institute of Information Technology & Management",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 285,
+        "closing_rank": 648
+      },
+      "2": {
+        "opening_rank": 785,
+        "closing_rank": 1340
+      },
+      "3": {
+        "opening_rank": 833,
+        "closing_rank": 1613
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Institute of Information Technology & Management",
+    "program": "B.Com (H) (Shift II)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 894,
+        "closing_rank": 2060
+      },
+      "2": {
+        "opening_rank": 2314,
+        "closing_rank": 2875
+      },
+      "3": {
+        "opening_rank": 2664,
+        "closing_rank": 4149
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Institute of Information Technology & Management",
+    "program": "B.Com (H) (Shift II)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 786,
+        "closing_rank": 1142
+      },
+      "2": {
+        "opening_rank": 1359,
+        "closing_rank": 1493
+      },
+      "3": {
+        "opening_rank": 1663,
+        "closing_rank": 2155
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 71,
+        "closing_rank": 395
+      },
+      "2": {
+        "opening_rank": 71,
+        "closing_rank": 920
+      },
+      "3": {
+        "opening_rank": 71,
+        "closing_rank": 1197
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 20,
+        "closing_rank": 129
+      },
+      "2": {
+        "opening_rank": 114,
+        "closing_rank": 306
+      },
+      "3": {
+        "opening_rank": 114,
+        "closing_rank": 471
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "B.Com (H) (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 4,
+        "closing_rank": 293
+      },
+      "2": {
+        "opening_rank": 152,
+        "closing_rank": 770
+      },
+      "3": {
+        "opening_rank": 33,
+        "closing_rank": 990
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "B.Com (H) (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7,
+        "closing_rank": 74
+      },
+      "2": {
+        "opening_rank": 16,
+        "closing_rank": 242
+      },
+      "3": {
+        "opening_rank": 16,
+        "closing_rank": 324
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "B.Com (H)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5,
+        "closing_rank": 593
+      },
+      "2": {
+        "opening_rank": 5,
+        "closing_rank": 1060
+      },
+      "3": {
+        "opening_rank": 5,
+        "closing_rank": 1429
+      }
+    }
+  },
+  {
+    "year": 2020,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "B.Com (H)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 23,
+        "closing_rank": 244
+      },
+      "2": {
+        "opening_rank": 56,
+        "closing_rank": 522
+      },
+      "3": {
+        "opening_rank": 56,
+        "closing_rank": 823
+      }
+    }
+  }
+]

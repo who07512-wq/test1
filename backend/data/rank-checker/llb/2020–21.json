@@ -1,0 +1,1298 @@
+[
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 9010,
+        "closing_rank": 38050
+      },
+      "2": {
+        "opening_rank": 9010,
+        "closing_rank": 45616
+      },
+      "3": {
+        "opening_rank": 9010,
+        "closing_rank": 51622
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2169,
+        "closing_rank": 4834
+      },
+      "2": {
+        "opening_rank": 1934,
+        "closing_rank": 7221
+      },
+      "3": {
+        "opening_rank": 4499,
+        "closing_rank": 21717
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 24060,
+        "closing_rank": 27360
+      },
+      "2": {
+        "opening_rank": 21896,
+        "closing_rank": 43023
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 9236,
+        "closing_rank": 39191
+      },
+      "2": {
+        "opening_rank": 9236,
+        "closing_rank": 43678
+      },
+      "3": {
+        "opening_rank": 9236,
+        "closing_rank": 52104
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5230,
+        "closing_rank": 6576
+      },
+      "2": {
+        "opening_rank": 6941,
+        "closing_rank": 8860
+      },
+      "3": {
+        "opening_rank": 9387,
+        "closing_rank": 33992
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 22103,
+        "closing_rank": 24445
+      },
+      "2": {
+        "opening_rank": 24445,
+        "closing_rank": 24445
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 14265,
+        "closing_rank": 46750
+      },
+      "2": {
+        "opening_rank": 21365,
+        "closing_rank": 53088
+      },
+      "3": {
+        "opening_rank": 21611,
+        "closing_rank": 51011
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3312,
+        "closing_rank": 6359
+      },
+      "2": {
+        "opening_rank": 4307,
+        "closing_rank": 8221
+      },
+      "3": {
+        "opening_rank": 5845,
+        "closing_rank": 44945
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 20853,
+        "closing_rank": 27043
+      },
+      "2": {
+        "opening_rank": 48573,
+        "closing_rank": 52122
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 18737,
+        "closing_rank": 49361
+      },
+      "2": {
+        "opening_rank": 18737,
+        "closing_rank": 50823
+      },
+      "3": {
+        "opening_rank": 18737,
+        "closing_rank": 48670
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3875,
+        "closing_rank": 6966
+      },
+      "2": {
+        "opening_rank": 6776,
+        "closing_rank": 9297
+      },
+      "3": {
+        "opening_rank": 6776,
+        "closing_rank": 52811
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Institute of Rural Development",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 33825,
+        "closing_rank": 33825
+      },
+      "2": {
+        "opening_rank": 33825,
+        "closing_rank": 33825
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Metropolitan Education",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 9527,
+        "closing_rank": 40009
+      },
+      "2": {
+        "opening_rank": 7832,
+        "closing_rank": 47849
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Metropolitan Education",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2901,
+        "closing_rank": 6007
+      },
+      "2": {
+        "opening_rank": 4848,
+        "closing_rank": 8187
+      },
+      "3": {
+        "opening_rank": 4848,
+        "closing_rank": 23629
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Metropolitan Education",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 17714,
+        "closing_rank": 21896
+      },
+      "2": {
+        "opening_rank": 17714,
+        "closing_rank": 27360
+      },
+      "3": {
+        "opening_rank": 24422,
+        "closing_rank": 52638
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Metropolitan Education",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 12848,
+        "closing_rank": 37712
+      },
+      "2": {
+        "opening_rank": 13401,
+        "closing_rank": 48973
+      },
+      "3": {
+        "opening_rank": 13401,
+        "closing_rank": 48863
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Metropolitan Education",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 4357,
+        "closing_rank": 7120
+      },
+      "2": {
+        "opening_rank": 5447,
+        "closing_rank": 9080
+      },
+      "3": {
+        "opening_rank": 5447,
+        "closing_rank": 38325
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 11010,
+        "closing_rank": 34476
+      },
+      "2": {
+        "opening_rank": 16399,
+        "closing_rank": 47994
+      },
+      "3": {
+        "opening_rank": 16399,
+        "closing_rank": 52389
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3460,
+        "closing_rank": 4430
+      },
+      "2": {
+        "opening_rank": 3741,
+        "closing_rank": 6757
+      },
+      "3": {
+        "opening_rank": 3741,
+        "closing_rank": 16295
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 16982,
+        "closing_rank": 22395
+      },
+      "2": {
+        "opening_rank": 20397,
+        "closing_rank": 31955
+      },
+      "3": {
+        "opening_rank": 26584,
+        "closing_rank": 52316
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 14514,
+        "closing_rank": 44952
+      },
+      "2": {
+        "opening_rank": 16563,
+        "closing_rank": 51781
+      },
+      "3": {
+        "opening_rank": 16563,
+        "closing_rank": 51781
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3553,
+        "closing_rank": 5413
+      },
+      "2": {
+        "opening_rank": 4870,
+        "closing_rank": 8802
+      },
+      "3": {
+        "opening_rank": 4870,
+        "closing_rank": 51053
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Gitarattan International Business School",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 11724,
+        "closing_rank": 18037
+      },
+      "2": {
+        "opening_rank": 11724,
+        "closing_rank": 20938
+      },
+      "3": {
+        "opening_rank": 11724,
+        "closing_rank": 22791
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Gitarattan International Business School",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3096,
+        "closing_rank": 4014
+      },
+      "2": {
+        "opening_rank": 4014,
+        "closing_rank": 5408
+      },
+      "3": {
+        "opening_rank": 4585,
+        "closing_rank": 6014
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Gitarattan International Business School",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 20107,
+        "closing_rank": 20107
+      },
+      "2": {
+        "opening_rank": 20107,
+        "closing_rank": 20107
+      },
+      "3": {
+        "opening_rank": 21896,
+        "closing_rank": 21896
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Gitarattan International Business School",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 12377,
+        "closing_rank": 19344
+      },
+      "2": {
+        "opening_rank": 16415,
+        "closing_rank": 21032
+      },
+      "3": {
+        "opening_rank": 18677,
+        "closing_rank": 24172
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Gitarattan International Business School",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 4345,
+        "closing_rank": 4925
+      },
+      "2": {
+        "opening_rank": 4345,
+        "closing_rank": 5840
+      },
+      "3": {
+        "opening_rank": 4735,
+        "closing_rank": 6960
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Gitarattan International Business School",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 24422,
+        "closing_rank": 24422
+      },
+      "2": {
+        "opening_rank": 24422,
+        "closing_rank": 24422
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Ideal Institute of Management and Technology",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 11128,
+        "closing_rank": 19606
+      },
+      "2": {
+        "opening_rank": 13357,
+        "closing_rank": 25628
+      },
+      "3": {
+        "opening_rank": 14087,
+        "closing_rank": 29792
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Ideal Institute of Management and Technology",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2953,
+        "closing_rank": 4100
+      },
+      "2": {
+        "opening_rank": 3551,
+        "closing_rank": 4458
+      },
+      "3": {
+        "opening_rank": 3551,
+        "closing_rank": 5941
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Ideal Institute of Management and Technology",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 17226,
+        "closing_rank": 18977
+      },
+      "2": {
+        "opening_rank": 22395,
+        "closing_rank": 22718
+      },
+      "3": {
+        "opening_rank": 29369,
+        "closing_rank": 33951
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 11264,
+        "closing_rank": 36114
+      },
+      "2": {
+        "opening_rank": 11264,
+        "closing_rank": 52838
+      },
+      "3": {
+        "opening_rank": 11264,
+        "closing_rank": 52219
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2863,
+        "closing_rank": 5035
+      },
+      "2": {
+        "opening_rank": 3824,
+        "closing_rank": 7496
+      },
+      "3": {
+        "opening_rank": 3824,
+        "closing_rank": 26139
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 20397,
+        "closing_rank": 24369
+      },
+      "2": {
+        "opening_rank": 25143,
+        "closing_rank": 25317
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 12539,
+        "closing_rank": 42126
+      },
+      "2": {
+        "opening_rank": 16566,
+        "closing_rank": 53081
+      },
+      "3": {
+        "opening_rank": 18727,
+        "closing_rank": 53081
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3784,
+        "closing_rank": 6941
+      },
+      "2": {
+        "opening_rank": 7697,
+        "closing_rank": 9597
+      },
+      "3": {
+        "opening_rank": 7858,
+        "closing_rank": 51873
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "JIMS Engineering Management Technical Campus",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 25143,
+        "closing_rank": 27717
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3599,
+        "closing_rank": 13648
+      },
+      "2": {
+        "opening_rank": 5018,
+        "closing_rank": 16395
+      },
+      "3": {
+        "opening_rank": 5018,
+        "closing_rank": 17891
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2213,
+        "closing_rank": 2887
+      },
+      "2": {
+        "opening_rank": 2165,
+        "closing_rank": 3878
+      },
+      "3": {
+        "opening_rank": 2850,
+        "closing_rank": 4104
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 15667,
+        "closing_rank": 16577
+      },
+      "2": {
+        "opening_rank": 15667,
+        "closing_rank": 17220
+      },
+      "3": {
+        "opening_rank": 15667,
+        "closing_rank": 22395
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5248,
+        "closing_rank": 13866
+      },
+      "2": {
+        "opening_rank": 6049,
+        "closing_rank": 16414
+      },
+      "3": {
+        "opening_rank": 6049,
+        "closing_rank": 18639
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2967,
+        "closing_rank": 3089
+      },
+      "2": {
+        "opening_rank": 3467,
+        "closing_rank": 3933
+      },
+      "3": {
+        "opening_rank": 3467,
+        "closing_rank": 4458
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 23382,
+        "closing_rank": 23382
+      },
+      "2": {
+        "opening_rank": 23382,
+        "closing_rank": 23382
+      },
+      "3": {
+        "opening_rank": 25143,
+        "closing_rank": 25317
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 18400,
+        "closing_rank": 47842
+      },
+      "2": {
+        "opening_rank": 27469,
+        "closing_rank": 52878
+      },
+      "3": {
+        "opening_rank": 50342,
+        "closing_rank": 50342
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3269,
+        "closing_rank": 5986
+      },
+      "2": {
+        "opening_rank": 6014,
+        "closing_rank": 7835
+      },
+      "3": {
+        "opening_rank": 7535,
+        "closing_rank": 52872
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 25355,
+        "closing_rank": 25355
+      },
+      "2": {
+        "opening_rank": 20853,
+        "closing_rank": 20853
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 19769,
+        "closing_rank": 52884
+      },
+      "2": {
+        "opening_rank": 22982,
+        "closing_rank": 52884
+      },
+      "3": {
+        "opening_rank": 22982,
+        "closing_rank": 22982
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5467,
+        "closing_rank": 6624
+      },
+      "2": {
+        "opening_rank": 5467,
+        "closing_rank": 8680
+      },
+      "3": {
+        "opening_rank": 5467,
+        "closing_rank": 52521
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 45698,
+        "closing_rank": 45698
+      },
+      "2": {
+        "opening_rank": 50672,
+        "closing_rank": 50672
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Trinity Institute of Innovations in Professional Studies",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 15543,
+        "closing_rank": 31612
+      },
+      "2": {
+        "opening_rank": 22184,
+        "closing_rank": 48636
+      },
+      "3": {
+        "opening_rank": 24961,
+        "closing_rank": 51253
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Trinity Institute of Innovations in Professional Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3905,
+        "closing_rank": 5063
+      },
+      "2": {
+        "opening_rank": 5645,
+        "closing_rank": 7258
+      },
+      "3": {
+        "opening_rank": 7338,
+        "closing_rank": 23483
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Trinity Institute of Innovations in Professional Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 16826,
+        "closing_rank": 16826
+      },
+      "2": {
+        "opening_rank": 29369,
+        "closing_rank": 29369
+      },
+      "3": {
+        "opening_rank": 30597,
+        "closing_rank": 43023
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5094,
+        "closing_rank": 16753
+      },
+      "2": {
+        "opening_rank": 6745,
+        "closing_rank": 20511
+      },
+      "3": {
+        "opening_rank": 6745,
+        "closing_rank": 24112
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3572,
+        "closing_rank": 4110
+      },
+      "2": {
+        "opening_rank": 3892,
+        "closing_rank": 5377
+      },
+      "3": {
+        "opening_rank": 4999,
+        "closing_rank": 6730
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Trinity Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 18475,
+        "closing_rank": 18475
+      },
+      "2": {
+        "opening_rank": 18475,
+        "closing_rank": 18475
+      },
+      "3": {
+        "opening_rank": 18475,
+        "closing_rank": 22718
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "University School of Law & Legal Studies",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 563,
+        "closing_rank": 3097
+      },
+      "2": {
+        "opening_rank": 946,
+        "closing_rank": 3719
+      },
+      "3": {
+        "opening_rank": 946,
+        "closing_rank": 4175
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "University School of Law & Legal Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 661,
+        "closing_rank": 1326
+      },
+      "2": {
+        "opening_rank": 661,
+        "closing_rank": 1437
+      },
+      "3": {
+        "opening_rank": 661,
+        "closing_rank": 1437
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "University School of Law & Legal Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 4969,
+        "closing_rank": 4969
+      },
+      "2": {
+        "opening_rank": 4969,
+        "closing_rank": 4969
+      },
+      "3": {
+        "opening_rank": 4969,
+        "closing_rank": 4969
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "University School of Law & Legal Studies",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1303,
+        "closing_rank": 3598
+      },
+      "2": {
+        "opening_rank": 1303,
+        "closing_rank": 4323
+      },
+      "3": {
+        "opening_rank": 1303,
+        "closing_rank": 4452
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "University School of Law & Legal Studies",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1102,
+        "closing_rank": 1695
+      },
+      "2": {
+        "opening_rank": 1102,
+        "closing_rank": 1767
+      },
+      "3": {
+        "opening_rank": 1687,
+        "closing_rank": 2427
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "University School of Law & Legal Studies",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 12198,
+        "closing_rank": 12198
+      },
+      "2": {
+        "opening_rank": 16426,
+        "closing_rank": 16426
+      },
+      "3": {
+        "opening_rank": 16426,
+        "closing_rank": 16426
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2803,
+        "closing_rank": 10397
+      },
+      "2": {
+        "opening_rank": 2803,
+        "closing_rank": 12868
+      },
+      "3": {
+        "opening_rank": 2803,
+        "closing_rank": 14175
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1437,
+        "closing_rank": 2461
+      },
+      "2": {
+        "opening_rank": 1687,
+        "closing_rank": 3288
+      },
+      "3": {
+        "opening_rank": 2065,
+        "closing_rank": 3515
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 12428,
+        "closing_rank": 16247
+      },
+      "2": {
+        "opening_rank": 12428,
+        "closing_rank": 16982
+      },
+      "3": {
+        "opening_rank": 12428,
+        "closing_rank": 20853
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BBA-LLB",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2618,
+        "closing_rank": 10906
+      },
+      "2": {
+        "opening_rank": 2618,
+        "closing_rank": 12849
+      },
+      "3": {
+        "opening_rank": 2618,
+        "closing_rank": 13828
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1990,
+        "closing_rank": 2937
+      },
+      "2": {
+        "opening_rank": 2593,
+        "closing_rank": 3579
+      },
+      "3": {
+        "opening_rank": 2593,
+        "closing_rank": 3909
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekanand Institute of Professional Studies",
+    "program": "BBA-LLB",
+    "category": "OUTSIDE DELHI SC",
+    "rounds": {
+      "1": {
+        "opening_rank": 16426,
+        "closing_rank": 20754
+      },
+      "2": {
+        "opening_rank": 19585,
+        "closing_rank": 22103
+      },
+      "3": {
+        "opening_rank": 19585,
+        "closing_rank": 23382
+      }
+    }
+  }
+]

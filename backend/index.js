@@ -21,11 +21,52 @@ const { checkApiKey } = require("./api/auth");
 const { validateQuery } = require("./api/validate");
 const { rateLimit } = require("./api/rateLimit");
 
+// ================= RANK CHECKER =================
+const rankChecker = require("./api/rankChecker");
+
 // ================= CONFIG =================
 const PORT = process.env.PORT || 3000;
 const FRONTEND_DIR = path.join(__dirname, "../frontend");
 
 const app = express();
+
+// ================= START =================
+let GLOBAL_DATA = [];
+
+function refreshGlobalData() {
+  console.log("📥 Loading and Pre-processing PYQ Data...");
+  try {
+    let data = loadAllPYQs(true);
+
+    data = data.map(q => ({
+      ...q,
+      course: q.course || "BCA",
+      semester: q.semester || null
+    }));
+
+    data = analyzeQuestions(data);
+
+    data = data.map(q => {
+      if (!q.topic || q.topic === "General") {
+        const result = assignTopic(q.question, q.subject);
+        if (result.confidence > 0) {
+          return { ...q, topic: result.topic, auto_tagged: true };
+        }
+      }
+      return q;
+    });
+
+    data = scoreQuestions(data);
+    data = applySemesterMapping(data);
+    GLOBAL_DATA = data;
+    console.log(`✅ Loaded ${GLOBAL_DATA.length} questions into memory.`);
+  } catch (err) {
+    console.error("❌ Failed to initialize global data:", err);
+  }
+}
+
+// Initial Load
+refreshGlobalData();
 
 // ---------- MIDDLEWARE ----------
 app.use(cors());
@@ -59,30 +100,7 @@ app.get("/api/pyq", (req, res) => {
   }
 
   try {
-    let data = loadAllPYQs();
-
-    data = data.map(q => ({
-      ...q,
-      course: q.course || "BCA",
-      semester: q.semester || null
-    }));
-
-    data = analyzeQuestions(data);
-
-    data = data.map(q => {
-      if (!q.topic || q.topic === "General") {
-        const result = assignTopic(q.question, q.subject);
-        if (result.confidence > 0) {
-          return { ...q, topic: result.topic, auto_tagged: true };
-        }
-      }
-      return q;
-    });
-
-    data = scoreQuestions(data);
-    data = applySemesterMapping(data);
-    data = filterQuestions(data, query);
-
+    const data = filterQuestions(GLOBAL_DATA, query);
     return res.status(200).json(data);
   } catch (err) {
     console.error("PYQ API ERROR:", err);
@@ -96,17 +114,7 @@ app.get("/api/analysis", (req, res) => {
   if (!subject) return res.status(400).json({ error: "Subject is required" });
 
   try {
-    let data = loadAllPYQs();
-    data = data.filter(q => q.subject.toLowerCase() === subject.toLowerCase());
-
-    // Auto-tag if necessary
-    data = data.map(q => {
-      if (!q.topic || q.topic === "General") {
-        const result = assignTopic(q.question, q.subject);
-        if (result.confidence > 0) return { ...q, topic: result.topic };
-      }
-      return q;
-    });
+    const data = GLOBAL_DATA.filter(q => q.subject.toLowerCase() === subject.toLowerCase());
 
     const topicStats = {};
     data.forEach(q => {
@@ -129,10 +137,9 @@ app.get("/api/analysis", (req, res) => {
 // ================= DIAGNOSTICS =================
 app.get("/api/diagnostics", (req, res) => {
   try {
-    const data = loadAllPYQs();
-    const report = { total_questions: data.length, subjects: {} };
+    const report = { total_questions: GLOBAL_DATA.length, subjects: {} };
 
-    data.forEach(q => {
+    GLOBAL_DATA.forEach(q => {
       report.subjects[q.subject] ??= new Set();
       if (q.topic) report.subjects[q.subject].add(q.topic);
     });
@@ -155,7 +162,7 @@ app.get("/api/structure", (req, res) => {
     const structure = require("./config/bcaStructure");
 
     const counts = {};
-    loadAllPYQs().forEach(q => {
+    GLOBAL_DATA.forEach(q => {
       counts[q.subject] = (counts[q.subject] || 0) + 1;
     });
 
@@ -171,9 +178,7 @@ app.get("/api/structure", (req, res) => {
 app.get("/api/topics", (req, res) => {
   const query = req.query;
   try {
-    let data = loadAllPYQs();
-    data = applySemesterMapping(data);
-    data = filterQuestions(data, query);
+    const data = filterQuestions(GLOBAL_DATA, query);
 
     const map = {};
     data.forEach(q => {
@@ -200,6 +205,48 @@ app.get("/api/search", (req, res) => {
     return res.status(200).json(results);
   } catch (err) {
     console.error("SEARCH API ERROR:", err);
+    return res.status(500).json({ error: "Internal server error" });
+  }
+});
+
+// ================= CACHE RELOAD (Internal/Dev) =================
+app.get("/api/admin/reload", (req, res) => {
+  refreshGlobalData();
+  res.json({ message: "Cache reloaded", count: GLOBAL_DATA.length });
+});
+
+// ================= RANK CHECKER API =================
+app.get("/api/rank-checker/courses", (req, res) => {
+  try {
+    const courses = rankChecker.getAvailableCourses();
+    return res.status(200).json(courses);
+  } catch (err) {
+    console.error("RANK CHECKER COURSES ERROR:", err);
+    return res.status(500).json({ error: "Internal server error" });
+  }
+});
+
+app.get("/api/rank-checker/details", (req, res) => {
+  const { course } = req.query;
+  try {
+    const details = rankChecker.getDetails(course);
+    return res.status(200).json(details);
+  } catch (err) {
+    console.error("RANK CHECKER DETAILS ERROR:", err);
+    return res.status(500).json({ error: "Internal server error" });
+  }
+});
+
+app.get("/api/rank-checker/search", (req, res) => {
+  const { rank, category, course } = req.query;
+  try {
+    const userRank = parseInt(rank);
+    if (isNaN(userRank)) return res.status(400).json({ error: "Invalid rank" });
+
+    const results = rankChecker.performSearch(userRank, category, course);
+    return res.status(200).json(results);
+  } catch (err) {
+    console.error("RANK CHECKER SEARCH ERROR:", err);
     return res.status(500).json({ error: "Internal server error" });
   }
 });

@@ -1,0 +1,306 @@
+[
+  {
+    "year": 2023,
+    "institute": "Bharatiya Vidya Bhavan",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 615,
+        "closing_rank": 1966
+      },
+      "2": {
+        "opening_rank": 988,
+        "closing_rank": 3009
+      },
+      "3": {
+        "opening_rank": 988,
+        "closing_rank": 4335
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Bharatiya Vidya Bhavan",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 866,
+        "closing_rank": 1007
+      },
+      "2": {
+        "opening_rank": 1025,
+        "closing_rank": 1570
+      },
+      "3": {
+        "opening_rank": 2010,
+        "closing_rank": 2453
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Bharatiya Vidya Bhavan",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5521,
+        "closing_rank": 5521
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 609,
+        "closing_rank": 2020
+      },
+      "2": {
+        "opening_rank": 1444,
+        "closing_rank": 3065
+      },
+      "3": {
+        "opening_rank": 1489,
+        "closing_rank": 4731
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 483,
+        "closing_rank": 1049
+      },
+      "2": {
+        "opening_rank": 1435,
+        "closing_rank": 1713
+      },
+      "3": {
+        "opening_rank": 101,
+        "closing_rank": 2341
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Chandarprabhu Jain College of Higher Studies & School of Law",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2228,
+        "closing_rank": 2228
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 766,
+        "closing_rank": 1588
+      },
+      "2": {
+        "opening_rank": 1399,
+        "closing_rank": 2493
+      },
+      "3": {
+        "opening_rank": 2207,
+        "closing_rank": 3934
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 397,
+        "closing_rank": 863
+      },
+      "2": {
+        "opening_rank": 1191,
+        "closing_rank": 1348
+      },
+      "3": {
+        "opening_rank": 2196,
+        "closing_rank": 2332
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 6,
+        "closing_rank": 480
+      },
+      "2": {
+        "opening_rank": 35,
+        "closing_rank": 893
+      },
+      "3": {
+        "opening_rank": 35,
+        "closing_rank": 1712
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 53,
+        "closing_rank": 248
+      },
+      "2": {
+        "opening_rank": 93,
+        "closing_rank": 483
+      },
+      "3": {
+        "opening_rank": 93,
+        "closing_rank": 869
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 2,
+        "closing_rank": 122
+      },
+      "2": {
+        "opening_rank": 36,
+        "closing_rank": 314
+      },
+      "3": {
+        "opening_rank": 36,
+        "closing_rank": 594
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 22,
+        "closing_rank": 109
+      },
+      "2": {
+        "opening_rank": 98,
+        "closing_rank": 307
+      },
+      "3": {
+        "opening_rank": 182,
+        "closing_rank": 399
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 12,
+        "closing_rank": 463
+      },
+      "2": {
+        "opening_rank": 59,
+        "closing_rank": 759
+      },
+      "3": {
+        "opening_rank": 59,
+        "closing_rank": 1185
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 117,
+        "closing_rank": 320
+      },
+      "2": {
+        "opening_rank": 130,
+        "closing_rank": 556
+      },
+      "3": {
+        "opening_rank": 130,
+        "closing_rank": 1024
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 862,
+        "closing_rank": 1988
+      },
+      "2": {
+        "opening_rank": 2090,
+        "closing_rank": 2979
+      },
+      "3": {
+        "opening_rank": 2790,
+        "closing_rank": 4606
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "institute": "Fairfield Institute of Management & Technology",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 781,
+        "closing_rank": 937
+      },
+      "2": {
+        "opening_rank": 987,
+        "closing_rank": 1513
+      },
+      "3": {
+        "opening_rank": 2503,
+        "closing_rank": 2651
+      }
+    }
+  }
+]

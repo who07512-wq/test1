@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>IPU CET Rank Checker - BCA PYQ</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="css/style.css" rel="stylesheet" />
+    <script type="module" src="js/header.js"></script>
+    <script src="js/chart.js"></script>
+    <style>
+        .chance-badge {
+            font-size: 0.85rem;
+            padding: 0.5rem 1rem;
+        }
+        .rank-diff-positive {
+            color: #dc3545;
+            font-weight: bold;
+        }
+        .rank-diff-negative {
+            color: #198754;
+            font-weight: bold;
+        }
+        .chart-container {
+            position: relative;
+            height: 220px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <div class="container main-content">
+        <header class="text-center mb-5 fade-in">
+            <h1 class="hero-title display-5">
+                <span class="text-gradient">College Predictor</span> & Analysis
+            </h1>
+            <p class="hero-subtitle">Enter your entrance rank to see which IPU colleges you might get based on historical cutoffs.</p>
+        </header>
+
+        <div class="card glass p-4 mb-5 shadow-lg fade-in delay-100">
+            <form id="search-form">
+                <div class="row g-3 align-items-end">
+                    <!-- Course Selection -->
+                    <div class="col-md-4">
+                        <label for="course" class="form-label fw-bold">Course</label>
+                        <select class="form-select form-select-lg" id="course" required>
+                            <option value="" selected disabled>-- Select Course --</option>
+                        </select>
+                    </div>
+                    <!-- Rank Input -->
+                    <div class="col-md-3">
+                        <label for="rank" class="form-label fw-bold">Your Rank</label>
+                        <input type="number" class="form-control form-control-lg" id="rank" placeholder="e.g., 3500" required>
+                    </div>
+                    <!-- Category Selection -->
+                    <div class="col-md-3">
+                        <label for="category" class="form-label fw-bold">Category</label>
+                        <select class="form-select form-select-lg" id="category" required disabled>
+                            <option value="" selected disabled>-- Select Category --</option>
+                        </select>
+                    </div>
+                    <!-- Predict Button -->
+                    <div class="col-md-2 d-grid">
+                        <button type="submit" class="btn btn-primary btn-lg" id="btnPredict">Predict 🔍</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div id="results-area" class="mt-4" style="display: none;">
+            <h3 id="results-summary" class="mb-4 text-center fw-bold"></h3>
+            <div id="results-grid" class="row g-4"></div>
+        </div>
+
+        <div id="loading" class="text-center mt-5" style="display: none;">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"></div>
+            <p class="fs-5 mt-3 text-muted">Analyzing historical data... 🧠</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer text-center small text-muted">
+        <p class="mb-2 fw-bold">&copy; 2026 BCA PYQ Engine | Rank Checker Data</p>
+        <p>This tool is for informational purposes only. Actual cutoffs may vary year by year.</p>
+    </div>
+
+    <script type="module" src="js/rank-checker.js"></script>
+</body>
+
+</html>

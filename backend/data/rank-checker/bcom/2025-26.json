@@ -1,0 +1,242 @@
+[
+  {
+    "year": 2025,
+    "institute": "Bharatiya Vidya Bhavan",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 468,
+        "closing_rank": 1918
+      },
+      "2": {
+        "opening_rank": 1031,
+        "closing_rank": 2765
+      },
+      "3": {
+        "opening_rank": 1841,
+        "closing_rank": 4340
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Bharatiya Vidya Bhavan",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 260,
+        "closing_rank": 939
+      },
+      "2": {
+        "opening_rank": 975,
+        "closing_rank": 1108
+      },
+      "3": {
+        "opening_rank": 975,
+        "closing_rank": 1712
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 505,
+        "closing_rank": 1621
+      },
+      "2": {
+        "opening_rank": 1402,
+        "closing_rank": 2354
+      },
+      "3": {
+        "opening_rank": 1607,
+        "closing_rank": 3791
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Delhi Institute Of Advanced Studies",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 45,
+        "closing_rank": 730
+      },
+      "2": {
+        "opening_rank": 527,
+        "closing_rank": 911
+      },
+      "3": {
+        "opening_rank": 911,
+        "closing_rank": 1461
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 29,
+        "closing_rank": 465
+      },
+      "2": {
+        "opening_rank": 3,
+        "closing_rank": 900
+      },
+      "3": {
+        "opening_rank": 3,
+        "closing_rank": 1406
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Agrasen Institute of Management Studies",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 16,
+        "closing_rank": 235
+      },
+      "2": {
+        "opening_rank": 146,
+        "closing_rank": 374
+      },
+      "3": {
+        "opening_rank": 146,
+        "closing_rank": 714
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 1,
+        "closing_rank": 135
+      },
+      "2": {
+        "opening_rank": 1,
+        "closing_rank": 353
+      },
+      "3": {
+        "opening_rank": 1,
+        "closing_rank": 535
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Maharaja Surajmal Institute",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 15,
+        "closing_rank": 129
+      },
+      "2": {
+        "opening_rank": 34,
+        "closing_rank": 152
+      },
+      "3": {
+        "opening_rank": 34,
+        "closing_rank": 270
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 3,
+        "closing_rank": 357
+      },
+      "2": {
+        "opening_rank": 10,
+        "closing_rank": 669
+      },
+      "3": {
+        "opening_rank": 69,
+        "closing_rank": 950
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "Vivekananda Institute of Professional Studies",
+    "program": "Bachelor of Commerce [Honours] (Shift I)",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 6,
+        "closing_rank": 214
+      },
+      "2": {
+        "opening_rank": 125,
+        "closing_rank": 338
+      },
+      "3": {
+        "opening_rank": 112,
+        "closing_rank": 451
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Management Studies",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 7,
+        "closing_rank": 101
+      },
+      "2": {
+        "opening_rank": 14,
+        "closing_rank": 255
+      },
+      "3": {
+        "opening_rank": 23,
+        "closing_rank": 347
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "institute": "University School of Management Studies",
+    "program": "Bachelor of Commerce [Honours]",
+    "category": "OUTSIDE DELHI GENERAL",
+    "rounds": {
+      "1": {
+        "opening_rank": 5,
+        "closing_rank": 139
+      },
+      "2": {
+        "opening_rank": 5,
+        "closing_rank": 157
+      },
+      "3": {
+        "opening_rank": 61,
+        "closing_rank": 213
+      }
+    }
+  }
+]
